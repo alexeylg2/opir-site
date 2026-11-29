@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Електрощити — Opir</title>
+<meta name="description" content="Схеми електрощитів для macOS: автомати, ПЗВ, ПЗІП, лічильники за ГОСТ, дані ліній у властивостях автомата, таблиця груп, довідкова перевірка за ПУЕ:2026 — автомат і провід, втрата напруги, кольори N і PE.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/boards/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/boards/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/boards/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/boards/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/boards/" hreflang="ru">RU</a><a href="/en/boards/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">Електрощити</div>
+    <h1>Схема щита,<br><b>яка знає свої лінії</b> <em>і перевіряє їх.</em></h1>
+    <p class="lead">Апарати за ГОСТ, дані кожної лінії — у властивостях автомата, таблиця груп складається сама. Перевірка за таблицями ПУЕ:2026 покаже, де автомат не захищає провід, де втрата напруги завелика і де провід не того кольору.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+      <a class="btn ghost" href="../files/board-uk.pdf">Приклад щита, PDF</a>
+    </div>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window"><img src="../images/board-window.webp?v=1129a" data-large="../images/board-sheet.webp?v=1129b" width="1438" height="898" alt="Вікно Opir: схема квартирного щита на аркуші А3, вибрано автомат QF3 електроплити; праворуч дані його лінії і попередження, що автомат 32 А не захищає провід 4 мм²"></div>
+    <p class="caption">Щит розподільчий квартирний ЩР-1 · <a href="../files/board-uk.pdf">схема, перелік і таблиця груп у PDF</a> · <a href="../files/board-uk.zip" download>файл .opir</a></p>
+  </div>
+</div>
+
+<section class="desk" id="board">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Щит</div>
+      <h2>Від апарата до таблиці груп</h2>
+      <p>Усі знімки — з одного щита: 14 груп, реле напруги, перемикач на резервний ввід.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · АПАРАТИ</div>
+        <h3>99 позначень для щита</h3>
+        <p>Автомати на 1–4 полюси, ПЗВ і диференційні автомати, ПЗІП, рубильники й перемикачі вводу, АВР, реле напруги й часу, контактори, лічильники, трансформатори струму, ПЛК, шини N і PE, клемники. Виводи пронумеровані, як на апараті: живлення — непарні, навантаження — парні.</p>
+        <p>Повна назва для переліку — у властивостях компонента: «Вимикач автоматичний Hager MC132A, 1P, C32».</p>
+        <a class="more" href="../library/">Бібліотека →</a>
+      </div>
+      <div class="shot plain">
+        <img src="../images/lib-panel.webp?v=1129b" width="600" height="380" alt="Автоматичні вимикачі на один і три полюси, ПЗВ, ПЗІП, котушка контактора, лічильник електроенергії, трансформатор струму, диференційний автомат">
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · ЛІНІЯ</div>
+        <h3>Лінія — у властивостях автомата</h3>
+        <p>Що живить, кабель, довжина, навантаження, спосіб прокладання (A1…D2 за ПУЕ; якщо не вибрано — B2, кабель у трубі), коефіцієнт попиту для автомата, що живить інші групи. Під полями одразу видно струм лінії, допустимий струм проводу і втрату напруги.</p>
+        <p>Якщо автомат не захищає провід, тут же — попередження і кнопка «Задати лінії 6 мм²»: найменший переріз, який цей автомат захищає за такого прокладання. Це довідка, а не проєкт: спільне прокладання кабелів і нагрів не враховано — так і написано під розрахунком.</p>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../images/board-line.webp?v=1129a" width="276" height="600" alt="Властивості автомата QF3: живить електроплиту, кабель ВВГнг-LS 3×4, 10 м, 7 кВт, прокладання B2; навантаження 32 А, провід допускає 30 А, втрата напруги 1,5 %; попередження і кнопка «Задати лінії 6 мм²»"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · ТАБЛИЦЯ ГРУП</div>
+        <h3>Таблиця груп складається сама</h3>
+        <p>Окремий аркуш A4 у тій самій рамці, як перелік елементів: позиція, апарат, лінія, кабель, переріз, довжина, навантаження, струм, допустимий струм, втрата напруги — і сумарне навантаження внизу. Змінили автомат чи кабель на схемі — змінилася й таблиця.</p>
+        <p>Переріз береться з проводів, прокладених від автомата, а поки їх немає — з назви кабелю. У PDF таблиця йде разом зі схемою і переліком.</p>
+      </div>
+      <div class="shot plain"><img src="../images/board-table.webp?v=1129a" width="816" height="629" alt="Таблиця груп щита ЩР-1: QF1–QF11 і QFD1–QFD4 з лініями, кабелями ВВГнг-LS, перерізами, довжинами, навантаженнями, струмами, допустимими струмами і втратами напруги; разом 27,25 кВт"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · ПРОВОДИ</div>
+        <h3>Провід із кольором і перерізом</h3>
+        <p>Кожному проводу — колір із літерним кодом за IEC 60757 (BN, BU, GNYE…), переріз і матеріал; на аркуші біля нього підпис «2,5 BN». Шина збирає провідники під їхніми іменами, відхідна лінія — стрілка з назвою групи, куди йде кабель.</p>
+        <p>Проводи прокладаєте ви — вручну або командою «Розвести мережу» (⌥⌘R).</p>
+      </div>
+      <div class="shot plain slim" style="--w:440px"><img src="../images/board-wires.webp?v=1129a" width="492" height="822" alt="Фрагмент схеми: шина з відхідними лініями до електроплити, розеток і кухні, клемник XT3, автомати QF3–QF7; фазні проводи коричневі, PE жовто-зелений, біля проводів підписи перерізу й кольору"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · ПЕРЕВІРКА</div>
+        <h3>Перевірка, яка розуміє щит</h3>
+        <p>До загальних правил додаються правила для щитів: автомат не захищає провід; навантаження більше за номінал; втрата напруги понад 3 % для освітлення і 5 % для решти; кабель у таблиці і проводи на аркуші різного перерізу; ПЗВ, яке ніщо не захищає від перевантаження; групи за автоматом разом беруть більше за його номінал; N з’єднана з PE; провід не того кольору; закорочений полюс.</p>
+        <p>На знімку — справжні зауваження до цього щита: 40 А на проводі 6 мм², 32 А на 4 мм², PE червоним, і 14 груп за ввідним автоматом без коефіцієнта попиту.</p>
+      </div>
+      <div class="shot"><img src="../images/board-check.webp?v=1129b" width="600" height="235" alt="Панель перевірки щита: групи разом беруть більше за номінал QF1, колір проводів PE — червоний, QF1 і QF3 не захищають свої проводи (ПУЕ:2026, табл. 2.1.6, B2)"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">06 · АСИСТЕНТ</div>
+        <h3>Щит за описом</h3>
+        <p>Опишіть щит словами — асистент поставить апарати з бібліотеки, з’єднає їх мережами і заповнить дані ліній. Проводи прокладаєте ви: так схема лишається вашою, а помилку асистента видно одразу.</p>
+        <a class="more" href="../assistant/">Асистент →</a>
+      </div>
+      <div class="ask"><b>Запит</b>Збери щит квартири: ввідний автомат C40, реле напруги, перемикач на резервний ввід, сім автоматів на світло й розетки і чотири диференційні автомати для мокрих зон. Заповни лінії: що живлять, кабель, довжина, навантаження.</div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="standards">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Стандарти</div>
+      <h2>Що за стандартом, а що — довідково</h2>
+      <p>Opir не замінює проєктувальника. Тому прямо кажемо, на що можна спертися.</p>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>За текстом стандарту</h3>
+        <ul>
+          <li>Умовні позначення і літерні коди — ЄСКД</li>
+          <li>Рамка, основний напис, перелік елементів — ГОСТ 2.104, 2.701</li>
+          <li>Нейтраль синя — ПУЕ:2026, п. 1.1.29</li>
+          <li>Захисний провідник жовто-зелений — ГОСТ 33542-2015, п. 6.3.2</li>
+          <li>Літерні коди кольорів — IEC 60757</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>Довідково, з посиланням</h3>
+        <ul>
+          <li>Допустимий струм — ПУЕ:2026, табл. 2.1.6; більші перерізи — табл. 1.3.6, 1.3.7</li>
+          <li>Автомат і провід — п. 3.1.32: I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub></li>
+          <li>Втрата напруги — п. 2.1.50, табл. 2.1.16; формула — IEC 60364-5-52, додаток G</li>
+          <li>Сума груп за автоматом і перевантаження ПЗВ — правила ремесла, в ПУЕ їх немає</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Не перевіряється</h3>
+        <ul>
+          <li>Струми короткого замикання і селективність</li>
+          <li>Друга умова п. 3.1.32: I<sub>2</sub> ≤ k·I<sub>Z</sub></li>
+          <li>Спільне прокладання (табл. 2.1.15) і температура, відмінна від +30 °С (табл. 2.1.14)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fineprint">ПУЕ:2026 затверджено наказом Міненерго від 05.06.2026 № 283; у цих пунктах і таблицях вони повторюють ПУЕ:2017.</p>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Спробуйте на своєму щиті</h2>
+      <p>Безкоштовно, ранній доступ. Щит із цієї сторінки — файлом .opir: відкрийте, клацніть по автомату і подивіться його лінію.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+        <a class="btn ghost" href="../files/board-uk.zip" download>Приклад, файл .opir</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, вимоги і як встановити →</a>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>Apple або Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Питання</div>
+      <h2>Що зазвичай питають</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Чи можна за цим здати проєкт?</summary>
+        <p>Ні. Розрахунок в Opir — довідка, щоб перевірити себе. Проєкт щита і підключення до мережі — справа фахівця з допуском. А креслення за ЄСКД і таблицю груп можна віддати йому як є.</p>
+      </details>
+      <details>
+        <summary>А якщо три фази?</summary>
+        <p>Автомати й ПЗВ є на 3 і 4 полюси. Трифазна лінія рахується з трьома навантаженими провідниками, а сума груп за автоматом — на найбільш навантаженій фазі.</p>
+      </details>
+      <details>
+        <summary>Звідки цифри?</summary>
+        <p>З тексту ПУЕ:2026. Під розрахунком лінії і в зауваженнях перевірки названо таблицю і спосіб прокладання, за якими взято допустимий струм.</p>
+      </details>
+      <details>
+        <summary>Чому немає струмів короткого замикання?</summary>
+        <p>Для них потрібні опір мережі й трансформатора, яких на схемі немає. Струм КЗ і селективність рахує проєктувальник.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципові схеми за ЄСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

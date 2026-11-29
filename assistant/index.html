@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Асистент — Opir</title>
+<meta name="description" content="Асистент Opir: схема за описом, оцифровка старої схеми зі скану, перевірка за даташитом із номерами сторінок, відповіді з розрахунком. Anthropic або OpenAI за вашим ключем; креслення працює і без нього.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/assistant/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/assistant/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/assistant/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/assistant/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/assistant/" hreflang="ru">RU</a><a href="/en/assistant/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">Асистент</div>
+    <h1>Помічник,<br><b>який працює</b> <em>у вашій схемі.</em></h1>
+    <p class="lead">Схема за описом, оцифровка старої схеми, перевірка за даташитами, відповіді з розрахунком. Сервіс — Anthropic або OpenAI, ключ ваш. Креслити й перевіряти можна і без асистента — і без інтернету.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+      <a class="btn ghost" href="#setup">Як підключити</a>
+    </div>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window"><img src="../images/asst-window.webp?v=1129a" data-large="../images/sheet-gen.webp?v=1126a" width="1438" height="898" alt="Вікно Opir: генератор сигналів на TL072 на аркуші А3, праворуч асистент пояснює, як працює генератор, і рахує частоту для кожного діапазону"></div>
+    <p class="caption">Запит: «Яка частота на виході генератора і від чого вона залежить?» · відповідь Claude Opus 5.5, без правок</p>
+  </div>
+</div>
+
+<section class="desk" id="what">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Що він робить</div>
+      <h2>П’ять справ, які варто доручити</h2>
+      <p>Знімки — справжні запити до Claude у копії Opir, відповіді не правлені.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · ЗА ОПИСОМ</div>
+        <h3>Опишіть схему — компоненти стануть на аркуш</h3>
+        <p>Асистент бере компоненти з бібліотеки, ставить номінали і з’єднує виводи мережами. Розкладку робить Opir — за ходом сигналу. Мережі видно лініями від виводу до виводу; проводи кладете ви, вручну або «Розвести мережу».</p>
+        <div class="ask"><b>Запит</b>Збери мигалку на NE555: два світлодіоди блимають по черзі приблизно раз на секунду, живлення 9 В від батареї через вимикач.</div>
+      </div>
+      <div class="shot"><img src="../images/asst-describe.webp?v=1129b" width="1203" height="780" alt="Мигалка на NE555, зібрана асистентом: компоненти підсвічено, мережі показано лініями від виводу до виводу; праворуч асистент рахує частоту близько 1 Гц і струм світлодіодів"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · ОЦИФРОВКА</div>
+        <h3>Стара схема з фото чи скану</h3>
+        <p>Перетягніть картинку на аркуш — вона ляже підкладкою. Асистент прочитає компоненти, номінали і з’єднання, поставить компоненти там, де вони на оригіналі, і скаже, що прочитав непевно, — ці місця підсвічено.</p>
+        <p>Проводи ведете ви, звіряючись із підкладкою: так помилку читання видно одразу, а схема стає вашою.</p>
+        <div class="ask"><b>Запит</b>Оцифруй схему на підкладці.</div>
+      </div>
+      <div class="shot"><img src="../images/asst-digitise.webp?v=1129b" width="1203" height="780" alt="Скан мультивібратора під аркушем, поверх нього — компоненти, які поставив асистент; праворуч його звіт: що прочитано і що перевірити"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · ПЕРЕВІРКА</div>
+        <h3>Перевірка за даташитом, а не з пам’яті</h3>
+        <p>Перетягніть PDF даташита на компонент — він збережеться в документі. Асистент читає першу сторінку, граничні режими і цоколівку, рахує струми й напруги за номіналами схеми і називає сторінку, звідки взято цифру. Де даташита немає — прямо каже, що йде з пам’яті.</p>
+        <div class="ask"><b>Запит</b>Перевір схему за даташитом NE555.</div>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../images/asst-check.webp?v=1129a" width="274" height="760" alt="Відповідь асистента: струм виходу NE555 до 200 мА (с. 5), сума R1 і R2 далеко від граничних 10 МОм (с. 6), окремо — зауваження з власних знань, не з даташита"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · ПИТАННЯ</div>
+        <h3>Як працює, яка частота, чи не згорить</h3>
+        <p>Асистент бачить ту саму схему, що й ви: компоненти, мережі, результати перевірки, виділене. Відповідає з розрахунком за номіналами і з позиційними позначеннями — як на знімку вгорі: частота генератора для кожного діапазону.</p>
+        <p>Де відповідь залежить від того, чого на схемі немає, — допусків, швидкості ОП без даташита, — він так і пише.</p>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../images/asst-answer.webp?v=1129a" width="274" height="760" alt="Відповідь асистента про генератор на TL072: як працюють DA1.1 і DA1.2, формула частоти і таблиця діапазонів від 5 Гц до 55 кГц"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · ПІД КОНТРОЛЕМ</div>
+        <h3>Кожна правка — на виду і скасовується</h3>
+        <p>Усе, що асистент змінив за одну відповідь, підсвічено на аркуші і скасовується одним ⌘Z. Поки він працює, кнопка «Зупинити» перериває відповідь. Між відповідями він бачить ваші правки і правки клієнта MCP — і не перекреслює їх.</p>
+        <p>Просто питання схему не змінює: на прохання додати конденсатори, які вже стоять, він відповів, що вони є, і нічого не додав.</p>
+      </div>
+      <div class="shot plain"><img src="../images/asst-highlight.webp?v=1129a" width="590" height="320" alt="Компоненти мигалки, щойно поставлені асистентом, світяться зеленим; мережі — пунктирні лінії від виводу до виводу"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="honest">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Чесно</div>
+      <h2>Чого асистент не робить</h2>
+      <p>Він помиляється, як будь-яка модель. Тому кожна його правка на виду, а креслення лишається вашим.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Не малює проводи</h3>
+        <p>Він з’єднує виводи мережами. Проводи кладете ви — вручну або «Розвести мережу»: так ви бачите кожне з’єднання.</p>
+      </div>
+      <div class="plate">
+        <h3>Не вигадує символи</h3>
+        <p>Якщо позначення немає в бібліотеці, асистент нічого не будує і називає всі компоненти, яких бракує, з кількістю виводів. Мікросхема без свого символу стає прямокутником, і про це сказано.</p>
+      </div>
+      <div class="plate">
+        <h3>Не працює без інтернету</h3>
+        <p>Модель — в онлайн-сервісі. Локальних моделей у 1.0.1 немає: на наших замірах вони частіше збирали схему неправильно і казали «готово».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="setup" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Підключення</div>
+      <h2>Ваш сервіс, ваш ключ</h2>
+      <p>Opir не продає доступ до моделі: ви платите сервісу напряму, за його тарифом.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>1 · Оберіть сервіс</h3>
+        <p>Параметри → Асистент: Anthropic (Claude) або OpenAI — чи сумісний з ним сервіс, наприклад OpenRouter.</p>
+      </div>
+      <div class="plate">
+        <h3>2 · Вставте ключ</h3>
+        <p>Ключ API створюється в кабінеті сервісу — console.anthropic.com або platform.openai.com. Opir зберігає його у зв’язці ключів macOS.</p>
+      </div>
+      <div class="plate">
+        <h3>3 · Оберіть модель</h3>
+        <p>Зі списку, який дає сервіс. Для Anthropic типово стоїть Claude Opus 5.5 — на ній зроблено знімки цієї сторінки.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="data" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Дані</div>
+      <h2>Що йде назовні — і коли</h2>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>До сервісу з кожним запитом</h3>
+        <ul>
+          <li>Ваше повідомлення</li>
+          <li>Опис схеми: компоненти, мережі, результати перевірки</li>
+          <li>Зображення аркуша — якщо ввімкнено в параметрах</li>
+          <li>Прикладені картинки і сторінки даташитів, які асистент читає</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>Лишається на Mac</h3>
+        <ul>
+          <li>Документи і даташити в них</li>
+          <li>Розмови з асистентом — у теці застосунку</li>
+          <li>Ключ — у зв’язці ключів macOS</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Ваш дозвіл</h3>
+        <ul>
+          <li>Перед першим запитом Opir питає дозволу й називає, що піде</li>
+          <li>Відкликати: Параметри → Асистент → Надсилання в сервіс → Відкликати</li>
+          <li>Без асистента Opir нікуди нічого не надсилає</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fineprint"><a href="../privacy/">Приватність →</a></p>
+  </div>
+</section>
+
+<section class="paper" id="mcp" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Уже працюєте в Claude Desktop чи Claude Code?</h2>
+      <p>Підключіть Opir через MCP — і ваш клієнт працюватиме зі схемами сам: кілька документів разом, файли на диску, інші інструменти в тій самій розмові. Окремий ключ в Opir для цього не потрібен.</p>
+      <div class="actions">
+        <a class="btn ghost" href="../mcp/">MCP →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Спробуйте на своїй схемі</h2>
+      <p>Безкоштовно, ранній доступ. Креслення, перевірка і перелік працюють одразу; асистент — коли додасте ключ.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, вимоги і як встановити →</a>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>Apple або Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Питання</div>
+      <h2>Що зазвичай питають</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Скільки це коштує?</summary>
+        <p>Opir зараз безкоштовний. За запити до моделі платите сервісу, чий ключ вставили, — за його тарифом. Скільки коштує розмова, видно в кабінеті сервісу.</p>
+      </details>
+      <details>
+        <summary>Яку модель обрати?</summary>
+        <p>Ту, що найкраще працює з інструментами й картинками. Ми перевіряли асистента на Claude Opus 5.5 — з нею зроблено знімки цієї сторінки. Слабші моделі частіше помиляються в з’єднаннях.</p>
+      </details>
+      <details>
+        <summary>А локальну модель можна?</summary>
+        <p>У 1.0.1 — ні. На наших замірах локальні моделі частіше збирали схему неправильно і при цьому казали «готово». Повернемо, коли вони почнуть справлятися.</p>
+      </details>
+      <details>
+        <summary>Сервіс навчається на моїх схемах?</summary>
+        <p>Це вирішують правила сервісу. Запити через API Anthropic і OpenAI, за їхніми умовами, типово не йдуть на навчання моделей — але перевірте актуальні умови свого сервісу.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципові схеми за ЄСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

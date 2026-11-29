@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Завантажити Opir для macOS — Opir</title>
+<meta name="description" content="Opir для macOS: образ DMG з сайту або Mac App Store. Чим відрізняються, вимоги, як встановити й оновлювати.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/download/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/download/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/download/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/download/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/download/" hreflang="ru">RU</a><a href="/en/download/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="#get">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <div class="caps">Завантажити</div>
+    <h1>Opir для macOS</h1>
+    <p class="lead">Безкоштовно, ранній доступ. Копії з сайту і з Mac App Store однакові в роботі — відрізняються тим, як приходять оновлення.</p>
+
+    <div class="get" id="get">
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>Образ диска з сайту. Нотаризований Apple, оновлення приходять усередині програми.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>Версія для магазину Apple готується. Оновлення — через App Store.</p>
+          <span class="btn ghost soon">Незабаром</span>
+        </div>
+      </div>
+      <div class="reqs"><span>Версія 1.0.1</span><span>macOS 15 і новіше</span><span>Mac з процесором Apple або Intel</span><span>UA · RU · EN</span></div>
+    </div>
+
+    <h2>Вимоги</h2>
+    <ul>
+      <li><b>macOS 15 Sequoia</b> або новіша.</li>
+      <li><b>Mac з процесором Apple або Intel</b> — будь-який, на який встановлюється macOS 15.</li>
+      <li><b>Інтернет</b> потрібен лише асистентові. Креслення, перевірка, перелік і друк працюють без нього.</li>
+      <li><b>Мова</b> — українська, російська або англійська, за мовою системи. Змінити тільки для Opir: Системні параметри → Загальні → Мова й регіон → Програми.</li>
+    </ul>
+
+    <h2>Чим відрізняються</h2>
+    <table class="compare">
+      <thead><tr><th></th><th>DMG з сайту</th><th>Mac App Store</th></tr></thead>
+      <tbody>
+        <tr><th>Оновлення</th><td>У самій програмі: раз на день, якщо ви дозволили. Вручну — Опір → Перевірити оновлення…</td><td>Через App Store, як у всіх програм із магазину</td></tr>
+        <tr><th>Перевірка Apple</th><td>Підпис розробника і нотаризація</td><td>Перевірка App Store</td></tr>
+        <tr><th>Можливості</th><td colspan="2">Однакові: бібліотека, щити, перевірка, асистент, MCP</td></tr>
+        <tr><th>Документи й налаштування</th><td colspan="2">Спільні: обидві копії — той самий Opir і читають ту саму теку</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Як встановити DMG</h2>
+    <ol class="steps">
+      <li>Завантажте образ <code>Opir-1.0.1.dmg</code> і відкрийте його.</li>
+      <li>У вікні образу перетягніть Opir на теку «Програми».</li>
+      <li>Запустіть Opir із «Програм» або Launchpad. macOS спитає, чи відкрити програму, завантажену з інтернету, — натисніть «Відкрити»: Apple перевірила образ.</li>
+      <li>Під час другого запуску Opir спитає, чи перевіряти оновлення автоматично.</li>
+    </ol>
+
+    <h2>Перехід між копіями</h2>
+    <p>Документи, налаштування, ваша бібліотека й розмови з асистентом у копій спільні. Щоб перейти з DMG на App Store, видаліть Opir із «Програм» і встановіть копію з магазину — нічого не загубиться. Тримайте одну копію: дві однакові програми в «Програмах» лише заплутають.</p>
+
+    <h2>MCP</h2>
+    <p>Команда для Claude Desktop, Claude Code та інших MCP-клієнтів є в обох копіях усередині програми. Готову конфігурацію дає кнопка в Параметрах → Зовнішні ШІ-клієнти → «Скопіювати конфігурацію для клієнта». Докладно — на сторінці <a href="../mcp/">MCP</a>.</p>
+
+    <h2>Як видалити</h2>
+    <p>Перетягніть Opir із «Програм» у Смітник. Налаштування, ваша бібліотека й розмови з асистентом лежать у теці <code>~/Library/Containers/dev.opir.Opir</code> — видаліть і її, щоб прибрати все. Ваші документи <code>.opir</code> залишаться там, де ви їх зберегли.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципові схеми за ЄСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+</body>
+</html>

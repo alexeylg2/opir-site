@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Сценарії — Opir</title>
-<meta name="description" content="Як Opir працює на реальних задачах: щит квартири за одним запитом, таблиця груп, перевірка схеми, оцифрування старої схеми з фотографії.">
-<link rel="stylesheet" href="../assets/site.css?v=1129a">
+<meta name="description" content="Сценарії Opir на справжніх схемах: перша схема, курсовий за ЄСКД, лампова техніка, ремонт без схеми, щит квартири, резервне живлення, шафи керування.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -26,106 +26,51 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Можливості</a>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
       <a href="../cases/">Сценарії</a>
-      <a href="../#assistant">Асистент</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Стандарти</a>
-      <a href="../#faq">Питання</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Журнал</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/cases/" hreflang="ru">RU</a><a href="/en/cases/" hreflang="en">EN</a></div>
-      <a class="btn phosphor small" href="../#get">Завантажити</a>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
     </div>
   </div>
 </header>
 
-<section class="desk" id="cases">
+<section class="hero short">
   <div class="wrap">
-    <div class="head">
-      <div class="caps">Сценарії</div>
-      <h1>Як це виглядає в роботі</h1>
-      <p>Чотири задачі, які Opir закриває від початку до кінця.</p>
+    <div class="caps">Сценарії</div>
+    <h1>Знайдіть <b>свою задачу</b> — <em>вона вже розв’язана.</em></h1>
+    <p class="lead">Кожен сценарій — справжня схема в Opir: від першої мигалки до шафи керування. Що питають, що відповідає асистент, що є в бібліотеці і чого Opir не робить.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
     </div>
-
-    <article class="sheet">
-      <div class="words">
-        <div class="no">СЦЕНАРІЙ 01</div>
-        <h3>Щит квартири за одним запитом</h3>
-        <p>Три фази, лічильник, ПЗІП, реле напруги, три ПЗВ, вісім груп, резервний ввід через АВР. Асистент ставить апарати, з’єднує їх і заповнює дані ліній. Проводи креслите ви — або команда «Розвести мережу».</p>
-        <div class="ask"><b>Запит</b>Збери щит квартири. Ввід три фази 400 В, ввідний автомат C32, лічильник, ПЗІП, реле напруги. Три ПЗВ, вісім груп…</div>
-      </div>
-      <div class="shot fit"><img src="../images/board.jpg?v=1121l" width="1800" height="1272" alt="Схема щита квартири, зібрана асистентом і розведена"></div>
-    </article>
-
-    <article class="sheet">
-      <div class="words">
-        <div class="no">СЦЕНАРІЙ 02</div>
-        <h3>Таблиця груп, яка рахує сама</h3>
-        <p>Для кожної лінії — автомат, кабель, довжина й навантаження. Opir рахує струм, допустимий струм кабелю і втрату напруги та показує, де автомат не захищає провід.</p>
-      </div>
-      <div class="shot top"><img src="../images/table.jpg?v=1121l" width="1060" height="1500" alt="Таблиця груп щита: автомати, кабелі, перерізи, струми і втрата напруги"></div>
-    </article>
-
-    <article class="sheet">
-      <div class="words">
-        <div class="no">СЦЕНАРІЙ 03</div>
-        <h3>Перевірка схеми одним пробілом</h3>
-        <p>Непідключені виводи, дублі позначень, мережі з двома іменами, перевантажений ввід. Клацання по рядку показує місце на аркуші; вибрана мережа підсвічується цілком.</p>
-      </div>
-      <div class="shot"><img src="../images/nets.webp?v=1124a" width="1438" height="898" alt="Схема реле часу на таймері NE555: під аркушем панель перевірки з помилкою і попередженнями, праворуч список мереж"></div>
-    </article>
-
-    <article class="sheet">
-      <div class="words">
-        <div class="no">СЦЕНАРІЙ 04</div>
-        <h3>Стара схема з фотографії</h3>
-        <p>Перетягніть фото зі старого журналу. Асистент прочитає деталі й мережі та поставить їх так, як на оригіналі. Проводи прокладаєте ви, звіряючись із картинкою: так схема стає зрозумілою, а помилку читання легко помітити.</p>
-        <div class="formats" aria-label="Експорт">
-          <span>PDF</span><span>SVG</span><span>PNG</span><span>KiCad</span><span>SPICE</span><span>JSON</span><span>CSV</span>
-        </div>
-      </div>
-      <div class="shot"><img src="../images/digitise.webp?v=1121b" width="1438" height="898" alt="Оцифрування: фото схеми мультивібратора зі старого журналу під аркушем, деталі поставлені поверх нього, праворуч відповідь асистента"></div>
-    </article>
   </div>
 </section>
 
 <section class="paper">
   <div class="wrap">
-    <div class="head">
-      <div class="caps">Для кого</div>
-      <h2>Сценарії для вашої задачі</h2>
-    </div>
     <div class="who">
-      <a class="plate" href="../students/">
-        <div class="caps">Студентам</div>
-        <h3>Курсовий за ЄСКД</h3>
-        <p>Перелік ПЕ3 будується зі схеми, основний напис заповнюється сам, а перед захистом асистент пояснює, як працює схема.</p>
-        <span class="more">Докладніше →</span>
-      </a>
-      <a class="plate" href="../backup/">
-        <div class="caps">Власникам будинків</div>
-        <h3>Резервне живлення</h3>
-        <p>Генератор, гібридний інвертор і акумулятор на одній схемі: без зворотної подачі в мережу, з розрахунком резервних груп.</p>
-        <span class="more">Докладніше →</span>
-      </a>
-      <a class="plate" href="../repair/">
-        <div class="caps">Ремонтникам</div>
-        <h3>Ремонт без схеми</h3>
-        <p>Перемалюйте блок з плати, візьміть цоколівку з даташиту, спитайте асистента, що міряти, а перелік запам’ятає, що міняли.</p>
-        <span class="more">Докладніше →</span>
-      </a>
-      <a class="plate" href="../automation/">
-        <div class="caps">Автоматникам</div>
-        <h3>Шафи керування</h3>
-        <p>Силове коло й коло керування на одному аркуші, реверс із блокуваннями, перевірка асистентом.</p>
-        <span class="more">Докладніше →</span>
-      </a>
       <a class="plate" href="../beginners/">
         <div class="caps">Новачкам</div>
         <h3>Перша схема</h3>
         <p>Мигалка на NE555 з поясненнями асистента і AM-приймач: шлях сигналу від антени до навушника.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+      <a class="plate" href="../makers/">
+        <div class="caps">Мейкерам</div>
+        <h3>Arduino і ESP32</h3>
+        <p>Метеостанція на ESP32: модулі з виводами як на платі, перелік для закупівлі, перевірка «чи не згорить» і прошивка від Claude Code за пінами зі схеми.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+      <a class="plate" href="../students/">
+        <div class="caps">Студентам</div>
+        <h3>Курсовий за ЄСКД</h3>
+        <p>Перелік ПЕ3 будується зі схеми, основний напис заповнюється сам, а перед захистом асистент пояснює, як працює схема.</p>
         <span class="more">Докладніше →</span>
       </a>
       <a class="plate" href="../radio/">
@@ -134,6 +79,45 @@
         <p>Однотактник на 6П3С з кенотроном: лампи за ГОСТ, накал мітками, перевірка режиму асистентом.</p>
         <span class="more">Докладніше →</span>
       </a>
+      <a class="plate" href="../repair/">
+        <div class="caps">Ремонтникам</div>
+        <h3>Ремонт без схеми</h3>
+        <p>Перемалюйте блок з плати, візьміть цоколівку з даташиту, спитайте асистента, що міряти, а перелік запам’ятає, що міняли.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+      <a class="plate" href="../boards/">
+        <div class="caps">Електрикам</div>
+        <h3>Щит квартири</h3>
+        <p>Автомати, ПЗВ і реле напруги за ГОСТ, дані ліній у властивостях автомата, таблиця груп і перевірка за ПУЕ:2026.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+      <a class="plate" href="../backup/">
+        <div class="caps">Власникам будинків</div>
+        <h3>Резервне живлення</h3>
+        <p>Генератор, гібридний інвертор і акумулятор на одній схемі: без зворотної подачі в мережу, з розрахунком резервних груп.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+      <a class="plate" href="../automation/">
+        <div class="caps">Автоматникам</div>
+        <h3>Шафи керування</h3>
+        <p>Силове коло й коло керування на одному аркуші, реверс із блокуваннями, перевірка асистентом.</p>
+        <span class="more">Докладніше →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Не знайшли свою задачу?</h2>
+      <p>Напишіть, що креслите, — додамо сценарій і позначення, яких бракує. А поки спробуйте на своїй схемі: безкоштовно, ранній доступ.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+        <a class="btn ghost" href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Написати відгук</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, вимоги і як встановити →</a>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>Apple або Intel</span><span>UA · RU · EN</span></div>
     </div>
   </div>
 </section>
@@ -160,6 +144,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=1121b" defer></script>
+<script src="../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мейкерам: схема для ESP32 і Arduino — Opir</title>
+<meta name="description" content="Схема проєкту на ESP32 чи Arduino: модулі з виводами як на платі, перелік для закупівлі, перевірка струмів і рівнів асистентом, прошивка від Claude Code через MCP — за пінами зі схеми. Opir для macOS.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/makers/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/makers/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/makers/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/makers/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/makers/" hreflang="ru">RU</a><a href="/en/makers/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">Мейкерам: Arduino, ESP32, Raspberry Pi Pico</div>
+    <h1>Зібрали на макетці.<br><b>Тепер —</b> <em>схема.</em></h1>
+    <p class="lead">Модулі з виводами як на платі, перелік того, що купити, і перевірка, чи нічого не згорить. А Claude Code через MCP напише прошивку з пінами зі схеми.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+      <a class="btn ghost" href="../files/makers-uk.pdf">Приклад: метеостанція на ESP32, PDF</a>
+    </div>
+    <p class="note">macOS 15 і новіше</p>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window sheetshot"><img src="../images/makers.webp?v=1129a" width="1800" height="1273" alt="Метеостанція на ESP32: плата ESP32-DevKitC, датчик BME280 і дисплей OLED на шині I²C, кнопка на IO4, світлодіод на IO2 через резистор"></div>
+  </div>
+</div>
+
+<section class="desk" id="bench">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Біля макетки</div>
+      <h2>Чотири питання до кожного проєкту</h2>
+      <p>І як Opir на них відповідає.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">ПИТАННЯ 1</div>
+        <h3>«На якому піні що?»</h3>
+        <p>У бібліотеці модулі мають виводи як на платі: номер і назву — 33 IO21, 1 3V3. Вільні виводи позначено хрестиком: перевірка не сварить, і видно, що ще можна зайняти. Клацніть мережу SDA — підсвітяться IO21 і обидва модулі.</p>
+      </div>
+      <div class="shot plain"><img src="../images/makers-board.webp?v=1129a" width="1300" height="1046" alt="ESP32-DevKitC з усіма 38 виводами: IO21 і IO22 ідуть на SDA і SCL датчика BME280 і дисплея, IO4 — на кнопку, IO2 — на світлодіод; вільні виводи позначено хрестиками"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">ПИТАННЯ 2</div>
+        <h3>«Що купити?»</h3>
+        <p>Перелік елементів складається зі схеми: плата, датчик, дисплей, конденсатор, резистор, світлодіод, кнопка — по рядку на кожен, з назвою, яку ви дали. Специфікацію закупівлі можна зберегти в CSV і відкрити в таблиці чи вставити в кошик магазину.</p>
+      </div>
+      <div class="shot top"><img src="../images/makers-list.webp?v=1129a" width="1060" height="1500" alt="Перелік елементів метеостанції: плата ESP32-DevKitC V4, модуль BME280, дисплей OLED SSD1306, конденсатор 0,1 мкФ, світлодіод, резистор 330 Ом, кнопка"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">ПИТАННЯ 3</div>
+        <h3>«Чи нічого не згорить?»</h3>
+        <p>Спитайте асистента. Він рахує за номіналами схеми: світлодіод на IO2 через 330 Ом бере близько 3,6 мА, I²C живиться від тих самих 3,3 В — перетворювач рівнів не потрібен, підтяжки стоять на модулях. І помічає те, про що не питали: кнопці на IO4 потрібен внутрішній підтягувальний резистор.</p>
+        <p>Даташитів у документі немає, і асистент так і пише: цифри — з його довідкових знань. Прикладіть PDF до компонента — і він рахуватиме за ним.</p>
+        <div class="ask"><b>Запит</b>Перевір, чи нічого не згорить: живлення модулів від 3V3, рівні I²C, струм світлодіода на IO2 через 330 Ом. Нічого не змінюй.</div>
+      </div>
+      <div class="shot"><img src="../images/makers-ask.webp?v=1129a" width="1438" height="898" alt="Асистент перевіряє метеостанцію: живлення модулів від 3,3 В, струм модулів і стабілізатора плати; даташитів немає, тож цифри з довідкових знань"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">ПИТАННЯ 4</div>
+        <h3>«А прошивка?»</h3>
+        <p>Підключіть Opir до Claude Code через MCP. Клієнт читає схему — який вивід на якій мережі — і пише скетч з тими самими пінами: SDA на IO21, SCL на IO22, кнопка на IO4, світлодіод на IO2. Перенесли датчик на інший пін — попросіть оновити скетч.</p>
+        <div class="ask"><b>Запит у Claude Code</b>Напиши скетч для Arduino IDE за схемою метеостанції: піни бери зі схеми.</div>
+        <a class="more" href="../mcp/">Як підключити MCP →</a>
+      </div>
+      <div class="shot plain">
+<div class="code" style="margin-top:0">// WS-1 ESP32 weather station.
+// Pins from the schematic (opir get_schematic).
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_BME280.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+// A1.IO21, net SDA: A2.SDA, A3.SDA
+<i>const int PIN_SDA = 21;</i>
+// A1.IO22, net SCL: A2.SCL, A3.SCL
+<i>const int PIN_SCL = 22;</i>
+// A1.IO4, SB1 to GND: internal pull-up
+<i>const int PIN_BTN = 4;</i>
+// A1.IO2, through R1 330 Ω to HL1
+<i>const int PIN_LED = 2;</i>
+
+Adafruit_BME280 bme;
+Adafruit_SSD1306 oled(128, 64, &amp;Wire, -1);
+bool screenOn = true;
+unsigned long lastRead = 0;
+
+void setup() {
+  pinMode(PIN_BTN, INPUT_PULLUP);
+  pinMode(PIN_LED, OUTPUT);
+  Wire.begin(PIN_SDA, PIN_SCL);
+  // Modules come with either address.
+  if (!bme.begin(0x76) &amp;&amp; !bme.begin(0x77)) {
+    for (;;) {
+      digitalWrite(PIN_LED, !digitalRead(PIN_LED));
+      delay(150);
+    }
+  }
+  oled.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+}
+
+void loop() {
+  // SB1 «Screen»: display on or off.
+  if (digitalRead(PIN_BTN) == LOW) {
+    screenOn = !screenOn;
+    oled.ssd1306_command(screenOn
+        ? SSD1306_DISPLAYON : SSD1306_DISPLAYOFF);
+    while (digitalRead(PIN_BTN) == LOW) delay(10);
+  }
+  if (millis() - lastRead &lt; 2000) return;
+  lastRead = millis();
+  digitalWrite(PIN_LED, HIGH);  // HL1: reading
+  float t = bme.readTemperature();
+  float h = bme.readHumidity();
+  float p = bme.readPressure() / 100.0;
+  digitalWrite(PIN_LED, LOW);
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setTextColor(SSD1306_WHITE);
+  oled.setCursor(0, 0);
+  oled.printf("%.1f C\n%.0f %%\n%.0f hPa", t, h, p);
+  oled.display();
+}</div>
+        <p class="caption">Claude Opus 5.5 у Claude Code через MCP, 29.11.2026; скетч не скорочено. Ми його не компілювали: потрібні бібліотеки Adafruit BME280 і Adafruit SSD1306.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">У бібліотеці</div>
+      <h2>Модулі, як на столі</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Плати</h3>
+        <p>Arduino Uno і Nano, ESP32-DevKitC, ESP-12F, Raspberry Pi Pico — з номерами й назвами виводів, як на платі.</p>
+      </div>
+      <div class="plate">
+        <h3>Датчики</h3>
+        <p>BME280, DHT11 і DHT22, DS18B20, LM35, далекомір HC-SR04, рух HC-SR501, MPU-6050, газ MQ-2, струм ACS712, датчик Холла, сенсорна кнопка.</p>
+      </div>
+      <div class="plate">
+        <h3>Дисплеї</h3>
+        <p>OLED на I²C і SPI, LCD 1602 — і з платою I²C, графічний 128×64, Nokia 5110, індикатори на TM1637 і матриця MAX7219.</p>
+      </div>
+      <div class="plate">
+        <h3>Зв’язок і пам’ять</h3>
+        <p>nRF24L01, LoRa Ra-02, Bluetooth HC-05, GPS NEO-6M, RFID RC522, microSD, годинник DS3231.</p>
+      </div>
+      <div class="plate">
+        <h3>Рух, звук, живлення</h3>
+        <p>Модуль реле, сервопривод, драйвери L298N і A4988, плеєр DFPlayer, роз’єми USB Type-C, micro-B і mini-B.</p>
+      </div>
+      <div class="plate">
+        <h3>Немає вашого модуля?</h3>
+        <p>«Створити за зразком…» на схожому — і задайте виводи, як на вашій платі. Символ лишиться у вашій бібліотеці.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Чесно</div>
+      <h2>Що лишається за вами</h2>
+      <p>Opir креслить і перевіряє принципову схему. Друковані плати й малюнок макетки — не про нього, прошивку він не компілює і не заливає.</p>
+      <p>Без даташитів асистент рахує з пам’яті й так і каже. Скетч від клієнта MCP — заготовка: зберіть, залийте й перевірте його самі.</p>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="sample" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Подивіться приклад</h2>
+      <p>Метеостанція на ESP32: датчик BME280 і дисплей OLED на I²C, кнопка й світлодіод; схема й перелік. PDF відкривається будь-де; файл .opir — в Opir.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="../files/makers-uk.pdf">Приклад у PDF</a>
+        <a class="btn ghost" href="../files/makers-uk.zip" download>Файл .opir</a>
+      </div>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Питання</div>
+      <h2>Що зазвичай питають</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>А малюнок макетки, як у Fritzing?</summary>
+        <p>Ні: Opir креслить принципові схеми. Зате таку схему прочитає будь-хто, хто знає позначення, а перелік і перевірка беруться з неї самі.</p>
+      </details>
+      <details>
+        <summary>Чи є Arduino Mega, ESP32-C3, Wemos D1 mini?</summary>
+        <p>Поки ні. Створіть символ за зразком схожої плати — ESP32-DevKitC чи Arduino Uno — і задайте свої виводи. Напишіть нам, якої плати бракує: додамо.</p>
+      </details>
+      <details>
+        <summary>Асистент сам складе схему проєкту?</summary>
+        <p>Так: опишіть, що до чого підключити, — він візьме модулі з бібліотеки й з’єднає виводи мережами. Проводи кладете ви, вручну або «Розвести мережу».</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципові схеми за ЄСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

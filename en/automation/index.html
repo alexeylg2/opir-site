@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Control cabinets: motor reversing, interlocks, overload relay — Opir</title>
 <meta name="description" content="Power and control circuits on one ESKD sheet: contactors, overload relays, push-buttons, interlocks. The assistant checks that KM1 and KM2 can never come on together. Opir for macOS.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,17 +26,17 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/automation/" hreflang="uk">UA</a><a href="/ru/automation/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
@@ -47,7 +47,7 @@
     <h1>A cabinet without a drawing<br><b>is no longer</b> <em>a puzzle.</em></h1>
     <p class="lead">Power and control circuits on one ESKD sheet: contactors, overload relays, push-buttons, interlocks. Opir keeps a starter’s coil and contacts as one device, and the assistant checks that KM1 and KM2 can never come on together.</p>
     <div class="actions">
-      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download for macOS</a>
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
       <a class="btn ghost" href="../../files/motor-en.pdf">Sample: a motor reversing starter, PDF</a>
     </div>
     <p class="note">macOS 15 or later</p>
@@ -56,7 +56,7 @@
 
 <div class="stage">
   <div class="wrap">
-    <div class="window sheetshot"><img src="../../images/motor-en.jpg?v=1124a" width="1800" height="1273" alt="A fan motor reversing starter: the power circuit with contactors KM1, KM2 and overload relay KK1, the control circuit with push-buttons and interlocks"></div>
+    <div class="window sheetshot"><img src="../../images/motor-en.webp?v=1129a" width="1800" height="1273" alt="A fan motor reversing starter: the power circuit with contactors KM1, KM2 and overload relay KK1, the control circuit with push-buttons and interlocks"></div>
   </div>
 </div>
 
@@ -74,7 +74,7 @@
         <h3>“There’s a cabinet, but no drawing”</h3>
         <p>The previous electrician left a cabinet and not a single sheet. Redraw it: power on the left, control on the right. KM1’s coil sits in the control circuit, its main contacts in the power circuit, its auxiliary contacts where they work, and the program knows it is one starter: one line in the parts list.</p>
       </div>
-      <div class="shot plain"><img src="../../images/motor-power-en.jpg?v=1124a" width="900" height="1572" alt="The power circuit: breaker QF1, contactors KM1 and KM2, KM2 swapping L1 and L3, overload relay KK1, motor M1"></div>
+      <div class="shot plain"><img src="../../images/motor-power-en.webp?v=1129a" width="900" height="1573" alt="The power circuit: breaker QF1, contactors KM1 and KM2, KM2 swapping L1 and L3, overload relay KK1, motor M1"></div>
     </article>
 
     <article class="sheet">
@@ -84,7 +84,7 @@
         <p>KM2 swaps L1 and L3; let it close together with KM1 and you have a phase-to-phase short. Ask the assistant: it follows the nets, confirms the interlock through the break contacts KM1 21-22 and KM2 21-22, reminds you of push-button and mechanical interlocks, and says which of that is its own estimate.</p>
         <div class="ask"><b>Request</b>Check the reversing starter: can KM1 and KM2 come on together, what happens when KK1 trips, and how do I add a pause before the direction changes? Don’t change anything.</div>
       </div>
-      <div class="shot"><img src="../../images/motor-ask-en.webp?v=1122a" width="1438" height="881" alt="The assistant checks the reverser: KM1 and KM2 are interlocked, the hold-in contacts are right"></div>
+      <div class="shot"><img src="../../images/motor-ask-en.webp?v=1129a" width="1438" height="898" alt="The assistant checks the reverser: KM2 swaps L1 and L3, coils KM1 and KM2 lock each other out through normally closed contacts 21-22, hold-in through 13-14"></div>
     </article>
 
     <article class="sheet">
@@ -93,7 +93,7 @@
         <h3>“And what happens when the overload trips?”</h3>
         <p>Contact 95-96 of KK1 opens the control circuit ahead of Stop: on an overload the coil drops out, the hold-in is lost and the motor stays off until started again. The drawing shows it at a glance, and also where a time relay goes for a pause before reversing.</p>
       </div>
-      <div class="shot plain"><img src="../../images/motor-control-en.jpg?v=1122a" width="1100" height="1414" alt="The control circuit: SF1, contact KK1, the Stop button, Forward and Reverse with hold-in, the cross interlock, coils KM1, KM2 and lamps"></div>
+      <div class="shot plain"><img src="../../images/motor-control-en.webp?v=1129a" width="1100" height="1413" alt="The control circuit: SF1, contact KK1, the Stop button, Forward and Reverse with hold-in, the cross interlock, coils KM1, KM2 and lamps"></div>
     </article>
 
     <article class="sheet">
@@ -102,7 +102,7 @@
         <h3>“What do I buy for the cabinet?”</h3>
         <p>The parts list comes from the drawing: breakers, contactors, the overload relay, push-buttons, lamps, each device once however its sections are spread. A bill of materials in CSV, the drawing for the cabinet door in PDF.</p>
       </div>
-      <div class="shot top"><img src="../../images/motor-list-en.jpg?v=1122a" width="1060" height="1500" alt="The cabinet’s parts list: breakers, contactors, overload relay, push-buttons, lamps, motor"></div>
+      <div class="shot top"><img src="../../images/motor-list-en.webp?v=1129a" width="1060" height="1500" alt="The cabinet’s parts list: breakers, contactors, overload relay, push-buttons, lamps, motor"></div>
     </article>
   </div>
 </section>
@@ -116,11 +116,11 @@
     <div class="pillars small">
       <div class="plate">
         <h3>Contactors and relays</h3>
-        <p>Two-, three- and four-pole contactors with coil and auxiliary contacts; control, impulse and solid-state relays; current, level and photo relays.</p>
+        <p>Two-, three- and four-pole contactors with coil and auxiliary contacts; control, impulse and solid-state relays; current, level and photo relays; on-delay and off-delay time relays.</p>
       </div>
       <div class="plate">
-        <h3>Time relays</h3>
-        <p>On-delay and off-delay, for pauses before reversing and delayed starts.</p>
+        <h3>PLCs and modules</h3>
+        <p>A CPU with 8 inputs and 6 outputs, modules of digital and relay outputs, digital and analogue inputs and outputs. Pins L+, M, I0, Q0, as on the terminals.</p>
       </div>
       <div class="plate">
         <h3>Overload relay</h3>
@@ -147,7 +147,7 @@
     <div class="head">
       <div class="caps">Honestly</div>
       <h2>What isn’t there yet</h2>
-      <p>There are no cross-references by the contacts yet, such as “coil on sheet 2, zone C3”: Opir keeps a device’s sections together but labels them on the sheet only by designation. The library has no PLC symbol either; a module can be drawn as a symbol of its own.</p>
+      <p>There are no cross-references by the contacts yet, such as “coil on sheet 2, zone C3”: Opir keeps a device’s sections together but labels them on the sheet only by designation.</p>
       <p>The assistant goes through interlock logic like a consultant and marks its own estimates as such. The cabinet’s safety is the electrician’s responsibility.</p>
     </div>
   </div>
@@ -176,7 +176,7 @@
     <div class="faq">
       <details open>
         <summary>And star-delta?</summary>
-        <p>It is built from the same parts: three contactors, a time relay, an overload relay. Ask the assistant: it places the devices and joins them into nets, and you lay the wires.</p>
+        <p>It is built from the same devices: three contactors, an overload relay and a time relay; the library has a dedicated star-delta one. Ask the assistant: it places the devices and joins them into nets, and you lay the wires.</p>
       </details>
       <details>
         <summary>Can power and control go on separate sheets?</summary>
@@ -208,6 +208,6 @@
   </div>
 </footer>
 
-<script src="../../assets/site.js?v=1121b" defer></script>
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

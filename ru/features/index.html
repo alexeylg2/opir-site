@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Возможности — Opir</title>
+<meta name="description" content="Редактор принципиальных схем для macOS: лист и основная надпись по ЕСКД, 735 условных обозначений, сети, проверка схемы, перечень элементов, экспорт в PDF, SVG, PNG, KiCad и SPICE.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/features/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/features/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/features/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/features/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Возможности</a>
+      <a href="../assistant/">Ассистент</a>
+      <a href="../boards/">Щиты</a>
+      <a href="../library/">Библиотека</a>
+      <a href="../cases/">Сценарии</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Язык"><a href="/features/" hreflang="uk">UA</a><span class="on">RU</span><a href="/en/features/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Скачать</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Возможности</div>
+    <h1>Чертёж, который знает,<br><b>что с чем</b> <em>соединено.</em></h1>
+    <p class="lead">Лист по ЕСКД, сети вместо линий, проверка и перечень элементов, которые ведутся сами. Ассистент помогает, когда вы его зовёте, а чертить можно и без него — и без интернета.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Скачать DMG</a>
+      <a class="btn ghost" href="../../files/generator-ru.pdf">Пример схемы, PDF</a>
+    </div>
+    <p class="note">Все снимки на странице — с одной схемы: генератор прямоугольных и треугольных сигналов на TL072</p>
+  </div>
+</section>
+
+<section class="desk" id="editor">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Редактор</div>
+      <h2>От листа до документа</h2>
+      <p>Пять вещей, на которых держится любая схема в Opir.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · ЛИСТ</div>
+        <h3>Лист таким, каким его напечатают</h3>
+        <p>Чёрное на белом, форматы от A4 до A0, рамка и основная надпись по ГОСТ 2.104: форма 1 на первом листе, 2а — на последующих. Название и обозначение документа вписываете один раз в его свойствах, номера листов и их количество ставятся сами. Нужна рамка вашего учебного заведения или предприятия — нарисуйте свою форму в редакторе форм.</p>
+        <p>Язык надписей на листе задаётся для документа отдельно от языка программы: украинский, русский или английский.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/feat-sheet-ru.webp?v=1129a" width="820" height="550" alt="Правый нижний угол листа А3: выходной каскад генератора и основная надпись по ЕСКД с названием «Генератор прямоугольных и треугольных сигналов на TL072»"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · КОМПОНЕНТЫ</div>
+        <h3>735 обозначений и компоненты из нескольких секций</h3>
+        <p>Найдите обозначение по названию и перетащите на лист — позиционное обозначение Opir поставит сам. Начертания ГОСТ или US — для всего документа или для одного компонента. Поиск видит и библиотеку, и то, что уже стоит на схеме.</p>
+        <p>Сдвоенный ОУ — это один компонент DA1 с секциями DA1.1, DA1.2 и отдельной секцией питания; секции можно ставить даже на разные листы. Если обозначения не хватает, «Создать по образцу…» делает новое из похожего. PDF даташита можно перетащить на компонент — он хранится в документе.</p>
+        <a class="more" href="../library/">Библиотека →</a>
+      </div>
+      <div class="shot"><img src="../../images/feat-part-ru.webp?v=1129b" width="880" height="697" alt="Поиск TL072: на схеме три секции DA1, в библиотеке — сдвоенный операционный усилитель; секция DA1.1 выделена"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · СЕТИ</div>
+        <h3>Соединения — это сети, а не линии</h3>
+        <p>Пока компоненты ищут своё место, соединение видно как прямую линию от вывода к выводу. Провод прокладываете, когда всё стоит, — вручную или командой «Развести сеть» (⌥⌘R). Список сетей показывает, какие выводы в каждой; выбранная сеть светится целиком.</p>
+        <p>Порты соединяют сеть на разных листах, метки дают ей имя, шина по ГОСТ 2.721 собирает группу проводов, отходящая линия показывает, что провод уходит за пределы схемы. Проводу можно задать цвет, сечение и материал.</p>
+      </div>
+      <div class="shot"><img src="../../images/feat-net-ru.webp?v=1129a" width="1209" height="830" alt="Сеть прямоугольного сигнала NET11 SQ выделена на листе; в списке справа её четыре вывода: DA1.1, R2, R3, R5"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · ПРОВЕРКА</div>
+        <h3>Ошибки — до печати, а не после</h3>
+        <p>Пробел — и панель проверки ложится поверх листа. Больше 30 правил: одинаковые позиционные обозначения, неподключённые выводы, компонент без номинала, несколько имён одной сети, конфликт выходов, неразведённые соединения, порт без пары на другом листе. Для щитов — свои проверки: автомат и провод, сечение, цвет, нейтраль и PE.</p>
+        <p>Клик по строке показывает место на листе. На снимке — копия схемы, в которую ошибки внесены нарочно.</p>
+      </div>
+      <div class="shot"><img src="../../images/feat-check-ru.webp?v=1129a" width="1209" height="830" alt="Панель проверки схемы: обозначение C11 используется несколько раз, у C9 не указан номинал, выводы R6.2 и X2.1 не подключены; R6 выделен на листе"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · ПЕРЕЧЕНЬ</div>
+        <h3>Перечень элементов составляется сам</h3>
+        <p>Отдельным листом в той же рамке, по ГОСТ 2.701 и 2.710: группы по буквенным кодам, одинаковые компоненты подряд — одной строкой (C1, C2), пустые строки между группами. Поменяли номинал на схеме — он изменился и в перечне.</p>
+        <p>«Перенумеровать компоненты…» расставляет позиционные обозначения в порядке чтения. Полное название компонента для перечня и примечание — в его свойствах.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/feat-list-ru.webp?v=1129a" width="827" height="620" alt="Перечень элементов генератора: конденсаторы C1–C12 и микросхемы DA1–DA3 с наименованиями и количеством"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="export">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Экспорт и печать</div>
+      <h2>Схема выходит из Opir в том виде, какой нужен</h2>
+      <p>Лист — в векторе для печати или пояснительной записки, перечень — таблицей для закупки, соединения — для программ, которые моделируют схему или разводят плату.</p>
+      <div class="formats"><span>PDF</span><span>SVG</span><span>PNG</span><span>Печать</span><span>CSV для закупки</span><span>Netlist KiCad</span><span>Netlist SPICE</span><span>JSON</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">И ещё</div>
+      <h2>Мелочи, из которых складывается работа</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Подложка</h3>
+        <p>Скан или фото старой схемы ложится под лист. Чертите поверх — или просите ассистента оцифровать её.</p>
+      </div>
+      <div class="plate">
+        <h3>Несколько листов</h3>
+        <p>Один документ — сколько угодно листов разных форматов. Порты сводят сети между ними.</p>
+      </div>
+      <div class="plate">
+        <h3>Поиск и правка разом</h3>
+        <p>⌘F находит компонент на схеме. Выделите несколько компонентов — и измените им свойство одним действием.</p>
+      </div>
+      <div class="plate">
+        <h3>Свои символы</h3>
+        <p>Редактор символов: выводы с номерами и именами, сетка, масштаб, поворот, стрелки и овалы. Новое — по образцу имеющегося.</p>
+      </div>
+      <div class="plate">
+        <h3>Обычный файл</h3>
+        <p>Документ .opir — один файл вместе с даташитами. Перенёс на другой Mac — и продолжил.</p>
+      </div>
+      <div class="plate">
+        <h3>Родная программа для Mac</h3>
+        <p>Каждый документ в своём окне, интерфейс на украинском, русском или английском, фактура стола под листом — на ваш вкус.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="standards" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Стандарты</div>
+      <h2>Что по ЕСКД, а чего Opir не делает</h2>
+      <p>Программа для любителей и энтузиастов не заменяет проектировщика. Поэтому прямо говорим, на что можно опереться.</p>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>По тексту стандарта</h3>
+        <ul>
+          <li>Форматы, линии, шрифт — ГОСТ 2.301, 2.303, 2.304</li>
+          <li>Основная надпись — ГОСТ 2.104</li>
+          <li>Схемы и перечень элементов — ГОСТ 2.701, 2.702</li>
+          <li>Буквенные коды — ГОСТ 2.710</li>
+          <li>Условные обозначения — ГОСТ 2.721–2.768</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>Справочно, со ссылкой</h3>
+        <ul>
+          <li>Ток кабеля и автомат в щитах — ПУЭ:2026, с номером таблицы</li>
+          <li>Потеря напряжения в линии</li>
+          <li>Оценки ассистента — он отмечает их отдельно</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Не делает</h3>
+        <ul>
+          <li>Не моделирует схему — только netlist для SPICE</li>
+          <li>Не разводит печатные платы — только netlist для KiCad</li>
+          <li>Нет версии для Windows</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Попробуйте на своей схеме</h2>
+      <p>Бесплатно, ранний доступ. Пример с этой страницы — файлом .opir: откройте его в Opir и рассмотрите вблизи.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Скачать DMG</a>
+        <a class="btn ghost" href="../../files/generator-ru.zip" download>Пример, файл .opir</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, требования и как установить →</a>
+      <div class="reqs"><span>macOS 15 и новее</span><span>Apple или Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Вопросы</div>
+      <h2>Что обычно спрашивают</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Нужен ли ассистент, чтобы чертить?</summary>
+        <p>Нет. Черчение, проверка, перечень, экспорт и печать работают без него и без интернета. Ассистент — отдельная возможность: он работает через онлайн-сервис, который выберете вы, по вашему ключу.</p>
+      </details>
+      <details>
+        <summary>Можно ли смоделировать схему или развести плату?</summary>
+        <p>В самом Opir — нет. Он отдаёт список соединений для SPICE и для KiCad: моделируйте и разводите там, а схему для документации держите в Opir.</p>
+      </details>
+      <details>
+        <summary>Как перенести старую схему?</summary>
+        <p>Положите её под лист как подложку — скан, фото или PDF — и перечертите поверх, самостоятельно или с ассистентом: он расставит компоненты и сети по изображению, а вы проверите и проложите провода.</p>
+      </details>
+      <details>
+        <summary>Мне нужна другая рамка</summary>
+        <p>«Изменить форму листа…» открывает редактор форм: графы, линии, надписи с переменными вроде <code>{{doc.designation}}</code>. Форма хранится в библиотеке, и её можно брать в любой документ.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципиальные схемы по ЕСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Настройка MCP</a>
+    <a href="../privacy/">Приватность</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=ru" target="_blank" rel="noopener">Отзыв</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

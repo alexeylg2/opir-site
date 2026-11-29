@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant — Opir</title>
+<meta name="description" content="The Opir assistant: a schematic from a description, an old schematic digitised from a scan, a check against the datasheet with page numbers, answers with the figures worked out. Anthropic or OpenAI with your own key; drawing works without it.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/assistant/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/assistant/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/assistant/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/assistant/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/assistant/" hreflang="uk">UA</a><a href="/ru/assistant/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">Assistant</div>
+    <h1>A helper<br><b>that works</b> <em>in your schematic.</em></h1>
+    <p class="lead">A schematic from a description, an old schematic digitised, a check against datasheets, answers with the figures worked out. The service is Anthropic or OpenAI, the key is yours. Drawing and checking work without the assistant, and without the internet.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      <a class="btn ghost" href="#setup">How to connect</a>
+    </div>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window"><img src="../../images/asst-window-en.webp?v=1129a" data-large="../../images/sheet-gen-en.webp?v=1126a" width="1438" height="898" alt="The Opir window: a signal generator on a TL072 on an A3 sheet; on the right the assistant explains how it works and works out the frequency of each range"></div>
+    <p class="caption">Request: “What frequency does the generator put out, and what does it depend on?” · answer by Claude Opus 5.5, unedited</p>
+  </div>
+</div>
+
+<section class="desk" id="what">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">What it does</div>
+      <h2>Five jobs worth handing over</h2>
+      <p>The shots are real requests to Claude in a copy of Opir; the answers are not edited.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · FROM A DESCRIPTION</div>
+        <h3>Describe the circuit, and the components land on the sheet</h3>
+        <p>The assistant takes components from the library, sets their values and joins the pins by nets. Opir lays them out along the signal. Nets show as lines from pin to pin; you draw the wires, by hand or with Route Net.</p>
+        <div class="ask"><b>Request</b>Build an LED flasher on an NE555: two LEDs blinking in turn about once a second, powered from a 9 V battery through a switch.</div>
+      </div>
+      <div class="shot"><img src="../../images/asst-describe-en.webp?v=1129b" width="1203" height="780" alt="An NE555 flasher built by the assistant: components highlighted, nets shown as lines from pin to pin; on the right the assistant works out a frequency of about 1 Hz and the LED current"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · DIGITISING</div>
+        <h3>An old schematic from a photo or a scan</h3>
+        <p>Drag a picture onto the sheet and it becomes the underlay. The assistant reads the components, values and connections, places the components where they are on the original and says what it was unsure of; those places are highlighted.</p>
+        <p>You draw the wires against the underlay: that way a misreading shows at once, and the schematic becomes yours.</p>
+        <div class="ask"><b>Request</b>Digitise the schematic on the underlay.</div>
+      </div>
+      <div class="shot"><img src="../../images/asst-digitise-en.webp?v=1129b" width="1203" height="780" alt="A scan of a multivibrator under the sheet, with the components the assistant placed on top; on the right its report: what was read and what to check"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · CHECK</div>
+        <h3>Checked against the datasheet, not from memory</h3>
+        <p>Drag a datasheet PDF onto a component and it is kept in the document. The assistant reads the first page, the ratings and the pinout, works out currents and voltages from the schematic's values and names the page each figure comes from. Where there is no datasheet, it says plainly that it goes by memory.</p>
+        <div class="ask"><b>Request</b>Check the schematic against the NE555 datasheet.</div>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../../images/asst-check-en.webp?v=1129a" width="274" height="760" alt="The assistant's answer: 9 V inside the recommended 4.5–16 V (p. 4), LED currents far below the ±200 mA the output can carry, and a separate list of what does not come from the datasheet"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · QUESTIONS</div>
+        <h3>How it works, what frequency, will it burn</h3>
+        <p>The assistant sees the same schematic you do: components, nets, check results, the selection. It answers with the figures worked out from the values and with designators, as in the shot at the top: the generator's frequency for each range.</p>
+        <p>Where the answer depends on what the schematic does not hold — tolerances, an op amp's speed with no datasheet — it says so.</p>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../../images/asst-answer-en.webp?v=1129a" width="274" height="760" alt="The assistant's answer on the TL072 generator: the frequency formula, a table of ranges from 5 Hz to 55 kHz and what the frequency depends on"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · IN YOUR HANDS</div>
+        <h3>Every edit is in sight and can be undone</h3>
+        <p>Everything the assistant changed in one answer is highlighted on the sheet and undone with one ⌘Z. While it works, the Stop button cuts the answer short. Between answers it sees your edits and those of an MCP client, and does not undo them.</p>
+        <p>A question alone does not change the schematic: asked to add capacitors that were already there, it said they were there and added nothing.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/asst-highlight-en.webp?v=1129a" width="590" height="320" alt="The flasher's components, just placed by the assistant, glow green; nets are dashed lines from pin to pin"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="honest">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Honestly</div>
+      <h2>What the assistant does not do</h2>
+      <p>It makes mistakes, like any model. That is why each of its edits is in sight, and the drawing stays yours.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>It does not draw wires</h3>
+        <p>It joins pins by nets. You draw the wires, by hand or with Route Net, so you see every connection.</p>
+      </div>
+      <div class="plate">
+        <h3>It does not invent symbols</h3>
+        <p>If a symbol is not in the library, the assistant builds nothing and names every missing component with its number of pins. An IC with no symbol of its own becomes a box, and it says so.</p>
+      </div>
+      <div class="plate">
+        <h3>It does not work offline</h3>
+        <p>The model lives in an online service. There are no local models in 1.0.1: in our measurements they more often built the circuit wrong and said “done”.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="setup" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Connecting</div>
+      <h2>Your service, your key</h2>
+      <p>Opir does not sell access to a model: you pay the service directly, at its own rates.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>1 · Choose the service</h3>
+        <p>Settings → Assistant: Anthropic (Claude) or OpenAI, or a service compatible with it such as OpenRouter.</p>
+      </div>
+      <div class="plate">
+        <h3>2 · Paste the key</h3>
+        <p>You create an API key in the service's console, console.anthropic.com or platform.openai.com. Opir keeps it in the macOS keychain.</p>
+      </div>
+      <div class="plate">
+        <h3>3 · Pick the model</h3>
+        <p>From the list the service gives. For Anthropic the default is Claude Opus 5.5, the model behind the shots on this page.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="data" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Data</div>
+      <h2>What leaves your Mac, and when</h2>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>To the service with each request</h3>
+        <ul>
+          <li>Your message</li>
+          <li>A description of the schematic: components, nets, check results</li>
+          <li>A picture of the sheet, if turned on in Settings</li>
+          <li>Attached pictures and the datasheet pages the assistant reads</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>Stays on your Mac</h3>
+        <ul>
+          <li>Documents and the datasheets in them</li>
+          <li>Conversations with the assistant, in the app's folder</li>
+          <li>The key, in the macOS keychain</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Your permission</h3>
+        <ul>
+          <li>Before the first request Opir asks for permission and names what will go</li>
+          <li>To take it back: Settings → Assistant → Sending to the service → Revoke</li>
+          <li>Without the assistant Opir sends nothing anywhere</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fineprint"><a href="../privacy/">Privacy →</a></p>
+  </div>
+</section>
+
+<section class="paper" id="mcp" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Already working in Claude Desktop or Claude Code?</h2>
+      <p>Connect Opir over MCP, and your client works with the schematics itself: several documents at once, files on disk, other tools in the same conversation. No key in Opir is needed for that.</p>
+      <div class="actions">
+        <a class="btn ghost" href="../mcp/">MCP →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Try it on a schematic of your own</h2>
+      <p>Free, early access. Drawing, the check and the parts list work at once; the assistant, once you add a key.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, requirements and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>Apple silicon or Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>What people usually ask</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>What does it cost?</summary>
+        <p>Opir is free for now. You pay the service whose key you pasted for the requests to the model, at its rates. What a conversation costs shows in the service's console.</p>
+      </details>
+      <details>
+        <summary>Which model should I pick?</summary>
+        <p>The one that handles tools and pictures best. We tested the assistant on Claude Opus 5.5, the model behind the shots on this page. Weaker models get connections wrong more often.</p>
+      </details>
+      <details>
+        <summary>Can I use a local model?</summary>
+        <p>Not in 1.0.1. In our measurements local models more often built the circuit wrong and still said “done”. They come back once they cope.</p>
+      </details>
+      <details>
+        <summary>Does the service train on my schematics?</summary>
+        <p>That is up to the service's rules. Under their terms, requests through the Anthropic and OpenAI APIs are not used to train models by default; check your service's current terms all the same.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Schematic diagrams, drawn to standard</span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

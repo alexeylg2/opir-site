@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Opir — schematic diagrams for macOS</title>
 <meta name="description" content="Opir is a schematic editor for macOS: drawings to ESKD with GOST or US symbols, an assistant that builds a circuit from a description, switchboards with a table of groups.">
-<link rel="stylesheet" href="../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -26,12 +26,12 @@
       </svg>
     </a>
     <nav>
-      <a href="#what">Features</a>
+      <a href="features/">Features</a>
+      <a href="assistant/">Assistant</a>
+      <a href="boards/">Boards</a>
+      <a href="library/">Library</a>
       <a href="cases/">Scenarios</a>
-      <a href="#assistant">Assistant</a>
-      <a href="ai/">MCP</a>
-      <a href="#standards">Standards</a>
-      <a href="#faq">Questions</a>
+      <a href="mcp/">MCP</a>
       <a href="changelog/">Journal</a>
     </nav>
     <div class="right">
@@ -43,19 +43,21 @@
 
 <section class="hero">
   <div class="wrap">
+    <div class="caps">A schematic editor for macOS</div>
     <h1>Schematic diagrams, drawn to standard.<br><b>You draw</b> — <em>the assistant helps.</em></h1>
-    <p class="lead">Opir is a schematic editor for macOS. A library of symbols, a frame and title block, a parts list, switchboards with a table of groups — and an assistant that builds a circuit from your description.</p>
+    <p class="lead">A library of 735 symbols, a frame and title block, a parts list, an electrical check, switchboards with a table of circuits — and an assistant that builds a schematic from a description.</p>
     <div class="actions">
-      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download for macOS</a>
-      <a class="btn ghost" href="#what">What it does</a>
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      <span class="btn ghost soon">Mac App Store <span class="tag">soon</span></span>
     </div>
-    <p class="note">macOS 15 or later</p>
+    <p class="note">Free, early access · macOS 15 or later · Ukrainian, Russian, English</p>
   </div>
 </section>
 
 <div class="stage">
   <div class="wrap">
-    <div class="window"><img src="../images/window-en.webp?v=1124a" width="1438" height="898" alt="The Opir window: a laboratory power supply schematic on an A3 sheet, the component library on the left, the list of nets on the right, one net picked"></div>
+    <div class="window"><img src="../images/window-gen-en.webp?v=1126a" data-large="../images/sheet-gen-en.webp?v=1126a" width="1438" height="898" alt="The Opir window: a square and triangle wave generator on TL072 on an A3 sheet, the library on the left, the nets on the right, the triangle net selected"></div>
+    <p class="caption">Square and triangle wave generator on TL072 · <a href="../files/generator-en.pdf">schematic and parts list in PDF</a> · <a href="../files/generator-en.zip" download>.opir file</a></p>
   </div>
 </div>
 
@@ -64,43 +66,55 @@
     <div class="head">
       <div class="caps">Who it is for</div>
       <h2>For the job you do</h2>
-      <p>Everyone has their own headache. Here is how Opir deals with yours.</p>
+      <p>Eight tasks, eight schematics. Each page shows how Opir takes yours from a blank sheet to a finished document.</p>
     </div>
-    <div class="who">
-      <a class="plate" href="students/">
-        <div class="caps">Students</div>
-        <h3>ESKD coursework</h3>
-        <p>The parts list is built from the schematic, the title block fills itself, and before the defence the assistant explains how the circuit works.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="plate" href="backup/">
-        <div class="caps">Homeowners</div>
-        <h3>Backup power</h3>
-        <p>A generator, a hybrid inverter and a battery on one drawing: nothing fed back into the grid, the backup groups added up.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="plate" href="repair/">
-        <div class="caps">Repair technicians</div>
-        <h3>Repair without a schematic</h3>
-        <p>Redraw the unit from its board, take the pinout from the datasheet, ask the assistant what to measure, and let the parts list remember what was replaced.</p>
-        <span class="more">Read more →</span>
-      </a>
-      <a class="plate" href="automation/">
-        <div class="caps">Control electricians</div>
-        <h3>Control cabinets</h3>
-        <p>Power and control circuits on one sheet, a reverser with interlocks, checked by the assistant.</p>
-        <span class="more">Read more →</span>
-      </a>
+    <div class="who four">
       <a class="plate" href="beginners/">
         <div class="caps">Beginners</div>
         <h3>Your first circuit</h3>
-        <p>An NE555 flasher explained by the assistant, and an AM receiver: the signal’s path from antenna to earphone.</p>
+        <p>A 555 flasher and an AM receiver: the assistant explains what each component does and where the signal goes.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="students/">
+        <div class="caps">Students</div>
+        <h3>ESKD coursework</h3>
+        <p>The parts list is built from the schematic, the title block fills itself, and the assistant helps you prepare for the defence.</p>
         <span class="more">Read more →</span>
       </a>
       <a class="plate" href="radio/">
         <div class="caps">Radio amateurs</div>
         <h3>Valve gear</h3>
-        <p>A single-ended 6P3S amp with a valve rectifier: valves to GOST, heaters by labels, the operating point checked by the assistant.</p>
+        <p>Tubes drawn in halves, as in old magazines, heaters by labels, the operating point checked by the assistant.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="makers/">
+        <div class="caps">Makers</div>
+        <h3>Arduino and ESP32</h3>
+        <p>Boards and modules with their pins as on the board, and a list of components to buy.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="repair/">
+        <div class="caps">Repair technicians</div>
+        <h3>Repair without a schematic</h3>
+        <p>Redraw a block from a photo of the board, take the pinout from the datasheet, ask the assistant what to measure.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="boards/">
+        <div class="caps">Electricians</div>
+        <h3>A flat's switchboard</h3>
+        <p>Breakers, RCDs, N and PE bars, a table of circuits with currents and cross-sections, a check that each breaker protects its wire.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="backup/">
+        <div class="caps">Homeowners</div>
+        <h3>Backup power</h3>
+        <p>A generator, a hybrid inverter and a battery on one schematic, with no backfeed into the grid.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="automation/">
+        <div class="caps">Control electricians</div>
+        <h3>Control cabinets</h3>
+        <p>Power and control circuits, a reversing starter with interlocks, one device across several sheets.</p>
         <span class="more">Read more →</span>
       </a>
     </div>
@@ -114,81 +128,94 @@
       <h2>A drawing board that understands the circuit</h2>
       <p>Opir knows what is connected to what: connections are nets, not just lines. That is why it keeps the parts list itself, checks the schematic and can talk about it with the assistant.</p>
     </div>
-    <div class="pillars">
-      <div class="plate">
+    <div class="pillars four">
+      <a class="plate" href="features/">
         <div class="sign" aria-hidden="true">
           <svg width="34" height="20" viewBox="0 0 34 20" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M1 10h7M26 10h7"/><rect x="8" y="5" width="18" height="10"/></svg>
         </div>
-        <h3>Drawings to standard</h3>
+        <h3>Drawing</h3>
         <p>The sheet looks the way it will print: black on white, a frame, a title block.</p>
         <ul>
-          <li>650 symbols, GOST or US</li>
           <li>The parts list compiles itself</li>
-          <li>Your own components and sheet forms</li>
-          <li>A part keeps its datasheet with it</li>
+          <li>Electrical check</li>
+          <li>PDF, SVG, PNG, netlists for KiCad and SPICE</li>
         </ul>
-      </div>
-      <div class="plate ai">
-        <div class="sign ai" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 26 26" fill="#B8F23A"><path d="M11 2l2.2 6.8L20 11l-6.8 2.2L11 20l-2.2-6.8L2 11l6.8-2.2z"/><path d="M20.5 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg>
+        <span class="more">Features →</span>
+      </a>
+      <a class="plate" href="library/">
+        <div class="sign" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M15 1v10M15 19v10M5 11h20M5 19h20"/></svg>
         </div>
-        <h3>Assistant</h3>
-        <p>Describe the circuit in words — it picks the parts, connects them and lays them out on the sheet.</p>
+        <h3>Library: 735</h3>
+        <p>Symbols drawn to ESKD (GOST) or in the American style.</p>
         <ul>
-          <li>Builds a circuit from a description</li>
-          <li>Digitises a photo of an old schematic</li>
-          <li>Checks and explains what it finds</li>
-          <li>Goes by the parts’ datasheets</li>
+          <li>Tubes, ICs, modules, switchboard devices</li>
+          <li>43 signal waveforms for schematics</li>
+          <li>Your own symbol from a sample</li>
         </ul>
-      </div>
-      <div class="plate">
+        <span class="more">Library →</span>
+      </a>
+      <a class="plate" href="boards/">
         <div class="sign" aria-hidden="true">
           <svg width="22" height="34" viewBox="0 0 22 34" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M11 1v8M11 25v8M11 25L3 11M8 6l6 6M14 6l-6 6"/></svg>
         </div>
         <h3>Switchboards</h3>
         <p>Breakers, RCDs, relays, N and PE bars — and everything the installer needs, on one sheet.</p>
         <ul>
-          <li>The table of groups works out current and voltage drop</li>
+          <li>Table of circuits: current and voltage drop</li>
           <li>Wire sections and colours</li>
-          <li>Checks: the breaker protects the wire, cables, colours</li>
+          <li>Cable ampacity per PUE:2026</li>
         </ul>
-      </div>
+        <span class="more">Switchboards →</span>
+      </a>
+      <a class="plate ai" href="assistant/">
+        <div class="sign ai" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="#B8F23A"><path d="M11 2l2.2 6.8L20 11l-6.8 2.2L11 20l-2.2-6.8L2 11l6.8-2.2z"/><path d="M20.5 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg>
+        </div>
+        <h3>Assistant and MCP</h3>
+        <p>Describe the circuit in words — it picks the components, connects them and lays them out on the sheet.</p>
+        <ul>
+          <li>Digitises a photo of an old schematic</li>
+          <li>Checks against the datasheets</li>
+          <li>Claude Desktop and Claude Code via MCP</li>
+        </ul>
+        <span class="more">Assistant →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="paper" id="library" style="padding-top:0">
+<section class="paper" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div class="caps">Library</div>
-      <h2>650 symbols</h2>
-      <p>The drawings are checked against the ESKD standards. Where the standard has no sign, as for modules, IGBTs or the TL431, the symbol follows the makers. Missing one? New Symbol from This… or the symbol editor.</p>
+      <div class="caps">How it works</div>
+      <h2>From a blank sheet to a document</h2>
     </div>
-    <div class="pillars small">
-      <div class="plate">
-        <h3>Switchboards and control</h3>
-        <p>Breakers, RCDs, surge protection, relays, contactors, meters, bars, transfer switches: 79 symbols, plus buttons, sensors and motors.</p>
-      </div>
-      <div class="plate">
-        <h3>ICs</h3>
-        <p>109: 74-series and CD4000 logic, amplifiers, power, memory, controllers. DIP numbers checked against the KiCad libraries.</p>
-      </div>
-      <div class="plate">
-        <h3>Arduino, ESP32, sensors</h3>
-        <p>Boards and modules with pins as on the board: Arduino Nano and Uno, ESP32, Raspberry Pi Pico, displays, DHT, HC-SR04, MPU-6050, motor drivers.</p>
-      </div>
-      <div class="plate">
-        <h3>Semiconductors</h3>
-        <p>96: diodes and arrays, bipolar and field-effect transistors, IGBTs, thyristors, optocouplers, a Hall element, to GOST 2.730.</p>
-      </div>
-      <div class="plate">
-        <h3>Valves</h3>
-        <p>51, with halves of the envelope as in old magazines. 6N2P, 6P14P, 6P3S, ECC83, EL34 come with pin numbers.</p>
-      </div>
-      <div class="plate">
-        <h3>Connectors and switching</h3>
-        <p>121: from terminals and D-Sub to USB, RJ45 and HDMI; buttons, switches, encoders, relays, reed contacts.</p>
-      </div>
+    <div class="how">
+      <figure>
+        <div class="shot plain"><img src="../images/step-search-en.webp?v=1126a" width="680" height="400" alt="A library search for op-amps: four op-amp symbols, and DA1.1 on the sheet beside them"></div>
+        <figcaption>
+          <div class="no">01</div>
+          <h3>Place the components</h3>
+          <p>Find a symbol in the library by its name and drag it onto the sheet. Opir gives it a designator itself.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot plain"><img src="../images/step-wire-en.webp?v=1126a" width="680" height="365" alt="Part of the generator: capacitors C7–C10 and switch SA2 joined by dashed lines, the wires not drawn yet"></div>
+        <figcaption>
+          <div class="no">02</div>
+          <h3>Connect</h3>
+          <p>Connections are nets. Until a wire is drawn, a net shows as a dashed line from pin to pin, so nothing gets lost.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot plain"><img src="../images/step-parts-en.webp?v=1126a" width="680" height="400" alt="The generator's parts list in the ESKD form: resistors, a switch, the title block"></div>
+        <figcaption>
+          <div class="no">03</div>
+          <h3>Get the document</h3>
+          <p>The parts list makes itself, the check finds unconnected pins, and the PDF prints with an ESKD frame.</p>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -198,56 +225,28 @@
     <div>
       <div class="caps">Assistant and MCP</div>
       <h2>Your model, your rules</h2>
-      <p class="lead">The assistant works through the model you choose and sees the same schematic you do: parts, nets, check results.</p>
-      <p class="more-on-dark"><a href="ai/">How to work with Opir in Claude Desktop and other AI apps →</a></p>
+      <p class="lead">The assistant sees the same schematic you do: components, nets, the results of the check. Drawing and checking work without it, offline.</p>
       <ul class="points">
+        <li><b>A schematic from a description</b><span>Describe what you need — the assistant picks the components from the library, connects them and lays them out on the sheet. You draw the wires.</span></li>
+        <li><b>Digitising and checking</b><span>A photo of an old schematic becomes an Opir schematic. The assistant checks against the components' datasheets and says apart what is only its own estimate.</span></li>
         <li><b>Your key, your service</b><span>Anthropic (Claude), OpenAI or a service compatible with it, with your own key. Opir asks for permission before the first request. Opir itself collects nothing.</span></li>
-        <li><b>A datasheet with its part</b><span>Drop a PDF on a part: it is kept inside the document, always at hand. The assistant takes the pinout and the ratings from it, not from memory.</span></li>
-        <li><b>Every edit is one undo step</b><span>What the assistant changed glows green on the sheet. Don’t like it — ⌘Z.</span></li>
-        <li><b>Honest about its limits</b><span>The assistant says apart what the program calculates and what is the model’s own judgement.</span></li>
-        <li><b>MCP for Claude Desktop and Claude Code</b><span>An outside client works with the open document through a local server, on 127.0.0.1 only. The Copy Client Configuration button in Settings gives the ready configuration — or write it by hand:</span>
-<div class="code">{ <i>"mcpServers"</i>: { <i>"opir"</i>: {
-  "command":
-  "/Applications/Opir.app/Contents/Helpers/opir",
-  "args": ["mcp"] } } }</div></li>
       </ul>
+      <p class="more-on-dark"><a href="assistant/">Assistant →</a> &nbsp; <a href="mcp/">MCP for Claude Desktop and Claude Code →</a></p>
     </div>
     <div class="panel"><div class="chat"><img src="../images/assistant-en.webp?v=1121b" width="558" height="778" alt="The assistant’s window: the timer relay’s delay worked out, a capacitor changed, and advice marked as the model’s own judgement"></div></div>
   </div>
 </section>
 
-<section class="paper" id="standards">
+<section class="paper" id="feedback">
   <div class="wrap">
-    <div class="head">
-      <div class="caps">Standards</div>
-      <h2>What follows a standard, and what is for reference</h2>
-      <p>A program for hobbyists and enthusiasts does not replace a design engineer. So we say plainly what you can rely on.</p>
-    </div>
-    <div class="honest">
-      <div class="plate">
-        <h3><span class="dot" style="background:#0E8F7A"></span>By the text of the standard</h3>
-        <ul>
-          <li>Symbols and letter codes — ESKD (the GOST 2 series)</li>
-          <li>Frame, title block, parts list</li>
-          <li>Wire colour codes</li>
-        </ul>
+    <div class="early">
+      <div>
+        <div class="caps">Early access</div>
+        <h2>Opir is free for now. In return — your feedback.</h2>
+        <p>This is early access: something may not work the way you expect, and something may still be missing. Tell us what you found — we read every message.</p>
+        <div class="kinds"><span>Bug</span><span>Idea or request</span><span>Missing symbol</span></div>
       </div>
-      <div class="plate">
-        <h3><span class="dot" style="background:#C77700"></span>For reference, with the source</h3>
-        <ul>
-          <li>Permissible cable current — PUE:2026, Ukraine’s installation code, with the table number</li>
-          <li>Voltage drop along a line</li>
-          <li>Total load and supply current</li>
-        </ul>
-      </div>
-      <div class="plate">
-        <h3><span class="dot" style="background:#8B8FA1"></span>Not checked</h3>
-        <ul>
-          <li>Short-circuit currents</li>
-          <li>Selectivity of protection</li>
-          <li>Grouped cables and temperature</li>
-        </ul>
-      </div>
+      <a class="btn phosphor" href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Send feedback</a>
     </div>
   </div>
 </section>
@@ -255,27 +254,22 @@
 <section class="paper" id="get" style="padding-top:0">
   <div class="wrap">
     <div class="get">
-      <h2>Download Opir</h2>
-      <p>A DMG image notarised by Apple; updates arrive inside the app. Free for now, in early access.</p>
-      <div class="actions">
-        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
-        <span class="btn ghost soon"><span class="tag">Soon</span> Mac App Store</span>
+      <h2>Get Opir</h2>
+      <p>Free, early access. Two ways — pick the one that suits you.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>A disk image from this site. Notarised by Apple; updates arrive inside the app.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>The version for Apple's store is on its way. Updates come through the App Store.</p>
+          <span class="btn ghost soon">Soon</span>
+        </div>
       </div>
-      <div class="reqs"><span>macOS 15 or later</span><span>Apple Silicon and Intel</span><span>UA · RU · EN</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="paper" id="feedback" style="padding-top:0">
-  <div class="wrap">
-    <div class="early">
-      <div>
-        <div class="caps">Early access</div>
-        <h2>Opir is still growing — help make it better</h2>
-        <p>The app is in early access: some things may not work the way you expect, and some may still be missing. Found a bug or have an idea for making it better? Write to us. We read every message.</p>
-        <div class="kinds"><span>Bug</span><span>Idea or request</span><span>Missing symbol</span></div>
-      </div>
-      <a class="btn phosphor" href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Send feedback</a>
+      <a class="more-link" href="download/">How they differ and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>UA · RU · EN</span></div>
     </div>
   </div>
 </section>
@@ -296,8 +290,8 @@
         <p>To the servers of the online service you chose in Settings, with your own key. Opir asks for permission before the first request. Opir itself collects nothing, and without the assistant it sends nothing anywhere.</p>
       </details>
       <details>
-        <summary>Why doesn’t the assistant draw the wires itself?</summary>
-        <p>It joins pins with nets — they show as dashed lines. A person lays the wires: the schematic is easier to read and check that way. A single net can be routed by a command.</p>
+        <summary>And for Windows?</summary>
+        <p>No. Opir is written for macOS; there are no versions for Windows or Linux.</p>
       </details>
       <details>
         <summary>Can I take a schematic to KiCad?</summary>
@@ -333,6 +327,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=1121b" defer></script>
+<script src="../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

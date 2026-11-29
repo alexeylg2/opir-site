@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бібліотека умовних позначень — Opir</title>
+<meta name="description" content="735 умовних графічних позначень за ГОСТ для принципових схем: пасивні, напівпровідники, мікросхеми, комутація, електрощит, радіолампи, форми сигналів. Американські накреслення, свій символ за зразком.">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/library/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/library/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/library/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/library/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/library/" hreflang="ru">RU</a><a href="/en/library/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Бібліотека</div>
+    <h1>735 умовних позначень.<br><b>За ГОСТ</b> — <em>готові до аркуша.</em></h1>
+    <p class="lead">Від резистора до ПЛК і радіоламп: усе нарисовано за ЄСКД, з виводами й літерними кодами. Американські накреслення там, де вони інші, форми сигналів, свій символ за зразком наявного.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+      <a class="btn ghost" href="../features/">Що вміє редактор</a>
+    </div>
+    <p class="note">Позначення на сторінці нарисовані самим Opir</p>
+  </div>
+</section>
+
+<section class="paper" id="groups">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Групи</div>
+      <h2>Що є в бібліотеці</h2>
+      <p>Десять груп, як у панелі бібліотеки. Тут — по вісім позначень із дев’яти, форми сигналів — нижче.</p>
+    </div>
+    <div class="libgroups">
+      <div class="plate">
+        <img src="../images/lib-passive.webp?v=1129b" width="480" height="309" alt="Резистор, потенціометр, полярний і змінний конденсатори, котушка з осердям, трансформатор із відводом, кварцовий резонатор, запобіжник">
+        <h3>Пасивні <span>65</span></h3>
+        <p>Резистори й потенціометри, конденсатори, котушки й трансформатори, кварци, запобіжники й розрядники.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-semis.webp?v=1129b" width="560" height="324" alt="Діод, стабілітрон, світлодіод, діодний міст, транзистор n-p-n, MOSFET із діодом, тиристор, оптрон">
+        <h3>Напівпровідники <span>96</span></h3>
+        <p>Діоди й мости, світлодіоди, біполярні й польові транзистори, IGBT, тиристори й симістори, оптрони.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-ics.webp?v=1129b" width="600" height="375" alt="Операційний підсилювач, елементи І-НЕ і НЕ з тригером Шмітта, стабілізатор, таймер 555, мікроконтролер ATtiny85, ШІМ-контролер UC3842, компаратор">
+        <h3>Мікросхеми <span>109</span></h3>
+        <p>Логіка серій 74 і CD4000, ОП і компаратори, стабілізатори, ШІМ-контролери, мікроконтролери, Arduino, ESP32, Raspberry Pi Pico.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-switching.webp?v=1129b" width="579" height="398" alt="Кнопка, перемикач, галетний перемикач, геркон, котушка реле, з’єднувач на чотири контакти, роз’єм USB-C, гніздо jack">
+        <h3>Комутація <span>132</span></h3>
+        <p>Кнопки й перемикачі, реле, геркони, з’єднувачі від клеми до USB-C, RJ45 і XLR, кінцевики й датчики наближення.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-panel.webp?v=1129b" width="600" height="380" alt="Автоматичні вимикачі на один і три полюси, ПЗВ, ПЗІП, котушка контактора, лічильник електроенергії, трансформатор струму, диференційний автомат">
+        <h3>Електрощит <span>99</span></h3>
+        <p>Автомати, ПЗВ і диференційні автомати, ПЗІП, контактори, реле часу й напруги, лічильники, АВР, ПЛК, шини N і PE.</p>
+        <a class="more" href="../boards/">Електрощити →</a>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-indicators.webp?v=1129b" width="513" height="311" alt="Лампа розжарювання, неонова лампа, дзвінок, люмінесцентна лампа, вольтметр, амперметр, осцилоскоп, сирена">
+        <h3>Індикатори <span>44</span></h3>
+        <p>Лампи й неон, світлодіодні й LCD-індикатори, дисплеї OLED, дзвінки й сирени, вимірювальні прилади.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-tubes.webp?v=1129b" width="600" height="364" alt="Тріод, пентод, променевий тетрод, кенотрон, індикатор настройки, газовий стабілітрон, фотоелемент, тиратрон">
+        <h3>Радіолампи <span>51</span></h3>
+        <p>Тріоди, пентоди, кенотрони, «магічне око», стабілітрони. Подвійні лампи є й половинками балона, у поширених — номери ніжок.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-sources.webp?v=1129b" width="600" height="274" alt="Гальванічний елемент, батарея, джерела постійної і змінної напруги, джерело струму, генератор постійного струму, елемент Пельтьє, модуль AC/DC">
+        <h3>Джерела живлення <span>12</span></h3>
+        <p>Батареї, джерела напруги й струму, генератор, елемент Пельтьє, модулі AC/DC і DC/DC.</p>
+      </div>
+      <div class="plate">
+        <img src="../images/lib-other.webp?v=1129b" width="600" height="293" alt="Трифазний двигун, двигун постійного струму, антена, гучномовець, мікрофон, підсилювач і фільтр як блоки, сервопривід">
+        <h3>Інше <span>84</span></h3>
+        <p>Двигуни й вентилятори, антени, мікрофони й гучномовці, блоки для структурних схем, модулі й датчики для Arduino.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="desk" id="details">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Подробиці</div>
+      <h2>Не просто картинки</h2>
+      <p>Кожне позначення знає свої виводи, літерний код і як воно поводиться в переліку.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · СЕКЦІЇ</div>
+        <h3>Мікросхема — один компонент, секції окремо</h3>
+        <p>Чотири елементи 2І-НЕ CD4011 — це DD4.1…DD4.4: кожен зі своїми номерами виводів, ставиться там, де він потрібен на схемі. Живлення логіки приховане й з’єднується з мережею за іменем. Лампа 6Н2П — два тріоди й накал окремими секціями, з номерами ніжок.</p>
+        <p>Так само зроблено ОП і компаратори, реле й контактори (котушка й контакти), перемикачі на кілька напрямків — усього 103 позначення. У 186 номери виводів збігаються з корпусом.</p>
+      </div>
+      <div class="shot plain"><img src="../images/lib-units.webp?v=1129a" width="600" height="262" alt="Чотири елементи 2І-НЕ DD4.1–DD4.4 з номерами виводів і лампа 6Н2П: дві половинки VL8.1, VL8.2 і накал VL8.3"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · ГОСТ І US</div>
+        <h3>Американські накреслення — де вони інші</h3>
+        <p>73 позначення мають другий вигляд: резистор зигзагом, діод залитим трикутником, ОП трикутником. Перемикається для всього документа («Символи» у властивостях аркуша) або для одного компонента («Графіка» в його властивостях). Решта символів однакові для обох.</p>
+      </div>
+      <div class="shot plain pair">
+        <span class="tag">ГОСТ</span>
+        <img src="../images/lib-gost.webp?v=1129a" width="600" height="109" alt="Резистор, потенціометр, полярний конденсатор, трансформатор, діод, світлодіод, симістор і ОП за ГОСТ">
+        <span class="tag">US</span>
+        <img src="../images/lib-us.webp?v=1129a" width="600" height="109" alt="Ті самі вісім позначень в американському накресленні: резистор зигзагом, залиті діоди, ОП трикутником">
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · ФОРМИ СИГНАЛІВ</div>
+        <h3>Який сигнал у вузлі</h3>
+        <p>43 знаки за ГОСТ 2.721 і осцилограми: синус, меандр, пилка, ШІМ, випрямлена напруга, імпульси, модуляція, перехідні процеси. Ставляться біля проводу, під знаком — підпис: 5 В, 1 кГц. Виводів і позиційного позначення не мають, у перелік не потрапляють.</p>
+      </div>
+      <div class="shot plain"><img src="../images/lib-signals.webp?v=1129a" width="600" height="176" alt="Вісім форм сигналів: синусоїда, меандр, трикутник, пилка, ШІМ, двопівперіодне випрямлення, амплітудна модуляція, затухаючі коливання"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · ПОШУК</div>
+        <h3>Знайти за назвою на будь-якій мові</h3>
+        <p>Пошук розуміє українську, російську й англійську назви, літерний код і ключові слова: «тиристор», «thyristor» і VS знаходять те саме. Результати — за групами, а те, що вже стоїть на схемі, — першим.</p>
+        <p>Часті символи позначте зірочкою — вони зберуться у «Вибраному» вгорі панелі. Порядок груп змінюється перетягуванням.</p>
+      </div>
+      <div class="shot"><img src="../images/lib-search.webp?v=1129a" width="480" height="560" alt="Панель бібліотеки: за словом «тиристор» знайдено вісім напівпровідників і одну форму сигналу"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · СВІЙ СИМВОЛ</div>
+        <h3>Бракує позначення — зробіть зі схожого</h3>
+        <p>«Створити за зразком…» у контекстному меню символу відкриває редактор: лінії, прямокутники, кола, текст, виводи з номерами й іменами, секції. Нове позначення потрапляє в «Мої символи».</p>
+        <p>«Змінити компонент…» змінює символ одного компонента на схемі, а бібліотечний лишається як був. Коли позначення в бібліотеці перемалюють, «Оновити символи і форми з бібліотеки» перенесе нове накреслення в старий документ — коли ви захочете.</p>
+      </div>
+      <div class="shot"><img src="../images/lib-editor.webp?v=1129a" width="1098" height="790" alt="Редактор символу: здвоєний ОП, виводи 2, 3 і 1 з іменами, праворуч назви українською, російською й англійською, літерний код DA і секції"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="honest">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Чесно</div>
+      <h2>Чого в бібліотеці немає</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Корпусів для плат</h3>
+        <p>Opir креслить принципові схеми. Посадкових місць і корпусів для друкованих плат у ньому немає — для плати є netlist у KiCad.</p>
+      </div>
+      <div class="plate">
+        <h3>Кожної моделі окремо</h3>
+        <p>Транзистори, діоди, конденсатори — загальними позначеннями, модель пишете в номіналі. Окремі символи мають мікросхеми й лампи, де різняться виводи.</p>
+      </div>
+      <div class="plate">
+        <h3>Вигаданих символів</h3>
+        <p>Асистент не малює позначення сам: якщо потрібного немає, він зупиняється й каже, якого бракує і скільки в нього виводів.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Бракує позначення?</h2>
+      <p>Напишіть, яке саме і де воно трапляється, — бібліотека росте з кожним оновленням. А поки можна зробити своє за зразком.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Завантажити DMG</a>
+        <a class="btn ghost" href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Попросити позначення</a>
+      </div>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>Apple або Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Питання</div>
+      <h2>Що зазвичай питають</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Що станеться з моїми схемами, коли позначення перемалюють?</summary>
+        <p>Нічого. Документ зберігає копії своїх символів і виглядає так, як ви його зберегли. Нове накреслення з’явиться в ньому, лише коли ви оберете «Оновити символи і форми з бібліотеки».</p>
+      </details>
+      <details>
+        <summary>Мої символи відкриються в іншої людини?</summary>
+        <p>Так. Файл .opir несе копії всіх символів, що стоять на схемі, — і бібліотечних, і ваших. Схема відкриється в іншому Opir такою, як є.</p>
+      </details>
+      <details>
+        <summary>Чи є символи за ДСТУ або IEC?</summary>
+        <p>Українські стандарти ЄСКД — це ДСТУ ГОСТ, і позначення в них ті самі, що в ГОСТ. Другий набір накреслень — американський (US). Окремого набору IEC немає.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Принципові схеми за ЄСКД</span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

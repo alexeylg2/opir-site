@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Valve gear: a single-ended 6P3S amplifier, rectifier, heaters — Opir</title>
 <meta name="description" content="Triodes, pentodes, rectifier valves and output transformers to GOST. Redraw a circuit from an old magazine, and the assistant checks the valves’ operating point and anode dissipation. Opir for macOS.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,17 +26,17 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/radio/" hreflang="uk">UA</a><a href="/ru/radio/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
@@ -47,7 +47,7 @@
     <h1>Valve sound<br><b>starts</b> <em>with a drawing.</em></h1>
     <p class="lead">Triodes, pentodes, rectifier valves, output transformers, all in the library to GOST. Redraw a circuit from an old magazine, and the assistant checks the valves’ operating point and anode dissipation.</p>
     <div class="actions">
-      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download for macOS</a>
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
       <a class="btn ghost" href="../../files/tube-en.pdf">Sample: a single-ended amp, PDF</a>
     </div>
     <p class="note">macOS 15 or later</p>
@@ -56,7 +56,7 @@
 
 <div class="stage">
   <div class="wrap">
-    <div class="window sheetshot"><img src="../../images/tube-en.jpg?v=1124a" width="1800" height="1273" alt="A single-ended amplifier on 6N2P and 6P3S with a 6Ts4P rectifier supply"></div>
+    <div class="window sheetshot"><img src="../../images/tube-en.webp?v=1129a" width="1800" height="1273" alt="A single-ended amplifier on 6N2P and 6P3S with a 6Ts4P rectifier supply"></div>
   </div>
 </div>
 
@@ -72,19 +72,19 @@
       <div class="words">
         <div class="no">QUESTION 1</div>
         <h3>“The circuit in the old magazine is barely legible”</h3>
-        <p>Photograph the page and put it under the sheet. The assistant reads the parts and nets and places them as on the original; you lay the wires yourself against the picture. Values it can’t make out on the photo, it marks as doubtful.</p>
+        <p>Photograph the page and put it under the sheet. The assistant reads the components and nets and places them as on the original; you lay the wires yourself against the picture. Whatever it can’t make out on the photo, it marks as doubtful.</p>
       </div>
-      <div class="shot"><img src="../../images/tube-digitise-en.webp?v=1123a" width="1438" height="898" alt="A 6S4 and 6P14P push-pull amplifier from an old magazine under the sheet, the valves and parts placed over it, the assistant’s answer on the right"></div>
+      <div class="shot"><img src="../../images/tube-digitise-en.webp?v=1129a" width="1438" height="898" alt="An old magazine page with a 6N2P and 6P3S amplifier under the sheet, the valves and components placed over it; on the right the assistant’s report: what it read and what to check"></div>
     </article>
 
     <article class="sheet">
       <div class="words">
         <div class="no">QUESTION 2</div>
         <h3>“Is the valve overloaded?”</h3>
-        <p>The assistant works out the 6P3S’s operating point from the drawing: cathode bias on R6, anode current, anode dissipation at over 90 % of the limit. And it spots what is easy to miss: only the screen and first-stage currents flow through R7, so the “+250 V” rail sits at about 290 V. It takes the valve data from memory and says so.</p>
+        <p>The assistant works out the 6P3S’s operating point from the drawing: cathode bias on R6, anode current, anode dissipation right at the limit, with almost no margin. Separately, as its own remarks, it names what is easy to miss: the screen fed through a 1 kΩ R7, the rectifier current, the power in R6, the output transformer, and suggests fixes. It takes the valve data from memory and says so.</p>
         <div class="ask"><b>Request</b>Check the output stage: what operating point does the 6P3S run at, and is the anode dissipation within limits? Don’t change anything.</div>
       </div>
-      <div class="shot"><img src="../../images/tube-ask-en.webp?v=1124a" width="1438" height="898" alt="The assistant checks the 6P3S operating point: cathode bias, anode current and dissipation, screen voltage"></div>
+      <div class="shot"><img src="../../images/tube-ask-en.webp?v=1129a" width="1438" height="898" alt="The assistant checks the 6P3S operating point: anode dissipation near the limit, and its own remarks on what else to check"></div>
     </article>
 
     <article class="sheet">
@@ -93,7 +93,7 @@
         <h3>“Heaters and supply without a cobweb”</h3>
         <p>All the heaters go by the labels H1 and H2 from the heater winding, the HT by the signs “+300 V” and “+250 V”. The drawing stays readable, and the program knows what connects to what: one name, one net. The 6N2P’s heater and its screen (pin 9) sit apart as a section of their own, by the power supply.</p>
       </div>
-      <div class="shot plain"><img src="../../images/tube-psu-en.jpg?v=1124a" width="1300" height="533" alt="The power supply: a centre-tapped mains transformer, the 6Ts4P rectifier, the C4-R7-C5 filter, the heater transformer and the labels H1, H2"></div>
+      <div class="shot plain"><img src="../../images/tube-psu-en.webp?v=1129a" width="1300" height="533" alt="The power supply: a centre-tapped mains transformer, the 6Ts4P rectifier, the C4-R7-C5 filter, the heater transformer and the labels H1, H2"></div>
     </article>
 
     <article class="sheet">
@@ -102,7 +102,7 @@
         <h3>“What do I buy and what do I wind?”</h3>
         <p>The parts list builds itself from the drawing: valves, transformers, 450 V capacitors, resistors, each with its value. A double triode is one line however many of its sections are on the sheet. The bill of materials saves as CSV.</p>
       </div>
-      <div class="shot top"><img src="../../images/tube-list-en.jpg?v=1124a" width="1060" height="1500" alt="The amplifier’s parts list: capacitors, resistors, transformers, valves"></div>
+      <div class="shot top"><img src="../../images/tube-list-en.webp?v=1129a" width="1060" height="1500" alt="The amplifier’s parts list: capacitors, resistors, transformers, valves"></div>
     </article>
   </div>
 </section>
@@ -208,6 +208,6 @@
   </div>
 </footer>
 
-<script src="../../assets/site.js?v=1121b" defer></script>
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

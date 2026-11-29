@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Backup power for a house: generator, inverter, switchboard drawing — Opir</title>
 <meta name="description" content="A switchboard drawing with a generator and a hybrid inverter, to ESKD: no feeding back into the grid, the backup groups added up, checked by the assistant. Opir for macOS.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,17 +26,17 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/backup/" hreflang="uk">UA</a><a href="/ru/backup/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
@@ -47,7 +47,7 @@
     <h1>The grid goes down.<br><b>The house</b> <em>keeps running.</em></h1>
     <p class="lead">A generator, a hybrid inverter, a battery, and a switchboard drawing an electrician can wire from without guessing. Opir draws it to ESKD and adds up the groups’ load; the assistant checks that nothing feeds back into the grid.</p>
     <div class="actions">
-      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download for macOS</a>
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
       <a class="btn ghost" href="../../files/backup-en.pdf">Sample board, PDF</a>
     </div>
     <p class="note">macOS 15 or later</p>
@@ -56,7 +56,7 @@
 
 <div class="stage">
   <div class="wrap">
-    <div class="window sheetshot"><img src="../../images/backup-en.jpg?v=1122a" width="1800" height="1273" alt="A private house switchboard on an A3 sheet: the grid and the generator through a changeover switch, a hybrid inverter with its battery, backup and ordinary groups"></div>
+    <div class="window sheetshot"><img src="../../images/backup-en.webp?v=1129a" width="1800" height="1273" alt="A private house switchboard on an A3 sheet: the grid and the generator through a changeover switch, a hybrid inverter with its battery, backup and ordinary groups"></div>
   </div>
 </div>
 
@@ -74,7 +74,7 @@
         <h3>“Could my generator hurt a line worker?”</h3>
         <p>A generator or power station plugged into a socket with a double-plug cable sends voltage back into the grid, where people are working. The drawing shows how to rule that out: the grid and the generator meet only at the changeover switch QS1, I–0–II, which breaks both L and N. They cannot be on together.</p>
       </div>
-      <div class="shot plain"><img src="../../images/backup-switch-en.jpg?v=1122a" width="1100" height="718" alt="The grid through the voltage relay KV1 and the generator G1 through the breaker QF2 meet only at the changeover switch QS1, I–0–II"></div>
+      <div class="shot plain"><img src="../../images/backup-switch-en.webp?v=1129a" width="1100" height="741" alt="The grid through the voltage relay KV1 and the generator G1 through the breaker QF2 meet only at the changeover switch QS1, I–0–II"></div>
     </article>
 
     <article class="sheet">
@@ -83,16 +83,16 @@
         <h3>“Is the inverter big enough?”</h3>
         <p>Boiler, fridge, pump, lights and router on a backup bus of their own behind the hybrid inverter. The table of groups gives each line’s load; the assistant adds up the backup groups and sets them against the inverter: 1.7 kW against 5 kW, three times the headroom. It also estimates how many hours the battery lasts.</p>
       </div>
-      <div class="shot plain"><img src="../../images/backup-inverter-en.jpg?v=1122a" width="1300" height="923" alt="The hybrid inverter: rectifier U1 charges battery GB1, inverter U2 feeds the backup groups for the boiler, fridge, pump and lights"></div>
+      <div class="shot plain"><img src="../../images/backup-inverter-en.webp?v=1129a" width="1300" height="838" alt="The hybrid inverter: rectifier U1 charges battery GB1, inverter U2 feeds the backup groups for the boiler, fridge, pump and lights"></div>
     </article>
 
     <article class="sheet">
       <div class="words">
         <div class="no">QUESTION 3</div>
         <h3>“Can the generator run the whole house?”</h3>
-        <p>Usually not, and it is better to know before the first outage. Check Schematic adds up the groups behind the generator’s breaker and warns: 46.7 A on a 16 A breaker. The assistant explains the options: feed the generator to the inverter only, limit the charging current, or switch off the water heater and washing machine while it runs. The choice is yours.</p>
+        <p>Usually not, and it is better to know before the first outage. Check Schematic adds up the groups behind the generator’s breaker and warns: 46.7 A on a 16 A breaker. The assistant offers options: switch off the water heater and some of the sockets while the generator runs, limit the inverter’s charging current, or even feed the generator to the inverter only or get a bigger one. It does not hide the warning: it leaves the demand factor on QF2 alone, because the overload is real. The choice is yours.</p>
       </div>
-      <div class="shot top"><img src="../../images/backup-table-en.jpg?v=1122a" width="1060" height="1500" alt="The house board’s table of groups: breakers, cables, load, current and voltage drop of every line"></div>
+      <div class="shot top"><img src="../../images/backup-table-en.webp?v=1129a" width="1060" height="1500" alt="The house board’s table of groups: breakers, cables, load, current and voltage drop of every line"></div>
     </article>
 
     <article class="sheet">
@@ -102,7 +102,7 @@
         <p>An A3 sheet to ESKD instead of a sketch on a napkin: every device with its designation and rating, wire colours, named lines, a table of groups with cables. Before the visit, ask the assistant to check it: it tells apart what the program sees and what is its own estimate, such as earthing, the inverter’s bypass relay or the pump’s starting current.</p>
         <div class="ask"><b>Request</b>Check the backup supply: can the generator or the inverter feed back into the grid, is the 5 kW inverter enough for the backup groups, and can the 3 kW generator run the house?</div>
       </div>
-      <div class="shot"><img src="../../images/backup-ask-en.webp?v=1122a" width="1438" height="881" alt="The assistant checks the house board: the generator and the grid meet only at the I–0–II switch, nothing feeds back"></div>
+      <div class="shot"><img src="../../images/backup-ask-en.webp?v=1129a" width="1438" height="898" alt="The assistant checks the house board: the grid and the generator meet only at the I–0–II switch QS1, the inverter feeds only the backup groups, so nothing feeds back into the grid"></div>
     </article>
   </div>
 </section>
@@ -116,7 +116,7 @@
     <div class="pillars small">
       <div class="plate">
         <h3>Inverter and generator to GOST</h3>
-        <p>Inverter, rectifier and rectifier-inverter to GOST 2.737, generator to GOST 2.722, with + and − and L and N leads, so you draw the actual wiring.</p>
+        <p>Inverter, rectifier and rectifier-inverter to GOST 2.737, generator to GOST 2.722, a solar panel, with + and − and L and N leads, so you draw the actual wiring.</p>
       </div>
       <div class="plate">
         <h3>ATS and manual changeover</h3>
@@ -212,6 +212,6 @@
   </div>
 </footer>
 
-<script src="../../assets/site.js?v=1121b" defer></script>
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

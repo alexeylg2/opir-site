@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Opir — принципиальные схемы по ЕСКД для macOS</title>
 <meta name="description" content="Opir — редактор принципиальных электрических схем для macOS: чертёж по ЕСКД, ассистент, который собирает схему по описанию, электрощиты с таблицей групп.">
-<link rel="stylesheet" href="../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../assets/site.css?v=1130a">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -26,12 +26,12 @@
       </svg>
     </a>
     <nav>
-      <a href="#what">Возможности</a>
+      <a href="features/">Возможности</a>
+      <a href="assistant/">Ассистент</a>
+      <a href="boards/">Щиты</a>
+      <a href="library/">Библиотека</a>
       <a href="cases/">Сценарии</a>
-      <a href="#assistant">Ассистент</a>
-      <a href="ai/">MCP</a>
-      <a href="#standards">Стандарты</a>
-      <a href="#faq">Вопросы</a>
+      <a href="mcp/">MCP</a>
       <a href="changelog/">Журнал</a>
     </nav>
     <div class="right">
@@ -43,19 +43,21 @@
 
 <section class="hero">
   <div class="wrap">
+    <div class="caps">Редактор электрических схем для macOS</div>
     <h1>Принципиальные схемы по ЕСКД.<br><b>Чертите вы</b> — <em>помогает ассистент.</em></h1>
-    <p class="lead">Opir — редактор электрических схем для macOS. Библиотека условных обозначений, рамка и основная надпись, перечень элементов, электрощиты с таблицей групп — и ассистент, который собирает схему по описанию.</p>
+    <p class="lead">Библиотека из 735 условных обозначений, рамка и основная надпись, перечень элементов, проверка схемы, электрощиты с таблицей групп — и ассистент, который собирает схему по описанию.</p>
     <div class="actions">
-      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать для macOS</a>
-      <a class="btn ghost" href="#what">Что умеет</a>
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Скачать DMG</a>
+      <span class="btn ghost soon">Mac App Store <span class="tag">скоро</span></span>
     </div>
-    <p class="note">macOS 15 и новее</p>
+    <p class="note">Бесплатно, ранний доступ · macOS 15 и новее · украинский, русский, английский</p>
   </div>
 </section>
 
 <div class="stage">
   <div class="wrap">
-    <div class="window"><img src="../images/window-ru.webp?v=1124a" width="1438" height="898" alt="Окно Opir: схема лабораторного блока питания на листе А3, библиотека компонентов слева, список сетей справа, одна сеть выделена"></div>
+    <div class="window"><img src="../images/window-gen-ru.webp?v=1126a" data-large="../images/sheet-gen-ru.webp?v=1126a" width="1438" height="898" alt="Окно Opir: генератор прямоугольных и треугольных сигналов на TL072 на листе А3, библиотека слева, сети справа, сеть треугольного сигнала выделена"></div>
+    <p class="caption">Генератор прямоугольных и треугольных сигналов на TL072 · <a href="../files/generator-ru.pdf">схема и перечень в PDF</a> · <a href="../files/generator-ru.zip" download>файл .opir</a></p>
   </div>
 </div>
 
@@ -64,43 +66,55 @@
     <div class="head">
       <div class="caps">Для кого</div>
       <h2>Под вашу задачу</h2>
-      <p>У каждого своя боль. Вот как Opir закрывает вашу.</p>
+      <p>Восемь задач, восемь схем. Каждая страница показывает, как Opir ведёт вашу от чистого листа до готового документа.</p>
     </div>
-    <div class="who">
-      <a class="plate" href="students/">
-        <div class="caps">Студентам</div>
-        <h3>Курсовой по ЕСКД</h3>
-        <p>Перечень ПЭ3 строится по схеме, основная надпись заполняется сама, а перед защитой ассистент объясняет, как работает схема.</p>
-        <span class="more">Подробнее →</span>
-      </a>
-      <a class="plate" href="backup/">
-        <div class="caps">Владельцам домов</div>
-        <h3>Резервное питание</h3>
-        <p>Генератор, гибридный инвертор и аккумулятор на одной схеме: без обратной подачи в сеть, с расчётом резервных групп.</p>
-        <span class="more">Подробнее →</span>
-      </a>
-      <a class="plate" href="repair/">
-        <div class="caps">Ремонтникам</div>
-        <h3>Ремонт без схемы</h3>
-        <p>Перерисуйте блок с платы, возьмите цоколёвку из даташита, спросите ассистента, что мерить, а перечень запомнит, что меняли.</p>
-        <span class="more">Подробнее →</span>
-      </a>
-      <a class="plate" href="automation/">
-        <div class="caps">Автоматчикам</div>
-        <h3>Шкафы управления</h3>
-        <p>Силовая цепь и цепь управления на одном листе, реверс с блокировками, проверка ассистентом.</p>
-        <span class="more">Подробнее →</span>
-      </a>
+    <div class="who four">
       <a class="plate" href="beginners/">
         <div class="caps">Новичкам</div>
         <h3>Первая схема</h3>
-        <p>Мигалка на NE555 с пояснениями ассистента и AM-приёмник: путь сигнала от антенны до наушника.</p>
+        <p>Мигалка на NE555 и AM-приёмник: ассистент объясняет, как работает каждый компонент и куда идёт сигнал.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="students/">
+        <div class="caps">Студентам</div>
+        <h3>Курсовой по ЕСКД</h3>
+        <p>Перечень элементов строится по схеме, основная надпись заполняется сама, ассистент поможет подготовиться к защите.</p>
         <span class="more">Подробнее →</span>
       </a>
       <a class="plate" href="radio/">
         <div class="caps">Радиолюбителям</div>
         <h3>Ламповая техника</h3>
-        <p>Однотактник на 6П3С с кенотроном: лампы по ГОСТ, накал метками, проверка режима ассистентом.</p>
+        <p>Лампы половинками баллона, как в старых журналах, накал метками, проверка режима ассистентом.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="makers/">
+        <div class="caps">Мейкерам</div>
+        <h3>Arduino и ESP32</h3>
+        <p>Платы и модули с выводами, как на плате, и перечень компонентов для закупки.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="repair/">
+        <div class="caps">Ремонтникам</div>
+        <h3>Ремонт без схемы</h3>
+        <p>Перерисуйте блок по фото платы, возьмите цоколёвку из даташита, спросите ассистента, что мерить.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="boards/">
+        <div class="caps">Электрикам</div>
+        <h3>Щит квартиры</h3>
+        <p>Автоматы, УЗО, шины N и PE, таблица групп с токами и сечениями, проверка «автомат защищает провод».</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="backup/">
+        <div class="caps">Владельцам домов</div>
+        <h3>Резервное питание</h3>
+        <p>Генератор, гибридный инвертор и аккумулятор на одной схеме, без обратной подачи в сеть.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="automation/">
+        <div class="caps">Автоматчикам</div>
+        <h3>Шкафы управления</h3>
+        <p>Силовая цепь и цепь управления, реверс с блокировками, один аппарат на разных листах.</p>
         <span class="more">Подробнее →</span>
       </a>
     </div>
@@ -114,81 +128,94 @@
       <h2>Чертёжная доска, которая понимает схему</h2>
       <p>Opir знает, что с чем соединено: соединения — это сети, а не просто линии. Поэтому он сам ведёт перечень элементов, проверяет схему и может говорить о ней с ассистентом.</p>
     </div>
-    <div class="pillars">
-      <div class="plate">
+    <div class="pillars four">
+      <a class="plate" href="features/">
         <div class="sign" aria-hidden="true">
           <svg width="34" height="20" viewBox="0 0 34 20" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M1 10h7M26 10h7"/><rect x="8" y="5" width="18" height="10"/></svg>
         </div>
-        <h3>Чертёж по ЕСКД</h3>
+        <h3>Чертёж</h3>
         <p>Лист выглядит так, как его напечатают: чёрное на белом, рамка, основная надпись.</p>
         <ul>
-          <li>650 условных обозначений, ГОСТ или US</li>
           <li>Перечень элементов составляется сам</li>
-          <li>Свои компоненты и формы рамок</li>
-          <li>Даташит хранится вместе с деталью</li>
+          <li>Проверка схемы</li>
+          <li>PDF, SVG, PNG, netlist для KiCad и SPICE</li>
         </ul>
-      </div>
-      <div class="plate ai">
-        <div class="sign ai" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 26 26" fill="#B8F23A"><path d="M11 2l2.2 6.8L20 11l-6.8 2.2L11 20l-2.2-6.8L2 11l6.8-2.2z"/><path d="M20.5 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg>
+        <span class="more">Возможности →</span>
+      </a>
+      <a class="plate" href="library/">
+        <div class="sign" aria-hidden="true">
+          <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M15 1v10M15 19v10M5 11h20M5 19h20"/></svg>
         </div>
-        <h3>Ассистент</h3>
-        <p>Опишите схему словами — он подберёт детали, соединит их и расставит на листе.</p>
+        <h3>Библиотека: 735</h3>
+        <p>Условные обозначения по ЕСКД или в американском виде.</p>
         <ul>
-          <li>Собирает схему по описанию</li>
-          <li>Оцифровывает фото старой схемы</li>
-          <li>Проверяет и объясняет найденное</li>
-          <li>Сверяется с даташитами деталей</li>
+          <li>Лампы, микросхемы, модули, щит</li>
+          <li>43 формы сигналов для схем</li>
+          <li>Свой символ по образцу</li>
         </ul>
-      </div>
-      <div class="plate">
+        <span class="more">Библиотека →</span>
+      </a>
+      <a class="plate" href="boards/">
         <div class="sign" aria-hidden="true">
           <svg width="22" height="34" viewBox="0 0 22 34" fill="none" stroke="#1C1D26" stroke-width="1.6" stroke-linecap="round"><path d="M11 1v8M11 25v8M11 25L3 11M8 6l6 6M14 6l-6 6"/></svg>
         </div>
         <h3>Электрощиты</h3>
         <p>Автоматы, УЗО, реле, шины N и PE — и всё, что нужно монтажнику, на одном листе.</p>
         <ul>
-          <li>Таблица групп считает ток и потерю напряжения</li>
+          <li>Таблица групп: ток и потеря напряжения</li>
           <li>Сечения и цвета проводов</li>
-          <li>Проверка «автомат защищает провод», кабелей и цветов</li>
+          <li>Допустимый ток по ПУЭ:2026</li>
         </ul>
-      </div>
+        <span class="more">Электрощиты →</span>
+      </a>
+      <a class="plate ai" href="assistant/">
+        <div class="sign ai" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 26 26" fill="#B8F23A"><path d="M11 2l2.2 6.8L20 11l-6.8 2.2L11 20l-2.2-6.8L2 11l6.8-2.2z"/><path d="M20.5 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/></svg>
+        </div>
+        <h3>Ассистент и MCP</h3>
+        <p>Опишите схему словами — он подберёт компоненты, соединит их и расставит на листе.</p>
+        <ul>
+          <li>Оцифровывает фото старой схемы</li>
+          <li>Проверяет и сверяется с даташитами</li>
+          <li>Claude Desktop и Claude Code через MCP</li>
+        </ul>
+        <span class="more">Ассистент →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="paper" id="library" style="padding-top:0">
+<section class="paper" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="head">
-      <div class="caps">Библиотека</div>
-      <h2>650 условных обозначений</h2>
-      <p>Рисунки сверены со стандартами ЕСКД. Где стандарт знака не имеет — для модулей, IGBT или TL431 — символ такой, как рисуют производители. Не хватает своего — «Создать по образцу…» или редактор символов.</p>
+      <div class="caps">Как это работает</div>
+      <h2>От чистого листа до документа</h2>
     </div>
-    <div class="pillars small">
-      <div class="plate">
-        <h3>Щит и автоматика</h3>
-        <p>Автоматы, УЗО, УЗИП, реле, контакторы, счётчики, шины, АВР — 79 обозначений, а ещё кнопки, датчики и двигатели.</p>
-      </div>
-      <div class="plate">
-        <h3>Микросхемы</h3>
-        <p>109: логика серий 74 и CD4000, усилители, питание, память, контроллеры. Номера DIP сверены с библиотеками KiCad.</p>
-      </div>
-      <div class="plate">
-        <h3>Arduino, ESP32, датчики</h3>
-        <p>Платы и модули с выводами, как на плате: Arduino Nano и Uno, ESP32, Raspberry Pi Pico, дисплеи, DHT, HC-SR04, MPU-6050, драйверы двигателей.</p>
-      </div>
-      <div class="plate">
-        <h3>Полупроводники</h3>
-        <p>96: диоды и сборки, биполярные и полевые транзисторы, IGBT, тиристоры, оптроны, датчик Холла — по ГОСТ 2.730.</p>
-      </div>
-      <div class="plate">
-        <h3>Лампы</h3>
-        <p>51: с половинками баллона, как в старых журналах. 6Н2П, 6П14П, 6П3С, ECC83, EL34 — с номерами ножек.</p>
-      </div>
-      <div class="plate">
-        <h3>Соединители и коммутация</h3>
-        <p>121: от клемм и D-Sub до USB, RJ45 и HDMI; кнопки, переключатели, энкодеры, реле, герконы.</p>
-      </div>
+    <div class="how">
+      <figure>
+        <div class="shot plain"><img src="../images/step-search-ru.webp?v=1126a" width="680" height="400" alt="Поиск «операционный» в библиотеке: четыре обозначения операционных усилителей, рядом на листе DA1.1"></div>
+        <figcaption>
+          <div class="no">01</div>
+          <h3>Поставьте компоненты</h3>
+          <p>Найдите обозначение в библиотеке по названию и перетащите на лист. Позиционное обозначение Opir поставит сам.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot plain"><img src="../images/step-wire-ru.webp?v=1126a" width="680" height="360" alt="Часть генератора: конденсаторы C7–C10 и переключатель SA2 соединены пунктиром, провода ещё не проложены"></div>
+        <figcaption>
+          <div class="no">02</div>
+          <h3>Соедините</h3>
+          <p>Соединения — это сети. Пока провод не проложен, сеть видна пунктиром от вывода к выводу, так что ничего не потеряется.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <div class="shot plain"><img src="../images/step-parts-ru.webp?v=1126a" width="680" height="400" alt="Перечень элементов генератора по ЕСКД: резисторы, выключатель, основная надпись"></div>
+        <figcaption>
+          <div class="no">03</div>
+          <h3>Получите документ</h3>
+          <p>Перечень элементов составляется сам, проверка находит неподключённые выводы, а PDF печатается с рамкой по ЕСКД.</p>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -198,56 +225,28 @@
     <div>
       <div class="caps">Ассистент и MCP</div>
       <h2>Ваша модель, ваши правила</h2>
-      <p class="lead">Ассистент работает через модель, которую выберете вы, и видит ту же схему, что и вы: детали, сети, результаты проверки.</p>
-      <p class="more-on-dark"><a href="ai/">Как работать с Opir в Claude Desktop и других ИИ-приложениях →</a></p>
+      <p class="lead">Ассистент видит ту же схему, что и вы: компоненты, сети, результаты проверки. Чертить и проверять можно и без него — без интернета.</p>
       <ul class="points">
+        <li><b>Схема по описанию</b><span>Опишите, что нужно, — ассистент подберёт компоненты из библиотеки, соединит их и расставит на листе. Провода прокладываете вы.</span></li>
+        <li><b>Оцифровка и проверка</b><span>Фото старой схемы становится схемой Opir. Проверку ассистент сверяет с даташитами компонентов, а что является его собственной оценкой — говорит отдельно.</span></li>
         <li><b>Ваш ключ, ваш сервис</b><span>Anthropic (Claude), OpenAI или совместимый с ним сервис — по вашему ключу. Перед первым запросом Opir спрашивает разрешение. Сам Opir ничего не собирает.</span></li>
-        <li><b>Даташит при детали</b><span>Перетащите PDF на компонент — он сохранится в документе и всегда будет под рукой. Цоколёвку и предельные режимы ассистент берёт из него, а не из памяти.</span></li>
-        <li><b>Каждая правка — один шаг отмены</b><span>Изменённое ассистентом подсвечивается на листе зелёным. Не понравилось — ⌘Z.</span></li>
-        <li><b>Честно о границах</b><span>Что считает программа, а что — оценка самой модели, ассистент называет отдельно.</span></li>
-        <li><b>MCP для Claude Desktop и Claude Code</b><span>Внешний клиент работает с открытым документом через локальный сервер, только на 127.0.0.1. Готовую конфигурацию даёт кнопка «Скопировать конфигурацию для клиента» в настройках — или впишите её вручную:</span>
-<div class="code">{ <i>"mcpServers"</i>: { <i>"opir"</i>: {
-  "command":
-  "/Applications/Opir.app/Contents/Helpers/opir",
-  "args": ["mcp"] } } }</div></li>
       </ul>
+      <p class="more-on-dark"><a href="assistant/">Ассистент →</a> &nbsp; <a href="mcp/">MCP для Claude Desktop и Claude Code →</a></p>
     </div>
     <div class="panel"><div class="chat"><img src="../images/assistant-ru.webp?v=1121b" width="558" height="778" alt="Окно ассистента: расчёт задержки реле времени, замена конденсатора и совет, помеченный как собственная оценка модели"></div></div>
   </div>
 </section>
 
-<section class="paper" id="standards">
+<section class="paper" id="feedback">
   <div class="wrap">
-    <div class="head">
-      <div class="caps">Стандарты</div>
-      <h2>Что по стандарту, а что — справочно</h2>
-      <p>Программа для любителей и энтузиастов не заменяет проектировщика. Поэтому мы прямо говорим, на что можно опереться.</p>
-    </div>
-    <div class="honest">
-      <div class="plate">
-        <h3><span class="dot" style="background:#0E8F7A"></span>По тексту стандарта</h3>
-        <ul>
-          <li>Условные обозначения и буквенные коды — ЕСКД</li>
-          <li>Рамка, основная надпись, перечень элементов</li>
-          <li>Обозначения цветов проводов</li>
-        </ul>
+    <div class="early">
+      <div>
+        <div class="caps">Ранний доступ</div>
+        <h2>Opir сейчас бесплатный. Взамен — ваш отзыв.</h2>
+        <p>Это ранний доступ: что-то может работать не так, как вы ждёте, а чего-то ещё не хватает. Напишите, что нашли, — мы читаем каждое сообщение.</p>
+        <div class="kinds"><span>Ошибка</span><span>Идея или пожелание</span><span>Не хватает обозначения</span></div>
       </div>
-      <div class="plate">
-        <h3><span class="dot" style="background:#C77700"></span>Справочно, со ссылкой</h3>
-        <ul>
-          <li>Допустимый ток кабеля — ПУЕ:2026, с номером таблицы</li>
-          <li>Потеря напряжения в линии</li>
-          <li>Сумма нагрузок и ток ввода</li>
-        </ul>
-      </div>
-      <div class="plate">
-        <h3><span class="dot" style="background:#8B8FA1"></span>Не проверяется</h3>
-        <ul>
-          <li>Токи короткого замыкания</li>
-          <li>Селективность защиты</li>
-          <li>Совместная прокладка и температура</li>
-        </ul>
-      </div>
+      <a class="btn phosphor" href="https://tally.so/r/GeR0MZ?lang=ru" target="_blank" rel="noopener">Написать отзыв</a>
     </div>
   </div>
 </section>
@@ -255,27 +254,22 @@
 <section class="paper" id="get" style="padding-top:0">
   <div class="wrap">
     <div class="get">
-      <h2>Скачать Opir</h2>
-      <p>Образ DMG, нотаризованный Apple; обновления приходят внутри программы. Сейчас бесплатно — ранний доступ.</p>
-      <div class="actions">
-        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать DMG</a>
-        <span class="btn ghost soon"><span class="tag">Скоро</span> Mac App Store</span>
+      <h2>Скачайте Opir</h2>
+      <p>Бесплатно, ранний доступ. Два способа — выберите удобный.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>Образ диска с сайта. Нотаризован Apple, обновления приходят внутри программы.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Скачать DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>Версия для магазина Apple готовится. Обновления — через App Store.</p>
+          <span class="btn ghost soon">Скоро</span>
+        </div>
       </div>
-      <div class="reqs"><span>macOS 15 и новее</span><span>Apple Silicon и Intel</span><span>UA · RU · EN</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="paper" id="feedback" style="padding-top:0">
-  <div class="wrap">
-    <div class="early">
-      <div>
-        <div class="caps">Ранний доступ</div>
-        <h2>Opir ещё растёт — помогите сделать его лучше</h2>
-        <p>Программа в раннем доступе: что-то может работать не так, как вы ждёте, а чего-то может ещё не хватать. Нашли ошибку или есть идея, как сделать лучше, — напишите нам. Мы читаем каждое сообщение.</p>
-        <div class="kinds"><span>Ошибка</span><span>Идея или пожелание</span><span>Не хватает обозначения</span></div>
-      </div>
-      <a class="btn phosphor" href="https://tally.so/r/GeR0MZ?lang=ru" target="_blank" rel="noopener">Написать отзыв</a>
+      <a class="more-link" href="download/">Чем отличаются и как установить →</a>
+      <div class="reqs"><span>macOS 15 и новее</span><span>UA · RU · EN</span></div>
     </div>
   </div>
 </section>
@@ -296,8 +290,8 @@
         <p>На серверы онлайн-сервиса, который вы выбрали в настройках, — по вашему ключу. Перед первым запросом Opir спрашивает разрешение. Сам Opir ничего не собирает, а без ассистента никуда ничего не отправляет.</p>
       </details>
       <details>
-        <summary>Почему ассистент не чертит провода сам?</summary>
-        <p>Он соединяет выводы сетями — их видно пунктиром. Провода прокладывает человек: так схему легче читать и проверять. Одну сеть можно развести командой.</p>
+        <summary>А для Windows?</summary>
+        <p>Нет. Opir написан именно для macOS, версий для Windows и Linux нет.</p>
       </details>
       <details>
         <summary>Можно ли перенести схему в KiCad?</summary>
@@ -333,6 +327,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=1121b" defer></script>
+<script src="../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

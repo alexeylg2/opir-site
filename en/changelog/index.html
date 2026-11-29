@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journal — Opir</title>
 <meta name="description" content="Opir’s journal of changes: what is new in the app, what has changed and what is fixed.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,17 +26,17 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/changelog/" hreflang="uk">UA</a><a href="/ru/changelog/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
@@ -45,13 +45,31 @@
   <div class="wrap">
     <div class="caps">Changes to the app</div>
     <h1>Journal</h1>
-    <p class="lead">What is new in the app, what has changed and what is fixed. Opir is not released yet, so for now this is a journal of its making, day by day. After the first release the entries will go by version.</p>
+    <p class="lead">What is new in each version of Opir. Below, the development log up to the first release, day by day.</p>
+
+    <div class="release">
+      <div class="when">28 November 2026 · first release</div>
+      <h2 style="margin-top:10px">Opir 1.0.1</h2>
+      <p>The first public release: a DMG on this site. On the Mac App Store, in review.</p>
+      <ul>
+        <li>A schematic editor: 735 symbols to GOST and US, wires, buses, labels, ports between sheets; symbols of your own with an editor.</li>
+        <li>Sheets to ESKD: a frame, a title block, your own forms; the parts list compiles itself.</li>
+        <li>A schematic check that takes you to the place of the error.</li>
+        <li>Switchboards: line data in the breaker’s properties, a table of groups, a reference check against PUE:2026: breaker and wire, voltage drop, N and PE colours.</li>
+        <li>The assistant: a circuit from a description, digitising a photo or scan, a check against the datasheet. Anthropic or OpenAI with your key.</li>
+        <li>MCP for Claude Desktop, Claude Code and other clients.</li>
+        <li>Export to PDF, SVG, PNG; a netlist for KiCad and SPICE; a bill of materials in CSV; datasheets inside the document.</li>
+        <li>Ukrainian, Russian and English. The copy from this site runs on Macs with Apple and Intel processors.</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:56px">Before the release: the development log</h2>
 
     <!-- journal -->
     <article class="entry">
       <time datetime="2026-11-26">26 November 2026</time>
       <ul>
-        <li><b class="kind new">New</b><span>Opir runs on Intel Macs too: the DMG and the App Store copy are built for both processors, with the opir command for MCP clients.</span></li>
+        <li><b class="kind new">New</b><span>Opir runs on Intel Macs too: the DMG is built for both processors, with the opir command for MCP clients. The App Store copy, from the next update.</span></li>
       </ul>
     </article>
     <article class="entry">
@@ -61,6 +79,7 @@
         <li><b class="kind new">New</b><span>Favourites in the library: a star by the symbol. Groups are reordered by dragging.</span></li>
         <li><b class="kind new">New</b><span>The library holds 650 symbols. Valves: 46 new ones, thirteen of them as halves of the envelope, as in old magazines; the common ones have pin numbers.</span></li>
         <li><b class="kind new">New</b><span>Motors, antennas, functional blocks to GOST 2.737, sensors and modules for Arduino: 64 symbols.</span></li>
+        <li><b class="kind new">New</b><span>Motor control and automation, 42 symbols: PLCs with input and output modules, an operator panel, a star-delta time relay, a safety relay, drives and soft starters with control terminals, proximity sensors, pressure, level and temperature transmitters.</span></li>
         <li><b class="kind changed">Changed</b><span>Valve cathodes and heaters, the three-phase motor (“3∼”) and the ferrite antenna are redrawn after GOST. In existing documents, after Update Symbols from Library.</span></li>
       </ul>
     </article>
@@ -180,24 +199,6 @@
     </article>
     <!-- /journal -->
 
-    <h2>The first release</h2>
-
-    <div class="release">
-      <div class="when">In the works</div>
-      <h2 style="margin-top:10px">Opir 1.0</h2>
-      <p>The first public release. What it will have:</p>
-      <ul>
-        <li>A schematic editor: a library of GOST and US symbols, wires, buses, labels, ports between sheets.</li>
-        <li>Sheets to ESKD: a frame, a title block, your own forms; the parts list compiles itself.</li>
-        <li>A schematic check that takes you to the place of the error.</li>
-        <li>Switchboards: breakers, RCDs, relays, bars; wire sections and colours; a table of groups with currents and voltage drop.</li>
-        <li>A built-in assistant: a circuit from a description, digitising a photo, checking. Cloud and local models.</li>
-        <li>MCP for Claude Desktop and Claude Code.</li>
-        <li>Export to PDF, SVG, PNG; a netlist for KiCad and SPICE; a bill of materials in CSV.</li>
-        <li>Your own components with a symbol editor; a datasheet kept inside the document.</li>
-        <li>The interface in Ukrainian, Russian and English.</li>
-      </ul>
-    </div>
   </div>
 </main>
 
@@ -223,5 +224,6 @@
   </div>
 </footer>
 
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

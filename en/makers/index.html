@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For makers: a schematic for ESP32 and Arduino — Opir</title>
+<meta name="description" content="A schematic for your ESP32 or Arduino project: modules with pins as on the board, a parts list to buy from, currents and levels checked by the assistant, firmware from Claude Code over MCP with the pins taken from the schematic. Opir for macOS.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/makers/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/makers/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/makers/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/makers/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/makers/" hreflang="uk">UA</a><a href="/ru/makers/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">For makers: Arduino, ESP32, Raspberry Pi Pico</div>
+    <h1>It works on the breadboard.<br><b>Now</b> <em>the schematic.</em></h1>
+    <p class="lead">Modules with pins as on the board, a list of what to buy, and a check that nothing will burn out. And Claude Code, over MCP, writes the firmware with the pins from the schematic.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      <a class="btn ghost" href="../../files/makers-en.pdf">Sample: an ESP32 weather station, PDF</a>
+    </div>
+    <p class="note">macOS 15 or later</p>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window sheetshot"><img src="../../images/makers-en.webp?v=1129a" width="1800" height="1273" alt="An ESP32 weather station: an ESP32-DevKitC board, a BME280 sensor and an OLED display on the I²C bus, a button on IO4, an LED on IO2 through a resistor"></div>
+  </div>
+</div>
+
+<section class="desk" id="bench">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">At the breadboard</div>
+      <h2>Four questions for every project</h2>
+      <p>And how Opir answers them.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">QUESTION 1</div>
+        <h3>“What is on which pin?”</h3>
+        <p>Modules in the library have their pins as on the board, number and name: 33 IO21, 1 3V3. Free pins carry a cross, so the check stays quiet and you see what is still free. Click the SDA net and IO21 lights up with both modules.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/makers-board-en.webp?v=1129a" width="1300" height="1046" alt="ESP32-DevKitC with all 38 pins: IO21 and IO22 go to SDA and SCL of the BME280 and the display, IO4 to the button, IO2 to the LED; free pins carry crosses"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">QUESTION 2</div>
+        <h3>“What do I buy?”</h3>
+        <p>The parts list builds itself from the schematic: board, sensor, display, capacitor, resistor, LED, button, a row each, under the names you gave them. Save the bill of materials as CSV to open in a spreadsheet or paste into a shop’s cart.</p>
+      </div>
+      <div class="shot top"><img src="../../images/makers-list-en.webp?v=1129a" width="1060" height="1500" alt="The weather station’s parts list: an ESP32-DevKitC V4 board, a BME280 module, an SSD1306 OLED display, a 0.1 µF capacitor, an LED, a 330 Ω resistor, a button"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">QUESTION 3</div>
+        <h3>“Will anything burn out?”</h3>
+        <p>Ask the assistant. It works from the values on the schematic: the LED on IO2 through 330 Ω draws about 3.6 mA, I²C runs from the same 3.3 V so no level shifter is needed, and the pull-ups sit on the modules. It also spots what you did not ask about: the button on IO4 needs the internal pull-up.</p>
+        <p>There are no datasheets in the document, and the assistant says so: the figures come from its own knowledge. Attach a PDF to a component and it works from that.</p>
+        <div class="ask"><b>Request</b>Check that nothing will burn out: the modules powered from 3V3, the I²C levels, the LED current on IO2 through 330 Ω. Don’t change anything.</div>
+      </div>
+      <div class="shot"><img src="../../images/makers-ask-en.webp?v=1129a" width="1438" height="898" alt="The assistant checks the weather station: the modules on 3.3 V, the current of the modules and the board’s regulator; with no datasheets, the figures come from its own knowledge"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">QUESTION 4</div>
+        <h3>“And the firmware?”</h3>
+        <p>Connect Opir to Claude Code over MCP. The client reads the schematic, which pin is on which net, and writes a sketch with the same pins: SDA on IO21, SCL on IO22, the button on IO4, the LED on IO2. Move the sensor to another pin and ask for the sketch again.</p>
+        <div class="ask"><b>Request in Claude Code</b>Write an Arduino IDE sketch for the weather station schematic, with the pins from the schematic.</div>
+        <a class="more" href="../mcp/">How to connect MCP →</a>
+      </div>
+      <div class="shot plain">
+<div class="code" style="margin-top:0">// WS-1 ESP32 weather station.
+// Pins from the schematic (opir get_schematic).
+#include &lt;Wire.h&gt;
+#include &lt;Adafruit_BME280.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
+
+// A1.IO21, net SDA: A2.SDA, A3.SDA
+<i>const int PIN_SDA = 21;</i>
+// A1.IO22, net SCL: A2.SCL, A3.SCL
+<i>const int PIN_SCL = 22;</i>
+// A1.IO4, SB1 to GND: internal pull-up
+<i>const int PIN_BTN = 4;</i>
+// A1.IO2, through R1 330 Ω to HL1
+<i>const int PIN_LED = 2;</i>
+
+Adafruit_BME280 bme;
+Adafruit_SSD1306 oled(128, 64, &amp;Wire, -1);
+bool screenOn = true;
+unsigned long lastRead = 0;
+
+void setup() {
+  pinMode(PIN_BTN, INPUT_PULLUP);
+  pinMode(PIN_LED, OUTPUT);
+  Wire.begin(PIN_SDA, PIN_SCL);
+  // Modules come with either address.
+  if (!bme.begin(0x76) &amp;&amp; !bme.begin(0x77)) {
+    for (;;) {
+      digitalWrite(PIN_LED, !digitalRead(PIN_LED));
+      delay(150);
+    }
+  }
+  oled.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+}
+
+void loop() {
+  // SB1 «Screen»: display on or off.
+  if (digitalRead(PIN_BTN) == LOW) {
+    screenOn = !screenOn;
+    oled.ssd1306_command(screenOn
+        ? SSD1306_DISPLAYON : SSD1306_DISPLAYOFF);
+    while (digitalRead(PIN_BTN) == LOW) delay(10);
+  }
+  if (millis() - lastRead &lt; 2000) return;
+  lastRead = millis();
+  digitalWrite(PIN_LED, HIGH);  // HL1: reading
+  float t = bme.readTemperature();
+  float h = bme.readHumidity();
+  float p = bme.readPressure() / 100.0;
+  digitalWrite(PIN_LED, LOW);
+  oled.clearDisplay();
+  oled.setTextSize(2);
+  oled.setTextColor(SSD1306_WHITE);
+  oled.setCursor(0, 0);
+  oled.printf("%.1f C\n%.0f %%\n%.0f hPa", t, h, p);
+  oled.display();
+}</div>
+        <p class="caption">Claude Opus 5.5 in Claude Code over MCP, 29.11.2026; the sketch is not cut. We have not compiled it: it needs the Adafruit BME280 and Adafruit SSD1306 libraries.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">In the library</div>
+      <h2>Modules as on your desk</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Boards</h3>
+        <p>Arduino Uno and Nano, ESP32-DevKitC, ESP-12F, Raspberry Pi Pico, with pin numbers and names as on the board.</p>
+      </div>
+      <div class="plate">
+        <h3>Sensors</h3>
+        <p>BME280, DHT11 and DHT22, DS18B20, LM35, the HC-SR04 range finder, HC-SR501 motion, MPU-6050, MQ-2 gas, ACS712 current, a Hall sensor, a touch button.</p>
+      </div>
+      <div class="plate">
+        <h3>Displays</h3>
+        <p>OLED on I²C and SPI, LCD 1602, also with an I²C board, a 128×64 graphic LCD, Nokia 5110, TM1637 digits and a MAX7219 matrix.</p>
+      </div>
+      <div class="plate">
+        <h3>Radio and storage</h3>
+        <p>nRF24L01, LoRa Ra-02, HC-05 Bluetooth, NEO-6M GPS, RC522 RFID, microSD, a DS3231 clock.</p>
+      </div>
+      <div class="plate">
+        <h3>Motion, sound, power</h3>
+        <p>A relay module, a servo, L298N and A4988 drivers, a DFPlayer, USB Type-C, micro-B and mini-B sockets.</p>
+      </div>
+      <div class="plate">
+        <h3>Your module is missing?</h3>
+        <p>New Symbol from This… on a similar one, then set the pins as on your board. The symbol stays in your library.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Honestly</div>
+      <h2>What stays with you</h2>
+      <p>Opir draws and checks the schematic. Circuit boards and breadboard pictures are not its job, and it does not compile or upload firmware.</p>
+      <p>Without datasheets the assistant works from memory and says so. A sketch from an MCP client is a starting point: build, upload and test it yourself.</p>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="sample" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>See the sample</h2>
+      <p>An ESP32 weather station: a BME280 sensor and an OLED display on I²C, a button and an LED; the schematic and the parts list. The PDF opens anywhere; the .opir file opens in Opir.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="../../files/makers-en.pdf">Sample as PDF</a>
+        <a class="btn ghost" href="../../files/makers-en.zip" download>The .opir file</a>
+      </div>
+      <div class="reqs"><span>macOS 15 or later</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>What people usually ask</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>What about a breadboard picture, as in Fritzing?</summary>
+        <p>No: Opir draws schematics. Anyone who knows the symbols can read one, and the parts list and the check come from it by themselves.</p>
+      </details>
+      <details>
+        <summary>Is there an Arduino Mega, ESP32-C3, Wemos D1 mini?</summary>
+        <p>Not yet. Make a symbol from a similar board, ESP32-DevKitC or Arduino Uno, and set your pins. Tell us which board is missing and we will add it.</p>
+      </details>
+      <details>
+        <summary>Can the assistant draw the project for me?</summary>
+        <p>Yes: describe what connects to what, and it takes the modules from the library and joins the pins into nets. You lay the wires, by hand or with Route Net.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Schematic diagrams, drawn to standard</span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

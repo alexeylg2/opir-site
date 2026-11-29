@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switchboards — Opir</title>
+<meta name="description" content="Switchboard diagrams on macOS: breakers, RCDs, surge protection and meters to GOST, line data in the breaker's properties, a circuit schedule, and a reference check against PUE:2026 — breaker and wire, voltage drop, the colours of N and PE.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/boards/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/boards/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/boards/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/boards/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/boards/" hreflang="uk">UA</a><a href="/ru/boards/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="caps">Switchboards</div>
+    <h1>A switchboard diagram<br><b>that knows its circuits</b> <em>and checks them.</em></h1>
+    <p class="lead">Devices drawn to GOST, each circuit's data in its breaker's properties, a circuit schedule that compiles itself. A check against the tables of PUE:2026 shows where a breaker does not protect its wire, where the voltage drop is too large and where a wire is the wrong colour.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      <a class="btn ghost" href="../../files/board-en.pdf">Sample board, PDF</a>
+    </div>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window"><img src="../../images/board-window-en.webp?v=1129a" data-large="../../images/board-sheet-en.webp?v=1129b" width="1438" height="898" alt="The Opir window: an apartment switchboard on an A3 sheet, the cooker's breaker QF3 selected; on the right its circuit data and a warning that the 32 A breaker does not protect a 4 mm² wire"></div>
+    <p class="caption">Apartment distribution board DB-1 · <a href="../../files/board-en.pdf">diagram, parts list and circuit schedule as PDF</a> · <a href="../../files/board-en.zip" download>.opir file</a></p>
+  </div>
+</div>
+
+<section class="desk" id="board">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">The board</div>
+      <h2>From a device to the circuit schedule</h2>
+      <p>Every shot is of one board: 14 circuits, a voltage relay, a changeover switch to a backup supply.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · DEVICES</div>
+        <h3>99 symbols for a switchboard</h3>
+        <p>Circuit breakers of 1 to 4 poles, RCDs and RCBOs, surge protection, switch-disconnectors and changeover switches, automatic transfer, voltage and time relays, contactors, meters, current transformers, PLCs, N and PE bars, terminal blocks. Terminals are numbered as on the device: supply odd, load even.</p>
+        <p>The full name for the parts list goes in the component's properties: “Circuit breaker Hager MC132A, 1P, C32”.</p>
+        <a class="more" href="../library/">Library →</a>
+      </div>
+      <div class="shot plain">
+        <img src="../../images/lib-panel.webp?v=1129b" width="600" height="380" alt="Single and three-pole circuit breakers, RCD, surge protector, contactor coil, energy meter, current transformer, RCBO">
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · THE CIRCUIT</div>
+        <h3>The circuit lives in its breaker's properties</h3>
+        <p>What it feeds, the cable, length, load, how it is laid (A1…D2 by PUE; B2, a cable in a conduit, when none is chosen), and a demand factor for a breaker that feeds other circuits. Below the fields you see at once the circuit's current, the wire's permissible current and the voltage drop.</p>
+        <p>If the breaker does not protect the wire, a warning appears right there, with a button “Give the Line 6 mm²”: the smallest section this breaker protects when laid this way. It is a reference, not a design: cables laid together and heat are not counted, and the note under the figures says so.</p>
+      </div>
+      <div class="shot slim" style="--w:300px"><img src="../../images/board-line-en.webp?v=1129a" width="276" height="600" alt="Properties of breaker QF3: feeds the cooker, cable NYM-J 3×4, 10 m, 7 kW, laid B2; load 32 A, the wire may carry 30 A, voltage drop 1.5 %; a warning and the button “Give the Line 6 mm²”"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · CIRCUIT SCHEDULE</div>
+        <h3>The circuit schedule compiles itself</h3>
+        <p>A sheet of its own, A4 in the same frame, like the parts list: position, device, circuit, cable, section, length, load, current, permissible current, voltage drop, and the total load at the bottom. Change a breaker or a cable on the diagram, and the schedule changes too.</p>
+        <p>The section is taken from the wires drawn from the breaker, and from the cable's name while there are none. In a PDF the schedule goes with the diagram and the parts list.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/board-table-en.webp?v=1129a" width="816" height="629" alt="Circuit schedule of board DB-1: QF1–QF11 and QFD1–QFD4 with circuits, NYM-J cables, sections, lengths, loads, currents, permissible currents and voltage drops; total 27.25 kW"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · WIRES</div>
+        <h3>A wire with a colour and a section</h3>
+        <p>Each wire gets a colour with its IEC 60757 letter code (BN, BU, GNYE…), a section and a material; on the sheet it is labelled “2,5 BN”. A bus gathers conductors under their names, and an outgoing line is an arrow with the name of the circuit the cable goes to.</p>
+        <p>You draw the wires, by hand or with Route Net (⌥⌘R).</p>
+      </div>
+      <div class="shot plain slim" style="--w:440px"><img src="../../images/board-wires-en.webp?v=1129a" width="492" height="822" alt="Part of the diagram: a bus with outgoing lines to the cooker, sockets and kitchen, terminal block XT3, breakers QF3–QF7; phase wires brown, PE green-and-yellow, each wire labelled with its section and colour"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · CHECK</div>
+        <h3>A check that understands a switchboard</h3>
+        <p>On top of the general rules come rules for switchboards: a breaker does not protect its wire; the load is above the rating; the voltage drop is over 3 % for lighting and 5 % for the rest; the cable in the schedule and the wires on the sheet differ in section; an RCD that nothing protects from overload; the circuits behind a breaker draw more than its rating together; N joined to PE; a wire of the wrong colour; a bridged pole.</p>
+        <p>The shot shows real findings on this board: 40 A on a 6 mm² wire, 32 A on 4 mm², PE drawn red, and 14 circuits behind the main breaker with no demand factor.</p>
+      </div>
+      <div class="shot"><img src="../../images/board-check-en.webp?v=1129b" width="600" height="235" alt="The check panel of the board: the circuits draw more than the rating of QF1, PE wires are red, QF1 and QF3 do not protect their wires (PUE:2026, table 2.1.6, B2)"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">06 · ASSISTANT</div>
+        <h3>A board from a description</h3>
+        <p>Describe the board in words, and the assistant places the devices from the library, joins them by nets and fills in the circuit data. You draw the wires: the diagram stays yours, and a mistake of the assistant shows at once.</p>
+        <a class="more" href="../assistant/">Assistant →</a>
+      </div>
+      <div class="ask"><b>Request</b>Make an apartment switchboard: a C40 main breaker, a voltage relay, a changeover switch to a backup supply, seven breakers for lights and sockets and four RCBOs for the wet rooms. Fill in the circuits: what they feed, cable, length, load.</div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="standards">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Standards</div>
+      <h2>What follows a standard, and what is for reference</h2>
+      <p>Opir does not replace a designer. So we say plainly what you can rely on.</p>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>By the text of the standard</h3>
+        <ul>
+          <li>Symbols and letter codes — ESKD (the GOST 2 series)</li>
+          <li>Frame, title block, parts list — GOST 2.104, 2.701</li>
+          <li>Neutral blue — PUE:2026, clause 1.1.29</li>
+          <li>Protective conductor green-and-yellow — GOST 33542-2015, clause 6.3.2</li>
+          <li>Letter codes of colours — IEC 60757</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>For reference, with the source</h3>
+        <ul>
+          <li>Permissible current — PUE:2026, table 2.1.6; larger sections — tables 1.3.6, 1.3.7</li>
+          <li>Breaker and wire — clause 3.1.32: I<sub>B</sub> ≤ I<sub>n</sub> ≤ I<sub>Z</sub></li>
+          <li>Voltage drop — clause 2.1.50, table 2.1.16; the formula — IEC 60364-5-52, Annex G</li>
+          <li>The sum of circuits behind a breaker and RCD overload — rules of the trade, not in PUE</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Not checked</h3>
+        <ul>
+          <li>Short-circuit currents and selectivity</li>
+          <li>The second condition of clause 3.1.32: I<sub>2</sub> ≤ k·I<sub>Z</sub></li>
+          <li>Cables laid together (table 2.1.15) and temperatures other than +30 °C (table 2.1.14)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fineprint">PUE:2026, the Ukrainian Electrical Installation Rules, were approved by order No. 283 of the Ministry of Energy of 05.06.2026; in these clauses and tables they repeat PUE:2017.</p>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Try it on your own board</h2>
+      <p>Free, early access. The board from this page as an .opir file: open it, click a breaker and look at its circuit.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+        <a class="btn ghost" href="../../files/board-en.zip" download>Sample, .opir file</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, requirements and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>Apple silicon or Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>What people usually ask</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Can I submit this as a design?</summary>
+        <p>No. The figures in Opir are a reference to check yourself by. Designing a board and connecting it to the grid is the job of a licensed electrician. The ESKD drawing and the circuit schedule you can hand over as they are.</p>
+      </details>
+      <details>
+        <summary>What about three phases?</summary>
+        <p>Breakers and RCDs come in 3 and 4 poles. A three-phase circuit is counted with three loaded conductors, and the sum of circuits behind a breaker on its most loaded phase.</p>
+      </details>
+      <details>
+        <summary>Where do the figures come from?</summary>
+        <p>From the text of PUE:2026. Under a circuit's figures and in the check's findings you see the table and the way of laying the permissible current was taken by.</p>
+      </details>
+      <details>
+        <summary>Why no short-circuit currents?</summary>
+        <p>They need the impedance of the grid and the transformer, which a diagram does not have. Short-circuit current and selectivity are a designer's work.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Schematic diagrams, drawn to standard</span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MCP setup — Opir</title>
-<meta name="description" content="How to connect Claude Desktop, Claude Code or another MCP client to Opir.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<title>MCP: Opir in Claude Desktop and Claude Code — Opir</title>
+<meta name="description" content="Opir is an MCP server for Claude Desktop, Claude Code and other clients: it reads, checks and edits schematics in your conversation, across several documents and files on disk. How to connect, what it does, the rules.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,34 +26,141 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/mcp/" hreflang="uk">UA</a><a href="/ru/mcp/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
 
-<main class="page">
+<section class="hero">
   <div class="wrap">
-    <div class="caps">MCP</div>
-    <h1>Connecting an outside assistant</h1>
-    <p class="lead">Opir has a built-in MCP server. Through it Claude Desktop, Claude Code or another client sees the open schematic and can change it — just as the built-in assistant does.</p>
-    <p><a href="../ai/">What working over MCP gives you: an example and ideas to ask →</a></p>
+    <div class="caps">MCP · Claude Desktop, Claude Code and other clients</div>
+    <h1>Your Claude<br><b>works</b> <em>with your schematics.</em></h1>
+    <p class="lead">Opir is an MCP server. Claude Desktop, Claude Code or any other app that speaks MCP reads, checks and edits your schematics in an ordinary conversation. No separate key in Opir: the subscription you already have does the work.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="#connect">How to connect</a>
+      <a class="btn ghost" href="#example">An example</a>
+    </div>
+  </div>
+</section>
 
+<section class="assistant" id="example">
+  <div class="wrap">
+    <div class="caps">An example</div>
+    <h2>Six schematics, one conversation</h2>
+    <p class="lead">A real run: Claude Code over MCP on six schematics from this site, from a switchboard to a tube amplifier. The client found the files itself, checked each schematic, read the parts lists and put the purchase together. Thirteen calls to Opir's tools, without Opir even being opened.</p>
+    <div class="transcript">
+      <div class="msg you"><b>You</b>There are six of my schematics in the Projects folder. Check each one and put together one purchase list.</div>
+      <div class="calls">
+        <span>find_documents</span><span>run_erc × 6</span><span>get_bom × 6</span>
+      </div>
+      <div class="msg bot"><b>Claude</b>
+        <p>Found six documents, 109 components in all. The schematic check:</p>
+        <table>
+          <tr><th>Project</th><th>Components</th><th>Check</th></tr>
+          <tr><td>Signal generator on TL072</td><td>30</td><td>no findings</td></tr>
+          <tr><td>Single-ended amp on 6P3S</td><td>23</td><td>no findings</td></tr>
+          <tr><td>Apartment board DB-1</td><td>22</td><td>4 warnings: QF1 40 A on a 6 mm² wire (the wire carries 38 A), QF3 32 A on 4 mm² (30 A), PE drawn red, the circuits behind QF1 draw 124.7 A against 40 A</td></tr>
+          <tr><td>Multivibrator (digitised)</td><td>12</td><td>17 connections not wired yet</td></tr>
+          <tr><td>NE555 flasher</td><td>11</td><td>19 connections not wired yet</td></tr>
+          <tr><td>Fan motor reversing</td><td>11</td><td>no findings</td></tr>
+        </table>
+        <p>To buy: 13 circuit breakers and 4 RCBOs, 2 contactors and a thermal relay, a voltage relay, a changeover switch, 3 vacuum tubes, 4 transformers, 4 ICs, 2 transistors, 5 LEDs, 22 resistors and 21 capacitors. Before ordering the board's breakers, sort out its warnings. Shall I make the full list as a table for the supplier?</p>
+      </div>
+    </div>
+    <p class="note-dark">Claude Opus 5.5 in Claude Code, 29.11.2026. The answer is shortened; the figures are those Opir's tools returned.</p>
+  </div>
+</section>
+
+<section class="paper" id="why">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">What it gives you</div>
+      <h2>The schematic becomes part of your AI conversation</h2>
+      <p>Opir's built-in assistant sees the open document. An outside client sees more: several documents, files on disk and its other tools.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Your subscription, your model</h3>
+        <p>Work with the Claude you already pay for, in Claude Desktop or Claude Code: no separate API key in Opir is needed for it.</p>
+      </div>
+      <div class="plate">
+        <h3>Many documents at once</h3>
+        <p>The client opens .opir files on disk even with Opir closed: go through a folder, check every schematic, merge the parts lists.</p>
+      </div>
+      <div class="plate">
+        <h3>Together with other tools</h3>
+        <p>In the same conversation, whatever your client can do: web search, spreadsheets, files, other MCP servers. Find a component, put a purchase together, write notes on the schematic.</p>
+      </div>
+      <div class="plate">
+        <h3>Edits show at once</h3>
+        <p>Changes appear in the open document. What changed is highlighted, and each call is one undo step: ⌘Z puts it back.</p>
+      </div>
+      <div class="plate">
+        <h3>It sees your edits</h3>
+        <p>If you or the built-in assistant changed the schematic between its calls, the server starts its answer with a list of the changes. It does not see the edits of another MCP client.</p>
+      </div>
+      <div class="plate">
+        <h3>Only on your Mac</h3>
+        <p>The server listens on 127.0.0.1 only, and you switch access on in the Opir menu. Without it no client sees a thing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Ideas to ask</div>
+      <h2>What else you can hand over</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>A report for the customer</h3>
+        <p>“Read the board’s table of groups and write an explanation for the customer: which lines, which breakers, what is on backup.”</p>
+      </div>
+      <div class="plate">
+        <h3>Comparing versions</h3>
+        <p>“Compare Board v1 and Board v2 and tell me what changed: components, nets, values.”</p>
+      </div>
+      <div class="plate">
+        <h3>A circuit from a description</h3>
+        <p>“Make a new document and build a 5 V regulator on an LM7805 with the capacitors from its datasheet.” Components and nets are the client's, wires are yours.</p>
+      </div>
+      <div class="plate">
+        <h3>Batch work</h3>
+        <p>“Renumber the components in every schematic in the folder and check that no errors are left.”</p>
+      </div>
+      <div class="plate">
+        <h3>Coursework notes</h3>
+        <p>“Describe how the circuit works for my written report, referring to the designators.”</p>
+      </div>
+      <div class="plate">
+        <h3>Netlist and SPICE</h3>
+        <p>“Give me the SPICE netlist and prepare a model file to simulate this stage.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="connect" style="padding-top:0">
+  <div class="wrap">
+    <div class="caps">Connecting</div>
     <h2>What you need</h2>
     <ul>
       <li>Opir is running, and <b>Allow AI Access (MCP)</b> is turned on in the <b>Opir</b> menu. Access is off by default.</li>
       <li>A client that speaks MCP over stdio: Claude Desktop, Claude Code and others.</li>
     </ul>
-    <div class="card"><p>The server listens on <code>127.0.0.1</code> only — it cannot be reached from the network. The client starts a small program, <code>opir mcp</code>, which passes its requests to the app.</p></div>
+    <div class="card"><p>The server listens on <code>127.0.0.1</code> only, out of reach from the network. The client starts a small program, <code>opir mcp</code>, from inside the app, and it passes the requests to Opir.</p></div>
 
     <h2>Steps</h2>
     <ol class="steps">
@@ -62,12 +169,14 @@
         <p>The menu <b>Opir → Allow AI Access (MCP)</b>. The same switch is in Settings, under External AI clients.</p>
       </li>
       <li>
-        <h3>Add the server to the client</h3>
-        <p><b>The easiest way</b> is a button in the app: <b>Opir → Settings… → External AI clients → Copy Client Configuration</b>. It puts ready JSON for the client on the clipboard, with the exact path to <code>opir</code>, even if the app is not in Applications. Paste it into the client’s settings.</p>
-        <p>Or by hand.</p>
+        <h3>Copy the configuration</h3>
+        <p><b>Opir → Settings… → External AI clients → Copy Client Configuration</b>. The clipboard then holds ready JSON with the exact path to <code>opir</code>, even if the app is not in Applications.</p>
+      </li>
+      <li>
+        <h3>Paste it into the client</h3>
         <p><b>Claude Code</b> — one command in the terminal:</p>
 <pre>claude mcp add opir -- <i>/Applications/Opir.app/Contents/Helpers/opir</i> mcp</pre>
-        <p><b>Claude Desktop</b> — add this to the file <code>~/Library/Application Support/Claude/claude_desktop_config.json</code>:</p>
+        <p><b>Claude Desktop</b>: add this to <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> and restart it:</p>
 <pre>{
   <i>"mcpServers"</i>: {
     <i>"opir"</i>: {
@@ -76,38 +185,75 @@
     }
   }
 }</pre>
-        <p>Then restart the client.</p>
       </li>
       <li>
         <h3>Check</h3>
-        <p>Open a schematic in Opir and ask the client: “Which documents are open in Opir?” It should name your document.</p>
+        <p>Open a schematic in Opir and ask the client: “Which documents are open in Opir?” It should name yours.</p>
       </li>
     </ol>
 
     <h2>What the client can do</h2>
     <div class="tools">
       <div class="card"><span class="caps">Reads</span>
-        <p>The schematic with its parts, pins and nets; check results; a picture of the sheet; the netlist; the parts list; a switchboard’s table of groups; a part’s datasheet.</p></div>
+        <p>The schematic with its components, pins and nets; the check results; a picture of the sheet; the netlist; the parts list and purchase list; a switchboard's circuit schedule; a component's datasheet; the underlay.</p></div>
       <div class="card"><span class="caps">Changes</span>
-        <p>Makes a new document, in an Opir window or as a file. Adds and moves parts, puts pins on nets, names nets, sets wire sections and colours for a whole net or one branch, adds sheets, the parts list and the table of groups.</p></div>
+        <p>Makes a new document, in an Opir window or as a file. Adds and moves components, joins pins by nets, names nets, sets wire sections and colours, adds sheets, the parts list and the circuit schedule, renumbers.</p></div>
     </div>
+    <p>In all, 42 tools and four ready prompts: check the schematic, digitise the underlay, explain the selection, build a circuit from a description.</p>
 
     <h2>The rules</h2>
     <ul>
       <li><b>Every call is one undo step.</b> What changed is highlighted on the sheet; ⌘Z puts it back.</li>
       <li><b>A person draws the wires.</b> The client joins pins with nets, shown as dashed lines. Wire them by hand or with the Route Net command.</li>
-      <li><b>The client invents no symbols.</b> If the library lacks a part, it says what is missing instead of drawing a stand-in.</li>
-      <li><b>It learns of others’ edits.</b> If you, the built-in assistant or another AI client connected at the same time changed the schematic between its calls, the server’s next answer opens with a list of the changes.</li>
+      <li><b>The client does not invent symbols.</b> If the library lacks a symbol, it names what is missing instead of drawing a stand-in.</li>
+      <li><b>It learns of your edits.</b> If you or the built-in assistant changed the schematic between its calls, the server's next answer starts with a list of the changes. Two MCP clients do not see each other's edits this way.</li>
       <li><b>A file on disk will do too.</b> The client can work with an <code>.opir</code> document by its path, even when the app is closed.</li>
     </ul>
 
     <h2>If it does not work</h2>
     <ul>
       <li><b>“Opir is not reachable”</b> — the app is not running, or access is off in the Opir menu.</li>
-      <li><b>The client does not see the server</b> — check the path to <code>opir</code> in the client’s settings and restart it.</li>
+      <li><b>The client does not see the server</b>: check the path to <code>opir</code> in the client's settings and restart it. Copying the configuration with the button in Settings is safer than typing the path.</li>
     </ul>
   </div>
-</main>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Connect your client</h2>
+      <p>Free, early access. Both copies have the MCP server, the one from this site and the one from the Mac App Store.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, requirements and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>Apple silicon or Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>What people usually ask</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>How is this different from the built-in assistant?</summary>
+        <p>The built-in assistant works on the open document with your API key. An MCP client is your Claude Desktop or Claude Code on your subscription: it sees several documents, files on disk and its other tools. Opir's tools are the same in both.</p>
+      </details>
+      <details>
+        <summary>Where does the schematic go?</summary>
+        <p>To your client's model, under its rules. Opir hands open documents only to a client on the same Mac, and only once you turned access on. Files on disk the client reads itself, like any program on your Mac.</p>
+      </details>
+      <details>
+        <summary>Does Opir have to be open?</summary>
+        <p>Not for files: the client reads and edits <code>.opir</code> documents by path. To work on an open document and see the edits on the sheet, Opir must be running with access turned on.</p>
+      </details>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
@@ -131,5 +277,6 @@
   </div>
 </footer>
 
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

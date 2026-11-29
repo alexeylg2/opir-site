@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy — Opir</title>
 <meta name="description" content="What data Opir keeps, where it sends it and what it does not do.">
-<link rel="stylesheet" href="../../assets/site.css?v=1129a">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -26,17 +26,17 @@
       </svg>
     </a>
     <nav>
-      <a href="../#what">Features</a>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
       <a href="../cases/">Scenarios</a>
-      <a href="../#assistant">Assistant</a>
-      <a href="../ai/">MCP</a>
-      <a href="../#standards">Standards</a>
-      <a href="../#faq">Questions</a>
+      <a href="../mcp/">MCP</a>
       <a href="../changelog/">Journal</a>
     </nav>
     <div class="right">
       <div class="langs" aria-label="Language"><a href="/privacy/" hreflang="uk">UA</a><a href="/ru/privacy/" hreflang="ru">RU</a><span class="on">EN</span></div>
-      <a class="btn phosphor small" href="../#get">Download</a>
+      <a class="btn phosphor small" href="../download/">Download</a>
     </div>
   </div>
 </header>
@@ -46,6 +46,7 @@
     <div class="caps">Privacy</div>
     <h1>What Opir knows about you</h1>
     <p class="lead">In short: nothing it does not need. The app has no ads, no trackers and collects no statistics.</p>
+    <p class="fineprint">Updated 29 November 2026 · Opir 1.0.1</p>
 
     <h2>What stays on your computer</h2>
     <ul>
@@ -58,7 +59,7 @@
     <h2>What is sent, and where</h2>
     <div class="card">
       <p><b>Only when you ask the assistant — and only to the model you chose.</b></p>
-      <p>The request carries your message, a description of the schematic (parts, nets, check results) and, if that is turned on in Settings, a picture of the sheet. If the assistant reads a datasheet, its pages go to the model too.</p>
+      <p>The request carries your message, a description of the schematic (components, nets, check results) and, if that is turned on in Settings, a picture of the sheet. If the assistant reads a datasheet, its pages go to the model too.</p>
     </div>
     <ul>
       <li><b>An online service</b> — your choice of Anthropic (Claude), OpenAI or a service compatible with the OpenAI API: the data goes to that service’s servers and is handled under its terms. The key and the plan are yours.</li>
@@ -67,13 +68,20 @@
     </ul>
 
     <h2>MCP</h2>
-    <p>Access for outside clients is off by default. When on, the server listens on <code>127.0.0.1</code> only. What a client does with the schematic next is up to the client and its model.</p>
+    <p>Access for outside clients is off by default. When on, the server listens on <code>127.0.0.1</code> only. A client can also open <code>.opir</code> files on disk itself, through the <code>opir</code> command, like any program on your Mac. What the client does with the schematic next is up to the client and its model.</p>
+
+    <h2>Feedback, ratings, crashes</h2>
+    <ul>
+      <li><b>Feedback form.</b> Help → Write to the Author… and the Feedback link on this site open a form on Tally (tally.so) in your browser. Only what you type goes there, kept under Tally’s rules.</li>
+      <li><b>App Store ratings.</b> Only the App Store copy can ask for a rating, and macOS itself shows the request. Opir sends nothing for it: the count of days and exports stays on your Mac.</li>
+      <li><b>Crash reports.</b> Opir has no crash reporter of its own. The developer sees a crash report only from Apple, only from the App Store copy, and only if you allowed sharing them with developers in macOS settings.</li>
+    </ul>
 
     <h2>Updates</h2>
     <p>A copy downloaded from opir.dev asks for the list of versions at <code>https://opir.dev/appcast.xml</code> once a day — if you agreed to that on the second launch — and downloads a new version from GitHub Releases (<code>github.com/alexeylg2/opir-site</code>). Nothing but an ordinary network request is sent. A copy from the Mac App Store is updated by the App Store itself: Opir contacts nothing for that.</p>
 
     <h2>This site</h2>
-    <p>The site is static: no cookies, no trackers, no third-party scripts. It is hosted on GitHub Pages; GitHub, like any host, sees the technical details of a request, the IP address among them.</p>
+    <p>The site is static: no cookies, no counters, no third-party scripts. It is hosted on GitHub Pages; like any host, GitHub sees the technical data of a request, including the IP address. Facebook, Instagram and Threads in the footer are plain links with no embedded widgets: those services see you only if you follow them.</p>
 
     <h2>Contact</h2>
     <p>Questions about privacy and data: <a href="mailto:support@opir.dev">support@opir.dev</a>.</p>
@@ -102,5 +110,6 @@
   </div>
 </footer>
 
+<script src="../../assets/site.js?v=1126a" defer></script>
 </body>
 </html>

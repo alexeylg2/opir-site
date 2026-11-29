@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features — Opir</title>
+<meta name="description" content="A schematic editor for macOS: a sheet and title block to ESKD, 735 symbols, nets, an electrical check, a parts list, export to PDF, SVG, PNG, KiCad and SPICE.">
+<link rel="stylesheet" href="../../assets/site.css?v=1130a">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/features/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/features/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/features/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/features/">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/features/" hreflang="uk">UA</a><a href="/ru/features/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Features</div>
+    <h1>A drawing that knows<br><b>what is</b> <em>connected to what.</em></h1>
+    <p class="lead">A sheet to ESKD, nets instead of lines, an electrical check and a parts list that keep themselves. The assistant helps when you call it, and you can draw without it — and without the internet.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+      <a class="btn ghost" href="../../files/generator-en.pdf">Sample schematic, PDF</a>
+    </div>
+    <p class="note">Every picture on this page is of one schematic: a square and triangle wave generator on a TL072</p>
+  </div>
+</section>
+
+<section class="desk" id="editor">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Editor</div>
+      <h2>From a sheet to a document</h2>
+      <p>Five things every schematic in Opir rests on.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · SHEET</div>
+        <h3>The sheet as it will be printed</h3>
+        <p>Black on white, sizes from A4 to A0, a frame and title block to GOST 2.104: form 1 on the first sheet, 2a on the next ones. You enter the document's title and designation once, in its properties; sheet numbers and the sheet count fill in by themselves. Your school or company wants another frame? Draw your own form in the form editor.</p>
+        <p>The language of the sheet's lettering is set per document, apart from the app's own: Ukrainian, Russian or English.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/feat-sheet-en.webp?v=1129a" width="820" height="550" alt="The bottom right corner of an A3 sheet: the generator's output stage and the ESKD title block reading «Square and triangle wave generator on TL072»"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · COMPONENTS</div>
+        <h3>735 symbols, and components made of several units</h3>
+        <p>Find a symbol by name and drag it onto the sheet: Opir gives it a designator itself. GOST or US forms, for the whole document or for one component. The search sees both the library and what is already on the schematic.</p>
+        <p>A dual op amp is one component, DA1, with units DA1.1 and DA1.2 and a separate power unit; the units may even sit on different sheets. A symbol missing? «New Symbol from This…» makes one from a similar symbol. Drag a datasheet PDF onto a component and it is kept in the document.</p>
+        <a class="more" href="../library/">Library →</a>
+      </div>
+      <div class="shot"><img src="../../images/feat-part-en.webp?v=1129b" width="880" height="697" alt="A search for TL072: three units of DA1 on the schematic and a dual op amp in the library; unit DA1.1 is selected"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · NETS</div>
+        <h3>Connections are nets, not lines</h3>
+        <p>While components are still finding their places, a connection shows as a straight line from pin to pin. You lay the wire once everything stands, by hand or with «Route Net» (⌥⌘R). The list of nets shows the pins of each; the net you pick lights up whole.</p>
+        <p>Ports join a net across sheets, labels name it, a bus to GOST 2.721 gathers a group of wires, an outgoing line shows a wire leaving the schematic. A wire can have a colour, a cross-section and a material.</p>
+      </div>
+      <div class="shot"><img src="../../images/feat-net-en.webp?v=1129a" width="1209" height="830" alt="The square wave net NET11 SQ is selected on the sheet; the list on the right shows its four pins: DA1.1, R2, R3, R5"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">04 · CHECK</div>
+        <h3>Mistakes before printing, not after</h3>
+        <p>Press Space and the check panel lies over the sheet. Over 30 rules: duplicate designators, unconnected pins, a component with no value, one net with several names, outputs in conflict, connections not yet wired, a port with no partner on another sheet. Switchboards get checks of their own: breaker and wire, cross-section, colour, neutral and PE.</p>
+        <p>A click on a line shows the place on the sheet. The picture is of a copy of the schematic with mistakes made on purpose.</p>
+      </div>
+      <div class="shot"><img src="../../images/feat-check-en.webp?v=1129a" width="1209" height="830" alt="The schematic check panel: designator C11 is used more than once, C9 has no value, pins R6.2 and X2.1 are not connected; R6 is selected on the sheet"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">05 · PARTS LIST</div>
+        <h3>The parts list makes itself</h3>
+        <p>A sheet of its own in the same frame, to GOST 2.701 and 2.710: groups by letter code, identical components in a row on one line (C1, C2), blank lines between groups. Change a value on the schematic and it changes in the list.</p>
+        <p>«Renumber Components…» sets designators in reading order. A component's full name for the list and its note are in its properties.</p>
+      </div>
+      <div class="shot plain"><img src="../../images/feat-list-en.webp?v=1129a" width="827" height="620" alt="The generator's parts list: capacitors C1–C12 and integrated circuits DA1–DA3 with descriptions and quantities"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="export">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Export and print</div>
+      <h2>The schematic leaves Opir in the shape you need</h2>
+      <p>The sheet as vectors for print or a report, the components as a table for buying, the connections for programs that simulate a circuit or lay out a board.</p>
+      <div class="formats"><span>PDF</span><span>SVG</span><span>PNG</span><span>Print</span><span>CSV bill of materials</span><span>KiCad netlist</span><span>SPICE netlist</span><span>JSON</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">And more</div>
+      <h2>The small things work is made of</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Underlay</h3>
+        <p>A scan or photo of an old schematic goes under the sheet. Draw over it — or ask the assistant to digitise it.</p>
+      </div>
+      <div class="plate">
+        <h3>Several sheets</h3>
+        <p>One document, as many sheets of any sizes as you like. Ports carry nets between them.</p>
+      </div>
+      <div class="plate">
+        <h3>Find, and edit at once</h3>
+        <p>⌘F finds a component on the schematic. Select several components and change a property of all of them in one go.</p>
+      </div>
+      <div class="plate">
+        <h3>Symbols of your own</h3>
+        <p>A symbol editor: pins with numbers and names, a grid, scale, rotation, arrows and ovals. A new one starts from an existing one.</p>
+      </div>
+      <div class="plate">
+        <h3>An ordinary file</h3>
+        <p>An .opir document is one file, datasheets included. Move it to another Mac and carry on.</p>
+      </div>
+      <div class="plate">
+        <h3>A native Mac app</h3>
+        <p>Each document in its own window, the interface in Ukrainian, Russian or English, the desk under the sheet in a texture to your taste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="standards" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Standards</div>
+      <h2>What follows ESKD, and what Opir does not do</h2>
+      <p>A program for hobbyists and enthusiasts does not replace an engineer of record. So we say plainly what you can rely on.</p>
+    </div>
+    <div class="honest">
+      <div class="plate">
+        <h3><span class="dot" style="background:#0E8F7A"></span>By the text of the standard</h3>
+        <ul>
+          <li>Sheet sizes, lines, lettering — GOST 2.301, 2.303, 2.304</li>
+          <li>Title block — GOST 2.104</li>
+          <li>Schematics and the parts list — GOST 2.701, 2.702</li>
+          <li>Letter codes — GOST 2.710</li>
+          <li>Graphic symbols — GOST 2.721–2.768</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#C77700"></span>For reference, with the source</h3>
+        <ul>
+          <li>Cable current and breaker in switchboards — PUE:2026, with the table number</li>
+          <li>Voltage drop along a line</li>
+          <li>The assistant's estimates — it marks them as such</li>
+        </ul>
+      </div>
+      <div class="plate">
+        <h3><span class="dot" style="background:#8B8FA1"></span>Does not do</h3>
+        <ul>
+          <li>Simulate a circuit — only a netlist for SPICE</li>
+          <li>Lay out a circuit board — only a netlist for KiCad</li>
+          <li>Run on Windows</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Try it on a schematic of your own</h2>
+      <p>Free, early access. The sample from this page comes as an .opir file: open it in Opir and look at it up close.</p>
+      <div class="actions">
+        <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/download/v1.0.1/Opir-1.0.1.dmg">Download DMG</a>
+        <a class="btn ghost" href="../../files/generator-en.zip" download>Sample, .opir file</a>
+      </div>
+      <a class="more-link" href="../download/">Mac App Store, requirements and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>Apple silicon or Intel</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>What people usually ask</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Do I need the assistant to draw?</summary>
+        <p>No. Drawing, the check, the parts list, export and print work without it and without the internet. The assistant is a separate feature: it works through an online service you choose, with your own key.</p>
+      </details>
+      <details>
+        <summary>Can I simulate the circuit or lay out a board?</summary>
+        <p>Not in Opir itself. It hands the netlist to SPICE and to KiCad: simulate and lay out there, and keep the schematic for your documents in Opir.</p>
+      </details>
+      <details>
+        <summary>How do I bring over an old schematic?</summary>
+        <p>Put it under the sheet as an underlay — a scan, a photo or a PDF — and redraw it on top, yourself or with the assistant: it places the components and nets from the picture, and you check them and draw the wires.</p>
+      </details>
+      <details>
+        <summary>I need a different frame</summary>
+        <p>«Edit Sheet Form…» opens the form editor: boxes, lines, lettering with variables such as <code>{{doc.designation}}</code>. The form is kept in the library and can go into any document.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span>Schematic diagrams, drawn to standard</span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>
