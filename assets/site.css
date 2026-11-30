@@ -26,7 +26,7 @@
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 body {
   margin: 0;
   font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -274,7 +274,18 @@ footer .social svg { width: 19px; height: 19px; }
 
 @media (max-width: 880px) {
   body { font-size: 16px; }
-  .top nav { display: none; }
+  /* The sections go to a second row under the bar, a strip that scrolls sideways. */
+  html { scroll-padding-top: 120px; }
+  .top .wrap { flex-wrap: wrap; height: auto; row-gap: 0; }
+  .top .wrap > a:first-child, .top .right { min-height: 54px; display: flex; align-items: center; }
+  .top nav {
+    display: flex; order: 3; flex: 0 0 calc(100% + 48px); margin: 0 -24px; padding: 2px 24px 12px;
+    gap: 20px; overflow-x: auto; white-space: nowrap; scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+  }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav a { font-size: 15px; padding: 4px 0; }
   .hero { padding: 60px 0 150px; }
   .hero .lead { font-size: 18px; }
   .window { margin-top: -110px; }
@@ -288,6 +299,7 @@ footer .social svg { width: 19px; height: 19px; }
 @media (max-width: 380px) {
   .wrap { padding: 0 16px; }
   .top .wrap { gap: 12px; }
+  .top nav { flex-basis: calc(100% + 32px); margin: 0 -16px; padding: 2px 16px 12px; }
   .top .right { gap: 10px; }
   .btn.small { padding: 7px 10px; }
 }
