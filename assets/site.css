@@ -486,3 +486,9 @@ dialog.zoom button:hover { background: rgba(255,255,255,0.26); }
   .compare td.sym svg { width: 44px; height: 44px; }
   .compare.symbols thead th { font-size: 10px; letter-spacing: 0.02em; padding-left: 4px; padding-right: 4px; }
 }
+/* Three columns of words on a phone: hyphenate long ones rather than push the page sideways. */
+.compare td, .compare th { hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 560px) {
+  .compare th, .compare td { font-size: 13.5px; padding: 9px 5px; }
+  .compare tbody th { width: 28%; }
+}
