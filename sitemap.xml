@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://opir.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/cases/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/cases/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/cases/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/cases/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/students/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/students/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/students/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/students/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/students/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/students/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/students/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/students/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/students/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/students/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/students/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/students/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/backup/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/backup/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/backup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/backup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/backup/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/backup/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/backup/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/backup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/backup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/backup/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/backup/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/backup/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/backup/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/backup/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/backup/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/repair/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/repair/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/repair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/repair/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/repair/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/repair/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/repair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/repair/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/repair/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/repair/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/repair/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/repair/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/automation/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/automation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/automation/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/automation/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/automation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/automation/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/automation/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/automation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/automation/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/beginners/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/beginners/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/beginners/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/beginners/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/beginners/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/beginners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/beginners/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/radio/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/radio/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/radio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/radio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/radio/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/radio/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/radio/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/radio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/radio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/radio/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/radio/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/radio/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/radio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/radio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/radio/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/mcp/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/mcp/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/mcp/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/mcp/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/mcp/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/mcp/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/changelog/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/changelog/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/changelog/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/download/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/download/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/download/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/download/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/download/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/download/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/download/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/download/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/download/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/download/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/features/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/features/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/features/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/features/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/features/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/features/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/features/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/features/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/features/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/library/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/library/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/library/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/library/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/library/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/library/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/library/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/library/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/library/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/library/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/library/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/library/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/library/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/library/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/library/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/boards/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/boards/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/boards/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/boards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/boards/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/boards/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/boards/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/boards/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/boards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/boards/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/boards/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/boards/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/boards/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/boards/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/boards/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/assistant/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/assistant/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/assistant/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/assistant/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/makers/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/makers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/makers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/makers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/makers/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/makers/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/makers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/makers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/makers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/makers/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/makers/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/makers/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/makers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/makers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/makers/"/>
+  </url>
+</urlset>
