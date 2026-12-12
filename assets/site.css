@@ -441,7 +441,7 @@ dialog.zoom button:hover { background: rgba(255,255,255,0.26); }
 /* The download page: the two ways on graphite, then plain text. */
 .page .get { margin-top: 32px; padding: 32px 28px; }
 .page .get .reqs { margin-top: 22px; }
-.page table.compare { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 15.5px; }
+.page table.compare, .paper table.compare { width: 100%; margin-top: 14px; border-collapse: collapse; font-size: 15.5px; }
 .compare th, .compare td { text-align: left; vertical-align: top; padding: 12px 14px; border-top: 1px solid var(--edge-strong); }
 .compare thead th { border-top: 0; font: 600 12px/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--caps); }
 .compare tbody th { font-weight: 600; width: 26%; }
@@ -476,3 +476,13 @@ dialog.zoom button:hover { background: rgba(255,255,255,0.26); }
 .sheet .shot.slim { width: 100%; max-width: var(--w); justify-self: center; }
 .sheet > .ask { margin-top: 0; font-size: 16px; padding: 18px 20px; }
 .paper .fineprint { margin-top: 18px; font-size: 13.5px; color: var(--subtitle); text-align: center; }
+/* The table of symbols on the library page: each symbol as Opir draws it, its letter code in mono. */
+.compare.symbols td { vertical-align: middle; }
+.compare td.sym { width: 76px; padding: 6px 10px; }
+.compare td.sym svg { display: block; width: 56px; height: 56px; }
+.compare td.letter { font-family: var(--mono); }
+@media (max-width: 560px) {
+  .compare td.sym { width: 50px; padding: 6px 4px; }
+  .compare td.sym svg { width: 44px; height: 44px; }
+  .compare.symbols thead th { font-size: 10px; letter-spacing: 0.02em; padding-left: 4px; padding-right: 4px; }
+}

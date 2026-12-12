@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opir — schematic diagrams for macOS</title>
-<meta name="description" content="Opir is a schematic editor for macOS: drawings to ESKD with GOST or US symbols, an assistant that builds a circuit from a description, switchboards with a table of groups.">
-<link rel="stylesheet" href="../assets/site.css?v=1130b">
+<title>Opir — Schematic Editor for Mac (ESKD, GOST, US symbols)</title>
+<meta name="description" content="Opir is a schematic editor for Mac: drawings to ESKD with GOST or US symbols, wires that know their nets, a check, switchboards and an assistant. Free.">
+<link rel="stylesheet" href="../assets/site.css?v=1212a">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Opir — schematic diagrams for macOS">
-<meta property="og:description" content="Opir is a schematic editor for macOS: drawings to ESKD with GOST or US symbols, an assistant that builds a circuit from a description, switchboards with a table of groups.">
+<meta property="og:title" content="Opir — Schematic Editor for Mac (ESKD, GOST, US symbols)">
+<meta property="og:description" content="Opir is a schematic editor for Mac: drawings to ESKD with GOST or US symbols, wires that know their nets, a check, switchboards and an assistant. Free.">
 <meta property="og:url" content="https://opir.dev/en/">
 <meta property="og:image" content="https://opir.dev/images/window-gen-en.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opir", "url": "https://opir.dev/en/", "description": "Opir is a schematic editor for macOS: drawings to ESKD with GOST or US symbols, an assistant that builds a circuit from a description, switchboards with a table of groups.", "applicationCategory": "DesignApplication", "operatingSystem": "macOS 15 or later", "downloadUrl": "https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg", "image": "https://opir.dev/images/window-gen-en.webp", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need the assistant to use the program?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an ordinary schematic editor: a library, wires, a check, printing. The assistant is a helper, and you need never turn it on."}}, {"@type": "Question", "name": "Where does my schematic go when I ask the assistant?", "acceptedAnswer": {"@type": "Answer", "text": "To the servers of the online service you chose in Settings, with your own key. Opir asks for permission before the first request. Opir itself collects nothing, and without the assistant it sends nothing anywhere."}}, {"@type": "Question", "name": "And for Windows?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is written for macOS; there are no versions for Windows or Linux."}}, {"@type": "Question", "name": "Can I take a schematic to KiCad?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a netlist. There is also export for SPICE and JSON, and a bill of materials in CSV."}}, {"@type": "Question", "name": "And circuit boards?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is about schematic diagrams and switchboards; board layout stays with professional CAD."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opir", "url": "https://opir.dev/en/", "description": "Opir is a schematic editor for Mac: drawings to ESKD with GOST or US symbols, wires that know their nets, a check, switchboards and an assistant. Free.", "applicationCategory": "DesignApplication", "operatingSystem": "macOS 15 or later", "downloadUrl": "https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg", "image": "https://opir.dev/images/window-gen-en.webp", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need the assistant to use the program?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an ordinary schematic editor: a library, wires, a check, printing. The assistant is a helper, and you need never turn it on."}}, {"@type": "Question", "name": "Where does my schematic go when I ask the assistant?", "acceptedAnswer": {"@type": "Answer", "text": "To the servers of the online service you chose in Settings, with your own key. Opir asks for permission before the first request. Opir itself collects nothing, and without the assistant it sends nothing anywhere."}}, {"@type": "Question", "name": "And for Windows?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is written for macOS; there are no versions for Windows or Linux."}}, {"@type": "Question", "name": "Can I draw the electrical panel of an apartment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the panel schematic: breakers, RCDs, a voltage relay, the meter, the circuits to each room — and the table of groups that goes with it. See the switchboards page. Opir does not draw floor plans with outlets in rooms: it draws schematics."}}, {"@type": "Question", "name": "Can I take a schematic to KiCad?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as a netlist. There is also export for SPICE and JSON, and a bill of materials in CSV."}}, {"@type": "Question", "name": "And circuit boards?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is about schematic diagrams and switchboards; board layout stays with professional CAD."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,8 +57,8 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">A schematic editor for macOS</div>
-    <h1>Schematic diagrams, drawn to standard.<br><b>You draw</b> — <em>the assistant helps.</em></h1>
-    <p class="lead">A library of 735 symbols, a frame and title block, a parts list, an electrical check, switchboards with a table of circuits — and an assistant that builds a schematic from a description.</p>
+    <h1>A schematic editor for Mac.<br><b>You draw</b> — <em>the assistant helps.</em></h1>
+    <p class="lead">Opir is a schematic editor for Mac: a library of 735 symbols, a frame and title block, a parts list, an electrical check, switchboards with a table of circuits — and an assistant that builds a schematic from a description.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
       <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
@@ -307,6 +307,10 @@
         <p>No. Opir is written for macOS; there are no versions for Windows or Linux.</p>
       </details>
       <details>
+        <summary>Can I draw the electrical panel of an apartment?</summary>
+        <p>Yes, the panel schematic: breakers, RCDs, a voltage relay, the meter, the circuits to each room — and the table of groups that goes with it. See the <a href="boards/">switchboards page</a>. Opir does not draw floor plans with outlets in rooms: it draws schematics.</p>
+      </details>
+      <details>
         <summary>Can I take a schematic to KiCad?</summary>
         <p>Yes, as a netlist. There is also export for SPICE and JSON, and a bill of materials in CSV.</p>
       </details>
@@ -325,7 +329,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Schematic diagrams, drawn to standard</span>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span>
     <a href="changelog/">Journal</a>
     <a href="mcp/">MCP setup</a>
     <a href="privacy/">Privacy</a>

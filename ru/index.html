@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opir — принципиальные схемы по ЕСКД для macOS</title>
-<meta name="description" content="Opir — редактор принципиальных электрических схем для macOS: чертёж по ЕСКД, ассистент, который собирает схему по описанию, электрощиты с таблицей групп.">
-<link rel="stylesheet" href="../assets/site.css?v=1130b">
+<title>Opir — программа для рисования схем по ЕСКД на Mac</title>
+<meta name="description" content="Программа для рисования принципиальных электрических схем на Mac: чертежи по ЕСКД, 735 условных обозначений, щиты квартиры с таблицей групп. Бесплатно.">
+<link rel="stylesheet" href="../assets/site.css?v=1212a">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/ru/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Opir — принципиальные схемы по ЕСКД для macOS">
-<meta property="og:description" content="Opir — редактор принципиальных электрических схем для macOS: чертёж по ЕСКД, ассистент, который собирает схему по описанию, электрощиты с таблицей групп.">
+<meta property="og:title" content="Opir — программа для рисования схем по ЕСКД на Mac">
+<meta property="og:description" content="Программа для рисования принципиальных электрических схем на Mac: чертежи по ЕСКД, 735 условных обозначений, щиты квартиры с таблицей групп. Бесплатно.">
 <meta property="og:url" content="https://opir.dev/ru/">
 <meta property="og:image" content="https://opir.dev/images/window-gen-ru.webp">
 <meta property="og:locale" content="ru_UA">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opir", "url": "https://opir.dev/ru/", "description": "Opir — редактор принципиальных электрических схем для macOS: чертёж по ЕСКД, ассистент, который собирает схему по описанию, электрощиты с таблицей групп.", "applicationCategory": "DesignApplication", "operatingSystem": "macOS 15 or later", "downloadUrl": "https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg", "image": "https://opir.dev/images/window-gen-ru.webp", "inLanguage": "ru", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужен ли ассистент, чтобы пользоваться программой?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это обычный редактор схем: библиотека, провода, проверка, печать. Ассистент — помощник, его можно не включать вовсе."}}, {"@type": "Question", "name": "Куда попадает моя схема, когда я спрашиваю ассистента?", "acceptedAnswer": {"@type": "Answer", "text": "На серверы онлайн-сервиса, который вы выбрали в настройках, — по вашему ключу. Перед первым запросом Opir спрашивает разрешение. Сам Opir ничего не собирает, а без ассистента никуда ничего не отправляет."}}, {"@type": "Question", "name": "А для Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Opir написан именно для macOS, версий для Windows и Linux нет."}}, {"@type": "Question", "name": "Можно ли перенести схему в KiCad?", "acceptedAnswer": {"@type": "Answer", "text": "Да, как список соединений (netlist). Ещё есть экспорт для SPICE, JSON и спецификация закупки в CSV."}}, {"@type": "Question", "name": "А платы?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Opir — про принципиальные схемы и щиты; разводка плат остаётся профессиональным САПР."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opir", "url": "https://opir.dev/ru/", "description": "Программа для рисования принципиальных электрических схем на Mac: чертежи по ЕСКД, 735 условных обозначений, щиты квартиры с таблицей групп. Бесплатно.", "applicationCategory": "DesignApplication", "operatingSystem": "macOS 15 or later", "downloadUrl": "https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg", "image": "https://opir.dev/images/window-gen-ru.webp", "inLanguage": "ru", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужен ли ассистент, чтобы пользоваться программой?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Это обычный редактор схем: библиотека, провода, проверка, печать. Ассистент — помощник, его можно не включать вовсе."}}, {"@type": "Question", "name": "Куда попадает моя схема, когда я спрашиваю ассистента?", "acceptedAnswer": {"@type": "Answer", "text": "На серверы онлайн-сервиса, который вы выбрали в настройках, — по вашему ключу. Перед первым запросом Opir спрашивает разрешение. Сам Opir ничего не собирает, а без ассистента никуда ничего не отправляет."}}, {"@type": "Question", "name": "А для Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Opir написан именно для macOS, версий для Windows и Linux нет."}}, {"@type": "Question", "name": "Можно ли нарисовать схему электрики квартиры?", "acceptedAnswer": {"@type": "Answer", "text": "Да, схему щита: автоматы, УЗО, реле напряжения, счётчик, линии по комнатам — и таблицу групп к ней. Как это выглядит — на странице об электрощитах. План разводки по комнатам Opir не чертит: это принципиальные схемы, а не план квартиры."}}, {"@type": "Question", "name": "Можно ли перенести схему в KiCad?", "acceptedAnswer": {"@type": "Answer", "text": "Да, как список соединений (netlist). Ещё есть экспорт для SPICE, JSON и спецификация закупки в CSV."}}, {"@type": "Question", "name": "А платы?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Opir — про принципиальные схемы и щиты; разводка плат остаётся профессиональным САПР."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,8 +57,8 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">Редактор электрических схем для macOS</div>
-    <h1>Принципиальные схемы по ЕСКД.<br><b>Чертите вы</b> — <em>помогает ассистент.</em></h1>
-    <p class="lead">Библиотека из 735 условных обозначений, рамка и основная надпись, перечень элементов, проверка схемы, электрощиты с таблицей групп — и ассистент, который собирает схему по описанию.</p>
+    <h1>Программа для рисования схем по ЕСКД.<br><b>Чертите вы</b> — <em>помогает ассистент.</em></h1>
+    <p class="lead">Opir — программа для рисования электрических схем на Mac: библиотека из 735 условных обозначений, рамка и основная надпись, перечень элементов, проверка схемы, электрощиты с таблицей групп — и ассистент, который собирает схему по описанию.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать DMG</a>
       <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
@@ -305,6 +305,10 @@
       <details>
         <summary>А для Windows?</summary>
         <p>Нет. Opir написан именно для macOS, версий для Windows и Linux нет.</p>
+      </details>
+      <details>
+        <summary>Можно ли нарисовать схему электрики квартиры?</summary>
+        <p>Да, схему щита: автоматы, УЗО, реле напряжения, счётчик, линии по комнатам — и таблицу групп к ней. Как это выглядит — на странице <a href="boards/">об электрощитах</a>. План разводки по комнатам Opir не чертит: это принципиальные схемы, а не план квартиры.</p>
       </details>
       <details>
         <summary>Можно ли перенести схему в KiCad?</summary>
