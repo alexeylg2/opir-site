@@ -43,6 +43,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/splan-alternative/"/>
   </url>
   <url>
+    <loc>https://opir.dev/schematic-diagram/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/schematic-diagram/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/schematic-diagram/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/schematic-diagram/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/schematic-diagram/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/schematic-diagram/"/>
+  </url>
+  <url>
     <loc>https://opir.dev/cases/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/cases/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/cases/"/>

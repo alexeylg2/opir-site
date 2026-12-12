@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Електрощити — Opir</title>
-<meta name="description" content="Схеми електрощитів для macOS: автомати, ПЗВ, ПЗІП, лічильники за ГОСТ, дані ліній у властивостях автомата, таблиця груп, довідкова перевірка за ПУЕ:2026 — автомат і провід, втрата напруги, кольори N і PE.">
-<link rel="stylesheet" href="../assets/site.css?v=1212b">
+<title>Схема електрощита квартири: програма для Mac — Opir</title>
+<meta name="description" content="Схема щитка квартири в програмі для Mac: автомати, ПЗВ, реле напруги, лічильник за ГОСТ, таблиця груп і перевірка за ПУЕ:2026. Однофазний і трифазний щит.">
+<link rel="stylesheet" href="../assets/site.css?v=1212c">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/boards/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Електрощити — Opir">
-<meta property="og:description" content="Схеми електрощитів для macOS: автомати, ПЗВ, ПЗІП, лічильники за ГОСТ, дані ліній у властивостях автомата, таблиця груп, довідкова перевірка за ПУЕ:2026 — автомат і провід, втрата напруги, кольори N і PE.">
+<meta property="og:title" content="Схема електрощита квартири: програма для Mac — Opir">
+<meta property="og:description" content="Схема щитка квартири в програмі для Mac: автомати, ПЗВ, реле напруги, лічильник за ГОСТ, таблиця груп і перевірка за ПУЕ:2026. Однофазний і трифазний щит.">
 <meta property="og:url" content="https://opir.dev/boards/">
 <meta property="og:image" content="https://opir.dev/images/board-window.webp">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Електрощити", "item": "https://opir.dev/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи можна за цим здати проєкт?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. Розрахунок в Opir — довідка, щоб перевірити себе. Проєкт щита і підключення до мережі — справа фахівця з допуском. А креслення за ЄСКД і таблицю груп можна віддати йому як є."}}, {"@type": "Question", "name": "А якщо три фази?", "acceptedAnswer": {"@type": "Answer", "text": "Автомати й ПЗВ є на 3 і 4 полюси. Трифазна лінія рахується з трьома навантаженими провідниками, а сума груп за автоматом — на найбільш навантаженій фазі."}}, {"@type": "Question", "name": "Звідки цифри?", "acceptedAnswer": {"@type": "Answer", "text": "З тексту ПУЕ:2026. Під розрахунком лінії і в зауваженнях перевірки названо таблицю і спосіб прокладання, за якими взято допустимий струм."}}, {"@type": "Question", "name": "Чому немає струмів короткого замикання?", "acceptedAnswer": {"@type": "Answer", "text": "Для них потрібні опір мережі й трансформатора, яких на схемі немає. Струм КЗ і селективність рахує проєктувальник."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Схема електрощита квартири: програма для Mac", "item": "https://opir.dev/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи можна за цим здати проєкт?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. Розрахунок в Opir — довідка, щоб перевірити себе. Проєкт щита і підключення до мережі — справа фахівця з допуском. А креслення за ЄСКД і таблицю груп можна віддати йому як є."}}, {"@type": "Question", "name": "А якщо три фази?", "acceptedAnswer": {"@type": "Answer", "text": "Автомати й ПЗВ є на 3 і 4 полюси. Трифазна лінія рахується з трьома навантаженими провідниками, а сума груп за автоматом — на найбільш навантаженій фазі."}}, {"@type": "Question", "name": "Звідки цифри?", "acceptedAnswer": {"@type": "Answer", "text": "З тексту ПУЕ:2026. Під розрахунком лінії і в зауваженнях перевірки названо таблицю і спосіб прокладання, за якими взято допустимий струм."}}, {"@type": "Question", "name": "Чому немає струмів короткого замикання?", "acceptedAnswer": {"@type": "Answer", "text": "Для них потрібні опір мережі й трансформатора, яких на схемі немає. Струм КЗ і селективність рахує проєктувальник."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,7 +57,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">Електрощити</div>
-    <h1>Схема щита,<br><b>яка знає свої лінії</b> <em>і перевіряє їх.</em></h1>
+    <h1>Схема щитка квартири,<br><b>яка знає свої лінії</b> <em>і перевіряє їх.</em></h1>
     <p class="lead">Апарати за ГОСТ, дані кожної лінії — у властивостях автомата, таблиця груп складається сама. Перевірка за таблицями ПУЕ:2026 покаже, де автомат не захищає провід, де втрата напруги завелика і де провід не того кольору.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Завантажити DMG</a>
@@ -143,6 +143,36 @@
       </div>
       <div class="ask"><b>Запит</b>Збери щит квартири: ввідний автомат C40, реле напруги, перемикач на резервний ввід, сім автоматів на світло й розетки і чотири диференційні автомати для мокрих зон. Заповни лінії: що живлять, кабель, довжина, навантаження.</div>
     </article>
+  </div>
+</section>
+
+<section class="paper" id="example">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Приклад</div>
+      <h2>Схема щитка квартири з реле напруги й диференційними автоматами</h2>
+      <p>Усі знімки на цій сторінці — з одного щита, ЩР-1. Його можна відкрити в Opir і розібрати по апарату.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Ввід і захист</h3>
+        <p>Вступний автомат 2P C40, реле контролю напруги й перемикач «мережа — резерв» на 40 А для другого вводу від зарядної станції.</p>
+      </div>
+      <div class="plate">
+        <h3>14 груп</h3>
+        <p>10 автоматів — світло, розетки, плита, духова шафа, НВЧ-піч, інженерна зона — і 4 диференційні автомати на 30 мА: санвузол, бойлер, пральна й посудомийна машини.</p>
+      </div>
+      <div class="plate">
+        <h3>Шини й таблиця груп</h3>
+        <p>Шини N до і після перемикача, шина PE на 16 затискачів. Кабель, довжина й навантаження кожної групи — у таблиці груп.</p>
+      </div>
+    </div>
+    <p class="more-on-paper"><a href="../files/board-uk.pdf">Схема, перелік і таблиця груп у PDF</a> · <a href="../files/board-uk.zip" download>файл .opir</a></p>
+    <div class="head" style="margin-top:44px">
+      <h2>Схема підключення трифазного щитка</h2>
+      <p>Трифазний щит креслиться з тих самих апаратів: автомати й ПЗВ є на 3 і 4 полюси, реле напруги ставиться на кожну фазу. Таблиця груп рахує трифазну лінію з трьома навантаженими провідниками, а суму груп за автоматом — на найбільш навантаженій фазі.</p>
+      <p>Схема щита в Opir — принципова: кожен провідник окремо, бо з них будуються таблиця груп і перевірка. Окремого режиму однолінійної схеми немає.</p>
+    </div>
   </div>
 </section>
 
@@ -235,7 +265,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Принципові схеми за ЄСКД</span>
+    <span><a href="/schematic-diagram/">Принципові схеми за ЄСКД</a></span>
     <a href="../changelog/">Журнал</a>
     <a href="../mcp/">Налаштування MCP</a>
     <a href="../privacy/">Приватність</a>

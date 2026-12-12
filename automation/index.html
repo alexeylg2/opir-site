@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Шафи керування: реверс двигуна, блокування, теплове реле — Opir</title>
 <meta name="description" content="Силове коло й коло керування на одному аркуші за ЄСКД: контактори, теплові реле, кнопки, блокування. Асистент перевіряє, чи не ввімкнуться KM1 і KM2 разом. Opir для macOS.">
-<link rel="stylesheet" href="../assets/site.css?v=1212b">
+<link rel="stylesheet" href="../assets/site.css?v=1212c">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Шафи керування: реверс двигуна, блокування, теплове реле", "item": "https://opir.dev/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А «зірка — трикутник»?", "acceptedAnswer": {"@type": "Answer", "text": "Збирається з тих самих апаратів: три контактори, теплове реле і реле часу — для «зірки — трикутника» в бібліотеці є окреме. Попросіть асистента — він поставить апарати й з’єднає їх мережами, проводи прокладаєте ви."}}, {"@type": "Question", "name": "Чи можна кілька аркушів — силове й керування окремо?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Секції одного апарата можуть стояти на різних аркушах, а в переліку він однаково буде один."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Шафи керування: реверс двигуна, блокування, теплове реле", "item": "https://opir.dev/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А «зірка — трикутник»?", "acceptedAnswer": {"@type": "Answer", "text": "Збирається з тих самих апаратів: три контактори, теплове реле і реле часу — для «зірки — трикутника» в бібліотеці є окреме. Попросіть асистента — він поставить апарати й з’єднає їх мережами, проводи прокладаєте ви."}}, {"@type": "Question", "name": "Чи можна кілька аркушів — силове й керування окремо?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Секції одного апарата можуть стояти на різних аркушах, а в переліку він однаково буде один."}}, {"@type": "Question", "name": "Це програма для схем керування чи для монтажних схем?", "acceptedAnswer": {"@type": "Answer", "text": "Для принципових: силове коло і коло керування за ЄСКД, контактори, теплові реле, кнопки, ПЛК. Монтажних схем — розкладки апаратів у шафі й таблиць проводів по клемах — Opir не креслить."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -195,6 +195,10 @@
         <summary>Чи можна кілька аркушів — силове й керування окремо?</summary>
         <p>Так. Секції одного апарата можуть стояти на різних аркушах, а в переліку він однаково буде один.</p>
       </details>
+      <details>
+        <summary>Це програма для схем керування чи для монтажних схем?</summary>
+        <p>Для принципових: силове коло і коло керування за ЄСКД, контактори, теплові реле, кнопки, ПЛК. Монтажних схем — розкладки апаратів у шафі й таблиць проводів по клемах — Opir не креслить.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -206,7 +210,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Принципові схеми за ЄСКД</span>
+    <span><a href="/schematic-diagram/">Принципові схеми за ЄСКД</a></span>
     <a href="../changelog/">Журнал</a>
     <a href="../mcp/">Налаштування MCP</a>
     <a href="../privacy/">Приватність</a>

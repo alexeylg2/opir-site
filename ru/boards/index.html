@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Электрощиты — Opir</title>
-<meta name="description" content="Схемы электрощитов для macOS: автоматы, УЗО, УЗИП, счётчики по ГОСТ, данные линий в свойствах автомата, таблица групп, справочная проверка по ПУЭ:2026 — автомат и провод, потеря напряжения, цвета N и PE.">
-<link rel="stylesheet" href="../../assets/site.css?v=1212b">
+<title>Схема электрощита квартиры: программа для Mac — Opir</title>
+<meta name="description" content="Схема щитка квартиры в программе для Mac: автоматы, УЗО, реле напряжения, счётчик по ГОСТ, таблица групп и проверка по ПУЭ:2026. Одна фаза или три.">
+<link rel="stylesheet" href="../../assets/site.css?v=1212c">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/ru/boards/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Электрощиты — Opir">
-<meta property="og:description" content="Схемы электрощитов для macOS: автоматы, УЗО, УЗИП, счётчики по ГОСТ, данные линий в свойствах автомата, таблица групп, справочная проверка по ПУЭ:2026 — автомат и провод, потеря напряжения, цвета N и PE.">
+<meta property="og:title" content="Схема электрощита квартиры: программа для Mac — Opir">
+<meta property="og:description" content="Схема щитка квартиры в программе для Mac: автоматы, УЗО, реле напряжения, счётчик по ГОСТ, таблица групп и проверка по ПУЭ:2026. Одна фаза или три.">
 <meta property="og:url" content="https://opir.dev/ru/boards/">
 <meta property="og:image" content="https://opir.dev/images/board-window-ru.webp">
 <meta property="og:locale" content="ru_UA">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/ru/"}, {"@type": "ListItem", "position": 2, "name": "Электрощиты", "item": "https://opir.dev/ru/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли по этому сдать проект?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Расчёт в Opir — справка, чтобы проверить себя. Проект щита и подключение к сети — дело специалиста с допуском. А чертёж по ЕСКД и таблицу групп можно отдать ему как есть."}}, {"@type": "Question", "name": "А если три фазы?", "acceptedAnswer": {"@type": "Answer", "text": "Автоматы и УЗО есть на 3 и 4 полюса. Трёхфазная линия считается с тремя нагруженными проводниками, а сумма групп за автоматом — на самой нагруженной фазе."}}, {"@type": "Question", "name": "Откуда цифры?", "acceptedAnswer": {"@type": "Answer", "text": "Из текста ПУЭ:2026. Под расчётом линии и в замечаниях проверки названы таблица и способ прокладки, по которым взят допустимый ток."}}, {"@type": "Question", "name": "Почему нет токов короткого замыкания?", "acceptedAnswer": {"@type": "Answer", "text": "Для них нужны сопротивление сети и трансформатора, которых на схеме нет. Ток КЗ и селективность считает проектировщик."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/ru/"}, {"@type": "ListItem", "position": 2, "name": "Схема электрощита квартиры: программа для Mac", "item": "https://opir.dev/ru/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли по этому сдать проект?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Расчёт в Opir — справка, чтобы проверить себя. Проект щита и подключение к сети — дело специалиста с допуском. А чертёж по ЕСКД и таблицу групп можно отдать ему как есть."}}, {"@type": "Question", "name": "А если три фазы?", "acceptedAnswer": {"@type": "Answer", "text": "Автоматы и УЗО есть на 3 и 4 полюса. Трёхфазная линия считается с тремя нагруженными проводниками, а сумма групп за автоматом — на самой нагруженной фазе."}}, {"@type": "Question", "name": "Откуда цифры?", "acceptedAnswer": {"@type": "Answer", "text": "Из текста ПУЭ:2026. Под расчётом линии и в замечаниях проверки названы таблица и способ прокладки, по которым взят допустимый ток."}}, {"@type": "Question", "name": "Почему нет токов короткого замыкания?", "acceptedAnswer": {"@type": "Answer", "text": "Для них нужны сопротивление сети и трансформатора, которых на схеме нет. Ток КЗ и селективность считает проектировщик."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,7 +57,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">Электрощиты</div>
-    <h1>Схема щита,<br><b>которая знает свои линии</b> <em>и проверяет их.</em></h1>
+    <h1>Схема щитка квартиры,<br><b>которая знает свои линии</b> <em>и проверяет их.</em></h1>
     <p class="lead">Аппараты по ГОСТ, данные каждой линии — в свойствах автомата, таблица групп составляется сама. Проверка по таблицям ПУЭ:2026 покажет, где автомат не защищает провод, где потеря напряжения велика и где провод не того цвета.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать DMG</a>
@@ -143,6 +143,36 @@
       </div>
       <div class="ask"><b>Запрос</b>Собери щит квартиры: вводной автомат C40, реле напряжения, переключатель на резервный ввод, семь автоматов на свет и розетки и четыре дифавтомата для мокрых зон. Заполни линии: что питают, кабель, длина, нагрузка.</div>
     </article>
+  </div>
+</section>
+
+<section class="paper" id="example">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Пример</div>
+      <h2>Схема щитка квартиры с реле напряжения и дифференциальными автоматами</h2>
+      <p>Все снимки на этой странице — с одного щита, ЩР-1. Его можно открыть в Opir и разобрать по аппарату.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Ввод и защита</h3>
+        <p>Вводной автомат 2P C40, реле контроля напряжения и переключатель «сеть — резерв» на 40 А для второго ввода от зарядной станции.</p>
+      </div>
+      <div class="plate">
+        <h3>14 групп</h3>
+        <p>10 автоматов — свет, розетки, плита, духовка, СВЧ-печь, инженерная зона — и 4 дифференциальных автомата на 30 мА: санузел, бойлер, стиральная и посудомоечная машины.</p>
+      </div>
+      <div class="plate">
+        <h3>Шины и таблица групп</h3>
+        <p>Шины N до и после переключателя, шина PE на 16 зажимов. Кабель, длина и нагрузка каждой группы — в таблице групп.</p>
+      </div>
+    </div>
+    <p class="more-on-paper"><a href="../../files/board-ru.pdf">Схема, перечень и таблица групп в PDF</a> · <a href="../../files/board-ru.zip" download>файл .opir</a></p>
+    <div class="head" style="margin-top:44px">
+      <h2>Схема подключения трёхфазного щитка</h2>
+      <p>Трёхфазный щит чертится из тех же аппаратов: автоматы и УЗО есть на 3 и 4 полюса, реле напряжения ставится на каждую фазу. Таблица групп считает трёхфазную линию с тремя нагруженными проводниками, а сумму групп за автоматом — на самой нагруженной фазе.</p>
+      <p>Схема щита в Opir — принципиальная: каждый проводник отдельно, потому что из них строятся таблица групп и проверка. Отдельного режима однолинейной схемы нет.</p>
+    </div>
   </div>
 </section>
 
@@ -235,7 +265,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Принципиальные схемы по ЕСКД</span>
+    <span><a href="/ru/schematic-diagram/">Принципиальные схемы по ЕСКД</a></span>
     <a href="../changelog/">Журнал</a>
     <a href="../mcp/">Настройка MCP</a>
     <a href="../privacy/">Приватность</a>

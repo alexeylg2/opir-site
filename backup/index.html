@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Резервне живлення будинку: генератор, інвертор, схема щита — Opir</title>
-<meta name="description" content="Схема щита з генератором і гібридним інвертором за ЄСКД: без зворотної подачі в мережу, з розрахунком резервних груп і перевіркою асистентом. Opir для macOS.">
-<link rel="stylesheet" href="../assets/site.css?v=1212b">
+<title>Схема підключення інвертора і ДБЖ до щитка — Opir</title>
+<meta name="description" content="Схема підключення інвертора, ДБЖ і генератора до щитка: резервна шина, перемикач «I–0–II» без зворотної подачі в мережу, таблиця груп. Opir для Mac.">
+<link rel="stylesheet" href="../assets/site.css?v=1212c">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/backup/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Резервне живлення будинку: генератор, інвертор, схема щита — Opir">
-<meta property="og:description" content="Схема щита з генератором і гібридним інвертором за ЄСКД: без зворотної подачі в мережу, з розрахунком резервних груп і перевіркою асистентом. Opir для macOS.">
+<meta property="og:title" content="Схема підключення інвертора і ДБЖ до щитка — Opir">
+<meta property="og:description" content="Схема підключення інвертора, ДБЖ і генератора до щитка: резервна шина, перемикач «I–0–II» без зворотної подачі в мережу, таблиця груп. Opir для Mac.">
 <meta property="og:url" content="https://opir.dev/backup/">
 <meta property="og:image" content="https://opir.dev/images/backup.webp">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Резервне живлення будинку: генератор, інвертор, схема щита", "item": "https://opir.dev/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А якщо в мене зарядна станція, а не гібридний інвертор?", "acceptedAnswer": {"@type": "Answer", "text": "Станція — той самий випрямляч-інвертор з акумулятором усередині, у бібліотеці є такий символ. Підключайте її до щита через перемикач, як генератор, а не кабелем «вилка-вилка»."}}, {"@type": "Question", "name": "А трифазний будинок?", "acceptedAnswer": {"@type": "Answer", "text": "Трифазні автомати, ПЗВ, лічильник, реле напруги, АВР і ручний перемикач вводу в бібліотеці є."}}, {"@type": "Question", "name": "Асистент сам накреслить схему?", "acceptedAnswer": {"@type": "Answer", "text": "Він розставить апарати за описом і з’єднає виводи мережами. Проводи прокладаєте ви — вручну або командою «Розвести мережу»."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Схема підключення інвертора і ДБЖ до щитка", "item": "https://opir.dev/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А якщо в мене зарядна станція, а не гібридний інвертор?", "acceptedAnswer": {"@type": "Answer", "text": "Станція — той самий випрямляч-інвертор з акумулятором усередині, у бібліотеці є такий символ. Підключайте її до щита через перемикач, як генератор, а не кабелем «вилка-вилка»."}}, {"@type": "Question", "name": "А трифазний будинок?", "acceptedAnswer": {"@type": "Answer", "text": "Трифазні автомати, ПЗВ, лічильник, реле напруги, АВР і ручний перемикач вводу в бібліотеці є."}}, {"@type": "Question", "name": "Асистент сам накреслить схему?", "acceptedAnswer": {"@type": "Answer", "text": "Він розставить апарати за описом і з’єднає виводи мережами. Проводи прокладаєте ви — вручну або командою «Розвести мережу»."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,7 +57,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">Резервне живлення вдома</div>
-    <h1>Світло зникло.<br><b>Будинок</b> — <em>працює.</em></h1>
+    <h1>Схема підключення інвертора до щитка.<br><b>Світло зникло</b> — <em>будинок працює.</em></h1>
     <p class="lead">Генератор, гібридний інвертор, акумулятор — і схема щита, за якою електрик зробить усе правильно. Opir креслить її за ЄСКД і рахує навантаження груп, а асистент перевіряє, чи не піде напруга в мережу.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Завантажити DMG</a>
@@ -117,6 +117,28 @@
       </div>
       <div class="shot"><img src="../images/backup-ask.webp?v=1129a" width="1438" height="898" alt="Асистент перевіряє щит будинку: мережа й генератор сходяться тільки на перемикачі QS1 I–0–II, інвертор живить лише резервні групи, тож напруга в мережу не піде"></div>
     </article>
+  </div>
+</section>
+
+<section class="paper" id="schemes">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:28px">
+      <div class="caps">Гібридний інвертор</div>
+      <h2>Схема підключення гібридного інвертора до щитка</h2>
+      <p>У прикладі інвертор живиться від щита через автомат QF7 C25, а його вихід іде лише на окрему резервну шину: котел, холодильник, насос свердловини, світло й роутер. Акумулятор 48 В 100 А·год підключено через запобіжник FU1 на 125 А.</p>
+      <p>Вихід інвертора не повертається в загальну шину будинку — тому резервні групи й решта будинку на схемі не перетинаються. Таблиця груп показує, скільки беруть резервні лінії, а перевірка — чи захищає кожен автомат свій кабель.</p>
+    </div>
+    <div class="head" style="margin-bottom:28px">
+      <div class="caps">Генератор</div>
+      <h2>Схема з генератором: перемикач замість «вилки-вилки»</h2>
+      <p>Мережа й генератор сходяться лише на ручному перемикачі QS1 «I–0–II»: він розмикає і L, і N, тож увімкнути обидва джерела разом неможливо. Генератор приходить через свій автомат QF2. Потрібне автоматичне перемикання — у бібліотеці є АВР, одно- і трифазний.</p>
+    </div>
+    <div class="head" style="margin-bottom:28px">
+      <div class="caps">ДБЖ</div>
+      <h2>Схема підключення ДБЖ до щитка</h2>
+      <p>ДБЖ зазвичай бере на себе одну-дві групи, яким не можна вимикатися, як-от котел і роутер: автомат групи в щиті — ДБЖ — ці споживачі. Символ ДБЖ є в бібліотеці. Як підключати саме вашу модель, скаже інструкція виробника.</p>
+    </div>
+    <p class="more-on-paper">Будь-яку з цих схем перед підключенням погоджують з електриком, а підключення резервного джерела до мережі будинку — за потреби й з оператором системи розподілу.</p>
   </div>
 </section>
 
@@ -210,7 +232,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Принципові схеми за ЄСКД</span>
+    <span><a href="/schematic-diagram/">Принципові схеми за ЄСКД</a></span>
     <a href="../changelog/">Журнал</a>
     <a href="../mcp/">Налаштування MCP</a>
     <a href="../privacy/">Приватність</a>

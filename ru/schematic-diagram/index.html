@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1212c">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<title>Принципиальная электрическая схема: что это и как начертить</title>
+<meta name="description" content="Что такое принципиальная электрическая схема (Э3), чем она отличается от структурной и монтажной, из чего состоит и как начертить её по ЕСКД на Mac.">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/schematic-diagram/">
+<!-- seo -->
+<link rel="canonical" href="https://opir.dev/ru/schematic-diagram/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opir">
+<meta property="og:title" content="Принципиальная электрическая схема: что это и как начертить">
+<meta property="og:description" content="Что такое принципиальная электрическая схема (Э3), чем она отличается от структурной и монтажной, из чего состоит и как начертить её по ЕСКД на Mac.">
+<meta property="og:url" content="https://opir.dev/ru/schematic-diagram/">
+<meta property="og:image" content="https://opir.dev/images/feat-sheet-ru.webp">
+<meta property="og:locale" content="ru_UA">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/ru/"}, {"@type": "ListItem", "position": 2, "name": "Принципиальная электрическая схема: что это и как начертить", "item": "https://opir.dev/ru/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чем принципиальная схема отличается от монтажной?", "acceptedAnswer": {"@type": "Answer", "text": "Принципиальная (Э3) показывает, из каких элементов состоит изделие и как они соединены электрически. Монтажная, схема соединений (Э4), — какими проводами и кабелями и куда именно их присоединяют."}}, {"@type": "Question", "name": "Что означает Э3 в шифре документа?", "acceptedAnswer": {"@type": "Answer", "text": "Э — вид схемы, электрическая; 3 — тип, принципиальная. Перечень элементов к ней имеет код ПЭ3."}}, {"@type": "Question", "name": "Обязателен ли перечень элементов?", "acceptedAnswer": {"@type": "Answer", "text": "Для схемы по ЕСКД — да: без него непонятно, что именно стоит за R1 или VD3. В Opir он строится сам и не отстаёт от схемы."}}, {"@type": "Question", "name": "Можно ли начертить принципиальную схему бесплатно?", "acceptedAnswer": {"@type": "Answer", "text": "В Opir — да, пока идёт ранний доступ. Нужен Mac с macOS 15 или новее."}}]}]}</script>
+<!-- /seo -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Возможности</a>
+      <a href="../assistant/">Ассистент</a>
+      <a href="../boards/">Щиты</a>
+      <a href="../library/">Библиотека</a>
+      <a href="../cases/">Сценарии</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Язык"><a href="/schematic-diagram/" hreflang="uk">UA</a><span class="on">RU</span><a href="/en/schematic-diagram/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Скачать</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Справка</div>
+    <h1>Принципиальная электрическая схема:<br><b>что это, из чего состоит</b> <em>и как её начертить.</em></h1>
+    <p class="lead">Принципиальная электрическая схема — документ, который определяет полный состав элементов изделия и связи между ними и, как правило, даёт полное представление о том, как оно работает. Так её описывает ГОСТ 2.701-2008, а в шифре документа у неё код Э3.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать DMG</a>
+      <a class="btn ghost" href="../features/">Что умеет редактор</a>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="types">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Виды и типы</div>
+      <h2>Принципиальная схема среди других типов схем</h2>
+      <p>ГОСТ 2.701-2008 делит схемы на виды по тому, что в них действует: электрические имеют код Э, гидравлические — Г, пневматические — П. Тип схемы обозначает цифра, поэтому электрическая принципиальная — Э3.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th>Код</th><th>Тип схемы</th><th>Что показывает</th></tr></thead>
+      <tbody>
+        <tr><th>Э1</th><td>Структурная</td><td>Основные функциональные части изделия, их назначение и связи</td></tr>
+        <tr><th>Э2</th><td>Функциональная</td><td>Процессы в отдельных функциональных цепях или в изделии в целом</td></tr>
+        <tr><th>Э3</th><td>Принципиальная (полная)</td><td>Полный состав элементов и связей между ними, принцип работы</td></tr>
+        <tr><th>Э4</th><td>Соединений (монтажная)</td><td>Соединения составных частей: провода, жгуты, кабели, места присоединения</td></tr>
+        <tr><th>Э5</th><td>Подключения</td><td>Внешние подключения изделия</td></tr>
+        <tr><th>Э6</th><td>Общая</td><td>Составные части комплекса и их соединения на месте эксплуатации</td></tr>
+        <tr><th>Э7</th><td>Расположения</td><td>Взаимное расположение составных частей</td></tr>
+        <tr><th>Э0</th><td>Объединённая</td><td>Элементы разных типов схем одного вида</td></tr>
+      </tbody>
+    </table>
+    <p class="more-on-paper">Opir чертит принципиальные схемы, Э3, вместе с перечнем элементов. Монтажных схем и схем расположения он не чертит.</p>
+  </div>
+</section>
+
+<section class="paper" id="parts" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Состав</div>
+      <h2>Из чего состоит принципиальная схема</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Условные графические обозначения</h3>
+        <p>Каждый элемент — своим обозначением по ГОСТ 2.7xx. <a href="../library/">Таблица основных →</a></p>
+      </div>
+      <div class="plate">
+        <h3>Позиционные обозначения</h3>
+        <p>Буквенный код и номер по ГОСТ 2.710: R1, C2, VD3. Номера идут по порядку на листе.</p>
+      </div>
+      <div class="plate">
+        <h3>Линии связи</h3>
+        <p>Провода между выводами. В Opir каждое соединение — сеть, поэтому программа знает, что с чем соединено.</p>
+      </div>
+      <div class="plate">
+        <h3>Перечень элементов</h3>
+        <p>Таблица всех компонентов с позиционными обозначениями и наименованиями, код ПЭ3. Opir строит её сам.</p>
+      </div>
+      <div class="plate">
+        <h3>Основная надпись</h3>
+        <p>Наименование изделия, обозначение документа, фамилии — в рамке по ГОСТ 2.104.</p>
+      </div>
+    </div>
+    <div class="shot plain"><img src="../../images/feat-sheet-ru.webp?v=1129a" width="820" height="550" alt="Правый нижний угол листа А3: выходной каскад генератора и основная надпись по ЕСКД с названием «Генератор прямоугольных и треугольных сигналов на TL072»"></div>
+  </div>
+</section>
+
+<section class="paper" id="draw" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Как начертить</div>
+      <h2>Как начертить принципиальную схему в Opir</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Создайте документ.</b> Формат листа от A4 до A0, рамка и основная надпись по ГОСТ 2.104, язык надписей — украинский, русский или английский.</li>
+      <li><b>Поставьте компоненты.</b> Найдите обозначение в библиотеке по названию и перетащите на лист; позиционное обозначение Opir поставит сам.</li>
+      <li><b>Соедините выводы.</b> Каждое соединение становится сетью и показывается пунктиром, пока вы не проложите провод — вручную или командой «Развести сеть» (⌥⌘R).</li>
+      <li><b>Задайте номиналы.</b> В свойствах компонента — номинал и полное наименование для перечня элементов.</li>
+      <li><b>Проверьте схему.</b> Пробел открывает проверку: одинаковые обозначения, неподключённые выводы, компоненты без номинала. Щелчок по замечанию показывает место на листе.</li>
+      <li><b>Получите документ.</b> «Перенумеровать компоненты…» расставит номера по порядку, перечень элементов составится сам, PDF печатается с рамкой.</li>
+    </ol>
+    <div class="shot"><img src="../../images/feat-check-ru.webp?v=1129a" width="1209" height="830" alt="Панель проверки схемы: обозначение C11 используется несколько раз, у C9 не указан номинал, выводы R6.2 и X2.1 не подключены; R6 выделен на листе"></div>
+  </div>
+</section>
+
+<section class="paper" id="mistakes" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Ошибки</div>
+      <h2>Типичные ошибки в принципиальных схемах</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Перечень не совпадает со схемой</h3>
+        <p>Поменяли номинал на схеме и забыли в таблице. В Opir перечень строится из схемы и меняется вместе с ней.</p>
+      </div>
+      <div class="plate">
+        <h3>Два элемента с одинаковым обозначением</h3>
+        <p>Скопированный R4 остался R4. Проверка заметит это первым же замечанием.</p>
+      </div>
+      <div class="plate">
+        <h3>Провод «почти» дошёл</h3>
+        <p>Линия заканчивается возле вывода, но не на нём. В Opir незамкнутое соединение видно как неподключённый вывод.</p>
+      </div>
+      <div class="plate">
+        <h3>Одна сеть — несколько имён</h3>
+        <p>+9V на одном листе и VCC на другом, а соединено это одно и то же. Проверка попросит оставить одно имя.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="examples" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Примеры</div>
+      <h2>Примеры принципиальных схем</h2>
+    </div>
+    <div class="who">
+      <a class="plate" href="../beginners/">
+        <div class="caps">Новичкам</div>
+        <h3>Мигалка на NE555</h3>
+        <p>Первая принципиальная схема с объяснением каждого компонента.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="../students/">
+        <div class="caps">Студентам</div>
+        <h3>Курсовой по ЕСКД</h3>
+        <p>Схема Э3, перечень ПЭ3 и основная надпись для курсового.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+      <a class="plate" href="../backup/">
+        <div class="caps">Дом</div>
+        <h3>Резервное питание</h3>
+        <p>Щит с генератором и гибридным инвертором.</p>
+        <span class="more">Подробнее →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Скачайте Opir</h2>
+      <p>Бесплатно, ранний доступ. Два способа — выберите удобный.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>Образ диска с сайта, для процессоров Apple и Intel. Нотаризован Apple, обновления приходят внутри программы.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Скачать DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>Только для процессоров Apple, пока не в странах ЕС. Обновления — через App Store.</p>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Открыть в App Store</a>
+        </div>
+      </div>
+      <a class="more-link" href="../download/">Чем отличаются и как установить →</a>
+      <div class="reqs"><span>macOS 15 и новее</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Вопросы</div>
+      <h2>О принципиальных схемах</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Чем принципиальная схема отличается от монтажной?</summary>
+        <p>Принципиальная (Э3) показывает, из каких элементов состоит изделие и как они соединены электрически. Монтажная, схема соединений (Э4), — какими проводами и кабелями и куда именно их присоединяют.</p>
+      </details>
+      <details>
+        <summary>Что означает Э3 в шифре документа?</summary>
+        <p>Э — вид схемы, электрическая; 3 — тип, принципиальная. Перечень элементов к ней имеет код ПЭ3.</p>
+      </details>
+      <details>
+        <summary>Обязателен ли перечень элементов?</summary>
+        <p>Для схемы по ЕСКД — да: без него непонятно, что именно стоит за R1 или VD3. В Opir он строится сам и не отстаёт от схемы.</p>
+      </details>
+      <details>
+        <summary>Можно ли начертить принципиальную схему бесплатно?</summary>
+        <p>В Opir — да, пока идёт ранний доступ. Нужен Mac с macOS 15 или новее.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span><a href="/ru/schematic-diagram/">Принципиальные схемы по ЕСКД</a></span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Настройка MCP</a>
+    <a href="../privacy/">Приватность</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=ru" target="_blank" rel="noopener">Отзыв</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

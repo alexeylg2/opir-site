@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Switchboards — Opir</title>
-<meta name="description" content="Switchboard diagrams on macOS: breakers, RCDs, surge protection and meters to GOST, line data in the breaker's properties, a circuit schedule, and a reference check against PUE:2026 — breaker and wire, voltage drop, the colours of N and PE.">
-<link rel="stylesheet" href="../../assets/site.css?v=1212b">
+<title>Electrical Panel Schematics on a Mac — Opir</title>
+<meta name="description" content="Electrical panel schematics on a Mac: breakers, RCDs, voltage relays and meters to GOST, a table of groups, a check against PUE:2026. One phase or three.">
+<link rel="stylesheet" href="../../assets/site.css?v=1212c">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/en/boards/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Switchboards — Opir">
-<meta property="og:description" content="Switchboard diagrams on macOS: breakers, RCDs, surge protection and meters to GOST, line data in the breaker's properties, a circuit schedule, and a reference check against PUE:2026 — breaker and wire, voltage drop, the colours of N and PE.">
+<meta property="og:title" content="Electrical Panel Schematics on a Mac — Opir">
+<meta property="og:description" content="Electrical panel schematics on a Mac: breakers, RCDs, voltage relays and meters to GOST, a table of groups, a check against PUE:2026. One phase or three.">
 <meta property="og:url" content="https://opir.dev/en/boards/">
 <meta property="og:image" content="https://opir.dev/images/board-window-en.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Switchboards", "item": "https://opir.dev/en/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I submit this as a design?", "acceptedAnswer": {"@type": "Answer", "text": "No. The figures in Opir are a reference to check yourself by. Designing a board and connecting it to the grid is the job of a licensed electrician. The ESKD drawing and the circuit schedule you can hand over as they are."}}, {"@type": "Question", "name": "What about three phases?", "acceptedAnswer": {"@type": "Answer", "text": "Breakers and RCDs come in 3 and 4 poles. A three-phase circuit is counted with three loaded conductors, and the sum of circuits behind a breaker on its most loaded phase."}}, {"@type": "Question", "name": "Where do the figures come from?", "acceptedAnswer": {"@type": "Answer", "text": "From the text of PUE:2026. Under a circuit's figures and in the check's findings you see the table and the way of laying the permissible current was taken by."}}, {"@type": "Question", "name": "Why no short-circuit currents?", "acceptedAnswer": {"@type": "Answer", "text": "They need the impedance of the grid and the transformer, which a diagram does not have. Short-circuit current and selectivity are a designer's work."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Electrical Panel Schematics on a Mac", "item": "https://opir.dev/en/boards/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I submit this as a design?", "acceptedAnswer": {"@type": "Answer", "text": "No. The figures in Opir are a reference to check yourself by. Designing a board and connecting it to the grid is the job of a licensed electrician. The ESKD drawing and the circuit schedule you can hand over as they are."}}, {"@type": "Question", "name": "What about three phases?", "acceptedAnswer": {"@type": "Answer", "text": "Breakers and RCDs come in 3 and 4 poles. A three-phase circuit is counted with three loaded conductors, and the sum of circuits behind a breaker on its most loaded phase."}}, {"@type": "Question", "name": "Where do the figures come from?", "acceptedAnswer": {"@type": "Answer", "text": "From the text of PUE:2026. Under a circuit's figures and in the check's findings you see the table and the way of laying the permissible current was taken by."}}, {"@type": "Question", "name": "Why no short-circuit currents?", "acceptedAnswer": {"@type": "Answer", "text": "They need the impedance of the grid and the transformer, which a diagram does not have. Short-circuit current and selectivity are a designer's work."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -57,7 +57,7 @@
 <section class="hero">
   <div class="wrap">
     <div class="caps">Switchboards</div>
-    <h1>A switchboard diagram<br><b>that knows its circuits</b> <em>and checks them.</em></h1>
+    <h1>An apartment panel schematic<br><b>that knows its circuits</b> <em>and checks them.</em></h1>
     <p class="lead">Devices drawn to GOST, each circuit's data in its breaker's properties, a circuit schedule that compiles itself. A check against the tables of PUE:2026 shows where a breaker does not protect its wire, where the voltage drop is too large and where a wire is the wrong colour.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
@@ -143,6 +143,36 @@
       </div>
       <div class="ask"><b>Request</b>Make an apartment switchboard: a C40 main breaker, a voltage relay, a changeover switch to a backup supply, seven breakers for lights and sockets and four RCBOs for the wet rooms. Fill in the circuits: what they feed, cable, length, load.</div>
     </article>
+  </div>
+</section>
+
+<section class="paper" id="example">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Example</div>
+      <h2>An apartment panel with a voltage relay and RCBOs</h2>
+      <p>Every picture on this page is of one panel, ShchR-1. Open it in Opir and take it apart device by device.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Supply and protection</h3>
+        <p>A 2-pole C40 main breaker, a voltage monitoring relay and a 40 A mains/backup changeover switch for a second feed from a power station.</p>
+      </div>
+      <div class="plate">
+        <h3>14 circuits</h3>
+        <p>Ten breakers for lighting, outlets, the cooktop, oven, microwave and utility corner, and four 30 mA RCBOs for the bathroom, water heater, washer and dishwasher.</p>
+      </div>
+      <div class="plate">
+        <h3>Bars and the table of groups</h3>
+        <p>N bars before and after the changeover switch, a 16-way PE bar. Each circuit’s cable, length and load are in the table of groups.</p>
+      </div>
+    </div>
+    <p class="more-on-paper"><a href="../../files/board-en.pdf">Schematic, parts list and table of groups as PDF</a> · <a href="../../files/board-en.zip" download>.opir file</a></p>
+    <div class="head" style="margin-top:44px">
+      <h2>A three-phase panel</h2>
+      <p>A three-phase panel is drawn from the same devices: breakers and RCDs come in 3 and 4 poles, and a voltage relay goes on each phase. The table of groups counts a three-phase line with three loaded conductors, and the circuits behind a breaker on the most loaded phase.</p>
+      <p>A panel in Opir is a full schematic, every conductor drawn, because the table of groups and the check are built from them. There is no separate single-line mode.</p>
+    </div>
   </div>
 </section>
 

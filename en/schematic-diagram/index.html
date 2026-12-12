@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1212c">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<title>Schematic Diagram: What It Is and How to Draw One — Opir</title>
+<meta name="description" content="What a schematic diagram is, how it differs from block and wiring diagrams, what it is made of, and how to draw one to the ESKD standard on a Mac.">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/schematic-diagram/">
+<!-- seo -->
+<link rel="canonical" href="https://opir.dev/en/schematic-diagram/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opir">
+<meta property="og:title" content="Schematic Diagram: What It Is and How to Draw One — Opir">
+<meta property="og:description" content="What a schematic diagram is, how it differs from block and wiring diagrams, what it is made of, and how to draw one to the ESKD standard on a Mac.">
+<meta property="og:url" content="https://opir.dev/en/schematic-diagram/">
+<meta property="og:image" content="https://opir.dev/images/feat-sheet-en.webp">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ru_UA">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Schematic Diagram: What It Is and How to Draw One", "item": "https://opir.dev/en/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a schematic different from a wiring diagram?", "acceptedAnswer": {"@type": "Answer", "text": "A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach."}}, {"@type": "Question", "name": "What does E3 in a document code mean?", "acceptedAnswer": {"@type": "Answer", "text": "E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3."}}, {"@type": "Question", "name": "Do I need a parts list?", "acceptedAnswer": {"@type": "Answer", "text": "For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic."}}, {"@type": "Question", "name": "Can I draw a schematic for free?", "acceptedAnswer": {"@type": "Answer", "text": "In Opir, yes, during early access. You need a Mac with macOS 15 or later."}}]}]}</script>
+<!-- /seo -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/schematic-diagram/" hreflang="uk">UA</a><a href="/ru/schematic-diagram/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Reference</div>
+    <h1>A schematic diagram:<br><b>what it is, what it is made of</b> <em>and how to draw one.</em></h1>
+    <p class="lead">A schematic diagram is the document that sets out every component of a device and the connections between them, and as a rule gives a full picture of how it works. That is how GOST 2.701-2008 puts it; in ESKD it carries the code E3.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+      <a class="btn ghost" href="../features/">What the editor does</a>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="types">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Kinds and types</div>
+      <h2>Where the schematic sits among other diagrams</h2>
+      <p>GOST 2.701-2008 sorts diagrams into kinds by what works in them: electrical, hydraulic, pneumatic and so on, each with its letter. A digit gives the type, so an electrical schematic is E3.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th>Code</th><th>Type</th><th>What it shows</th></tr></thead>
+      <tbody>
+        <tr><th>E1</th><td>Block diagram</td><td>The main functional parts of a device, their purpose and links</td></tr>
+        <tr><th>E2</th><td>Functional</td><td>The processes in single functional circuits or in the device as a whole</td></tr>
+        <tr><th>E3</th><td>Schematic (complete)</td><td>Every component and connection, and how the device works</td></tr>
+        <tr><th>E4</th><td>Wiring</td><td>How the parts are joined: wires, harnesses, cables, where they attach</td></tr>
+        <tr><th>E5</th><td>Connection</td><td>The device’s external connections</td></tr>
+        <tr><th>E6</th><td>General</td><td>The parts of a system and how they connect where it is used</td></tr>
+        <tr><th>E7</th><td>Layout</td><td>Where the parts sit relative to each other</td></tr>
+        <tr><th>E0</th><td>Combined</td><td>Elements of different types of diagram of one kind</td></tr>
+      </tbody>
+    </table>
+    <p class="more-on-paper">Opir draws schematics, E3, with their parts list. It does not draw wiring or layout diagrams.</p>
+  </div>
+</section>
+
+<section class="paper" id="parts" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Contents</div>
+      <h2>What a schematic diagram is made of</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Graphic symbols</h3>
+        <p>Each component has its symbol to GOST 2.7xx. <a href="../library/">The common ones →</a></p>
+      </div>
+      <div class="plate">
+        <h3>Designators</h3>
+        <p>A letter code and a number to GOST 2.710: R1, C2, VD3, numbered in order across the sheet.</p>
+      </div>
+      <div class="plate">
+        <h3>Connections</h3>
+        <p>The wires between pins. In Opir each connection is a net, so the program knows what is joined to what.</p>
+      </div>
+      <div class="plate">
+        <h3>Parts list</h3>
+        <p>A table of every component with its designator and name, code PE3. Opir builds it itself.</p>
+      </div>
+      <div class="plate">
+        <h3>Title block</h3>
+        <p>The device’s name, the document’s designation and the signatures, in a frame to GOST 2.104.</p>
+      </div>
+    </div>
+    <div class="shot plain"><img src="../../images/feat-sheet-en.webp?v=1129a" width="820" height="550" alt="The bottom right corner of an A3 sheet: the generator's output stage and the ESKD title block reading «Square and triangle wave generator on TL072»"></div>
+  </div>
+</section>
+
+<section class="paper" id="draw" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">How to draw one</div>
+      <h2>How to draw a schematic diagram in Opir</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Make a document.</b> A sheet from A4 to A0, a frame and title block to GOST 2.104, the lettering in English, Ukrainian or Russian.</li>
+      <li><b>Place the parts.</b> Find a symbol in the library by name and drag it onto the sheet; Opir sets the designator.</li>
+      <li><b>Join the pins.</b> Each connection becomes a net and shows dashed until you lay the wire, by hand or with «Route Net» (⌥⌘R).</li>
+      <li><b>Set the values.</b> In each component’s properties: its value, and its full name for the parts list.</li>
+      <li><b>Check it.</b> Space opens the check: duplicate designators, unconnected pins, parts with no value. Click a finding to see its place on the sheet.</li>
+      <li><b>Get the document.</b> «Renumber Components…» puts the numbers in order, the parts list builds itself, and the PDF prints with its frame.</li>
+    </ol>
+    <div class="shot"><img src="../../images/feat-check-en.webp?v=1129a" width="1209" height="830" alt="The schematic check panel: designator C11 is used more than once, C9 has no value, pins R6.2 and X2.1 are not connected; R6 is selected on the sheet"></div>
+  </div>
+</section>
+
+<section class="paper" id="mistakes" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Mistakes</div>
+      <h2>Common mistakes on schematics</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>The parts list does not match</h3>
+        <p>A value changed on the schematic but not in the table. In Opir the list is built from the schematic and changes with it.</p>
+      </div>
+      <div class="plate">
+        <h3>Two parts with one designator</h3>
+        <p>A copied R4 is still R4. The check flags it first.</p>
+      </div>
+      <div class="plate">
+        <h3>A wire that almost meets</h3>
+        <p>A line ends next to a pin rather than on it. In Opir that shows as an unconnected pin.</p>
+      </div>
+      <div class="plate">
+        <h3>One net, several names</h3>
+        <p>+9V on one sheet and VCC on another, though they are joined. The check asks you to keep one name.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="examples" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Examples</div>
+      <h2>Schematic diagram examples</h2>
+    </div>
+    <div class="who">
+      <a class="plate" href="../beginners/">
+        <div class="caps">Beginners</div>
+        <h3>An NE555 flasher</h3>
+        <p>A first schematic, with every component explained.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="../students/">
+        <div class="caps">Students</div>
+        <h3>ESKD coursework</h3>
+        <p>An E3 schematic, a PE3 parts list and a title block.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="../backup/">
+        <div class="caps">Home</div>
+        <h3>Backup power</h3>
+        <p>A panel with a generator and a hybrid inverter.</p>
+        <span class="more">Read more →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Get Opir</h2>
+      <p>Free, early access. Two ways — pick the one that suits you.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>A disk image from this site, for Apple silicon and Intel. Notarised by Apple; updates arrive inside the app.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>Apple silicon only, and not yet in EU countries. Updates come through the App Store.</p>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">View in the App Store</a>
+        </div>
+      </div>
+      <a class="more-link" href="../download/">How they differ and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>About schematic diagrams</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>How is a schematic different from a wiring diagram?</summary>
+        <p>A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach.</p>
+      </details>
+      <details>
+        <summary>What does E3 in a document code mean?</summary>
+        <p>E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3.</p>
+      </details>
+      <details>
+        <summary>Do I need a parts list?</summary>
+        <p>For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic.</p>
+      </details>
+      <details>
+        <summary>Can I draw a schematic for free?</summary>
+        <p>In Opir, yes, during early access. You need a Mac with macOS 15 or later.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Шкафы управления: реверс двигателя, блокировки, тепловое реле — Opir</title>
 <meta name="description" content="Силовая цепь и цепь управления на одном листе по ЕСКД: контакторы, тепловые реле, кнопки, блокировки. Ассистент проверяет, не включатся ли KM1 и KM2 вместе. Opir для macOS.">
-<link rel="stylesheet" href="../../assets/site.css?v=1212b">
+<link rel="stylesheet" href="../../assets/site.css?v=1212c">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="ru_UA">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/ru/"}, {"@type": "ListItem", "position": 2, "name": "Шкафы управления: реверс двигателя, блокировки, тепловое реле", "item": "https://opir.dev/ru/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А «звезда — треугольник»?", "acceptedAnswer": {"@type": "Answer", "text": "Собирается из тех же аппаратов: три контактора, тепловое реле и реле времени — для «звезды — треугольника» в библиотеке есть отдельное. Попросите ассистента — он поставит аппараты и соединит их сетями, провода прокладываете вы."}}, {"@type": "Question", "name": "Можно ли несколько листов — силовую и управление отдельно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Секции одного аппарата могут стоять на разных листах, а в перечне он всё равно будет один."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/ru/"}, {"@type": "ListItem", "position": 2, "name": "Шкафы управления: реверс двигателя, блокировки, тепловое реле", "item": "https://opir.dev/ru/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А «звезда — треугольник»?", "acceptedAnswer": {"@type": "Answer", "text": "Собирается из тех же аппаратов: три контактора, тепловое реле и реле времени — для «звезды — треугольника» в библиотеке есть отдельное. Попросите ассистента — он поставит аппараты и соединит их сетями, провода прокладываете вы."}}, {"@type": "Question", "name": "Можно ли несколько листов — силовую и управление отдельно?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Секции одного аппарата могут стоять на разных листах, а в перечне он всё равно будет один."}}, {"@type": "Question", "name": "Это программа для схем управления или для монтажных схем?", "acceptedAnswer": {"@type": "Answer", "text": "Для принципиальных: силовая цепь и цепь управления по ЕСКД, контакторы, тепловые реле, кнопки, ПЛК. Монтажных схем — раскладки аппаратов в шкафу и таблиц проводов по клеммам — Opir не чертит."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -195,6 +195,10 @@
         <summary>Можно ли несколько листов — силовую и управление отдельно?</summary>
         <p>Да. Секции одного аппарата могут стоять на разных листах, а в перечне он всё равно будет один.</p>
       </details>
+      <details>
+        <summary>Это программа для схем управления или для монтажных схем?</summary>
+        <p>Для принципиальных: силовая цепь и цепь управления по ЕСКД, контакторы, тепловые реле, кнопки, ПЛК. Монтажных схем — раскладки аппаратов в шкафу и таблиц проводов по клеммам — Opir не чертит.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -206,7 +210,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span>Принципиальные схемы по ЕСКД</span>
+    <span><a href="/ru/schematic-diagram/">Принципиальные схемы по ЕСКД</a></span>
     <a href="../changelog/">Журнал</a>
     <a href="../mcp/">Настройка MCP</a>
     <a href="../privacy/">Приватность</a>

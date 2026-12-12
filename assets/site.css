@@ -492,3 +492,5 @@ dialog.zoom button:hover { background: rgba(255,255,255,0.26); }
   .compare th, .compare td { font-size: 13.5px; padding: 9px 5px; }
   .compare tbody th { width: 28%; }
 }
+.more-on-paper { margin-top: 18px; }
+.more-on-paper a { color: var(--violet); font-weight: 600; }
