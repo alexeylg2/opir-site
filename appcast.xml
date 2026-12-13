@@ -7,6 +7,15 @@
     <language>uk</language>
     <!-- items, newest first -->
     <item>
+      <title>Opir 1.0.3</title>
+      <pubDate>Sun, 13 Dec 2026 11:40:16 GMT</pubDate>
+      <sparkle:version>478</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://opir.dev/changelog/</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/alexeylg2/opir-site/releases/download/v1.0.3/Opir-1.0.3.dmg" sparkle:edSignature="iPyTTOYBLfLyW6/Hid1swI7ADzl8AnRyqCQCIVMdWHgCUPeUsHw0tjGnSA/JVBsZLnus79YzzreyGCN0bEIwAw==" length="16840807" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Opir 1.0.2</title>
       <pubDate>Mon, 30 Nov 2026 18:35:58 GMT</pubDate>
       <sparkle:version>448</sparkle:version>

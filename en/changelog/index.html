@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journal — Opir</title>
 <meta name="description" content="Opir’s journal of changes: what is new in the app, what has changed and what is fixed.">
-<link rel="stylesheet" href="../../assets/site.css?v=1212c">
+<link rel="stylesheet" href="../../assets/site.css?v=1212d">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -61,9 +61,20 @@
     <p class="lead">What is new in each version of Opir. Below, the development log up to the first release, day by day.</p>
 
     <div class="release">
+      <div class="when">13 December 2026</div>
+      <h2 style="margin-top:10px">Opir 1.0.3</h2>
+      <p>On this site only for now: a copy from the site offers the update itself. The Mac App Store has 1.0.2.</p>
+      <ul>
+        <li>A KiCad footprint in a component's properties, for one component or several selected at once. The KiCad netlist carries it, and the KiCad PCB editor puts the components on the board: <a href="../kicad/">how to take a schematic from Opir to KiCad</a>.</li>
+        <li>Importing the KiCad netlist again updates the board in place, values and designators, instead of placing every component a second time.</li>
+        <li>MCP: the new sheet that a parts list or a group table adds is named in the document's drawing language, not always in Russian.</li>
+      </ul>
+    </div>
+
+    <div class="release">
       <div class="when">30 November 2026</div>
       <h2 style="margin-top:10px">Opir 1.0.2</h2>
-      <p>Only on this site for now: the copy from the site offers the update itself. The Mac App Store has 1.0.1.</p>
+      <p>The same version is in the Mac App Store too, for Apple silicon.</p>
       <ul>
         <li>The start window reads its Recent list every time it appears, so there is no need to restart the app.</li>
         <li>A document opened in the background, say at a request over MCP, fits its sheet to the window at once.</li>

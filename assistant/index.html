@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Асистент — Opir</title>
 <meta name="description" content="Асистент Opir: схема за описом, оцифровка старої схеми зі скану, перевірка за даташитом із номерами сторінок, відповіді з розрахунком. Anthropic або OpenAI за вашим ключем; креслення працює і без нього.">
-<link rel="stylesheet" href="../assets/site.css?v=1212c">
+<link rel="stylesheet" href="../assets/site.css?v=1212d">
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Асистент", "item": "https://opir.dev/assistant/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Скільки це коштує?", "acceptedAnswer": {"@type": "Answer", "text": "Opir зараз безкоштовний. За запити до моделі платите сервісу, чий ключ вставили, — за його тарифом. Скільки коштує розмова, видно в кабінеті сервісу."}}, {"@type": "Question", "name": "Яку модель обрати?", "acceptedAnswer": {"@type": "Answer", "text": "Ту, що найкраще працює з інструментами й картинками. Ми перевіряли асистента на Claude Opus 5.5 — з нею зроблено знімки цієї сторінки. Слабші моделі частіше помиляються в з’єднаннях."}}, {"@type": "Question", "name": "А локальну модель можна?", "acceptedAnswer": {"@type": "Answer", "text": "У 1.0.1 — ні. На наших замірах локальні моделі частіше збирали схему неправильно і при цьому казали «готово». Повернемо, коли вони почнуть справлятися."}}, {"@type": "Question", "name": "Сервіс навчається на моїх схемах?", "acceptedAnswer": {"@type": "Answer", "text": "Це вирішують правила сервісу. Запити через API Anthropic і OpenAI, за їхніми умовами, типово не йдуть на навчання моделей — але перевірте актуальні умови свого сервісу."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Асистент", "item": "https://opir.dev/assistant/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Скільки це коштує?", "acceptedAnswer": {"@type": "Answer", "text": "Opir зараз безкоштовний. За запити до моделі платите сервісу, чий ключ вставили, — за його тарифом. Скільки коштує розмова, видно в кабінеті сервісу."}}, {"@type": "Question", "name": "Яку модель обрати?", "acceptedAnswer": {"@type": "Answer", "text": "Ту, що найкраще працює з інструментами й картинками. Ми перевіряли асистента на Claude Opus 5.5 — з нею зроблено знімки цієї сторінки. Слабші моделі частіше помиляються в з’єднаннях."}}, {"@type": "Question", "name": "А локальну модель можна?", "acceptedAnswer": {"@type": "Answer", "text": "Поки що ні. На наших замірах локальні моделі частіше збирали схему неправильно і при цьому казали «готово». Повернемо, коли вони почнуть справлятися."}}, {"@type": "Question", "name": "Сервіс навчається на моїх схемах?", "acceptedAnswer": {"@type": "Answer", "text": "Це вирішують правила сервісу. Запити через API Anthropic і OpenAI, за їхніми умовами, типово не йдуть на навчання моделей — але перевірте актуальні умови свого сервісу."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -152,7 +152,7 @@
       </div>
       <div class="plate">
         <h3>Не працює без інтернету</h3>
-        <p>Модель — в онлайн-сервісі. Локальних моделей у 1.0.1 немає: на наших замірах вони частіше збирали схему неправильно і казали «готово».</p>
+        <p>Модель — в онлайн-сервісі. Локальних моделей поки що немає: на наших замірах вони частіше збирали схему неправильно і казали «готово».</p>
       </div>
     </div>
   </div>
@@ -262,7 +262,7 @@
       </details>
       <details>
         <summary>А локальну модель можна?</summary>
-        <p>У 1.0.1 — ні. На наших замірах локальні моделі частіше збирали схему неправильно і при цьому казали «готово». Повернемо, коли вони почнуть справлятися.</p>
+        <p>Поки що ні. На наших замірах локальні моделі частіше збирали схему неправильно і при цьому казали «готово». Повернемо, коли вони почнуть справлятися.</p>
       </details>
       <details>
         <summary>Сервіс навчається на моїх схемах?</summary>

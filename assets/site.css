@@ -316,6 +316,8 @@ footer .social svg { width: 19px; height: 19px; }
 .page li { margin: 6px 0; }
 .page li::marker { color: var(--violet); }
 .page code { font: 0.9em var(--mono); background: #fff; border: 1px solid var(--edge); border-radius: 5px; padding: 1px 5px; overflow-wrap: anywhere; }
+/* A name to type as it is, such as a KiCad footprint, in the text of a paper section: it may break anywhere on a phone. */
+.paper code { font: 0.88em var(--mono); background: #fff; border: 1px solid var(--edge); border-radius: 5px; padding: 1px 5px; overflow-wrap: anywhere; color: var(--title); }
 .page pre {
   margin: 14px 0 0; padding: 16px 18px; border-radius: 12px; overflow-x: auto;
   background: var(--graphite); color: #C9CCDA; font: 13.5px/1.6 var(--mono);

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1212d">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<title>Opir and KiCad: the schematic on a Mac, the board in KiCad</title>
+<meta name="description" content="Draw the schematic in Opir on a Mac, give each component a footprint from the KiCad libraries and pass the netlist on: lay out the board in KiCad.">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/kicad/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/kicad/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/kicad/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/kicad/">
+<!-- seo -->
+<link rel="canonical" href="https://opir.dev/en/kicad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opir">
+<meta property="og:title" content="Opir and KiCad: the schematic on a Mac, the board in KiCad">
+<meta property="og:description" content="Draw the schematic in Opir on a Mac, give each component a footprint from the KiCad libraries and pass the netlist on: lay out the board in KiCad.">
+<meta property="og:url" content="https://opir.dev/en/kicad/">
+<meta property="og:image" content="https://opir.dev/images/window-gen-en.webp">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:locale:alternate" content="ru_UA">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Opir and KiCad: the schematic on a Mac, the board in KiCad", "item": "https://opir.dev/en/kicad/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does KiCad open an .opir file?", "acceptedAnswer": {"@type": "Answer", "text": "No. KiCad reads the netlist, a .net file listing the components and connections. The schematic itself stays in Opir, and there is a PDF with the frame for your records."}}, {"@type": "Question", "name": "Where do I get a footprint name?", "acceptedAnswer": {"@type": "Answer", "text": "In KiCad: find the package in the footprint library browser and write the library name and the footprint name with a colon between, as in Package_TO_SOT_THT:TO-92_Inline."}}, {"@type": "Question", "name": "What happens to a component with no footprint?", "acceptedAnswer": {"@type": "Answer", "text": "KiCad leaves it out and says so in the import report. The other components go on the board; give the missing one a footprint and import the netlist again."}}, {"@type": "Question", "name": "Can I bring a schematic from KiCad into Opir?", "acceptedAnswer": {"@type": "Answer", "text": "No, Opir does not import from KiCad. Put the old schematic under the sheet as a picture and redraw it, by hand or with the assistant."}}]}]}</script>
+<!-- /seo -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/kicad/" hreflang="uk">UA</a><a href="/ru/kicad/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Opir and KiCad</div>
+    <h1>The schematic in Opir.<br><b>The board</b> <em>in KiCad.</em></h1>
+    <p class="lead">Opir and KiCad work as a pair. Draw the schematic diagram in Opir on your Mac and give each component a footprint from the KiCad libraries. Open the netlist in the KiCad PCB editor and place components that already know their nets.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+      <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
+    </div>
+    <p class="note">Free, early access · macOS 15 or later · Ukrainian, Russian, English</p>
+  </div>
+</section>
+
+<section class="paper" id="split">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Who does what</div>
+      <h2>The schematic here, the board there</h2>
+      <p>KiCad is an open-source suite for electronics: a schematic editor and a PCB editor with Gerber output, for Windows, Linux and macOS, under the GNU GPL v3 (as <a href="https://www.kicad.org/about/kicad/">kicad.org</a> puts it). Opir does not lay out boards. Its job is the <a href="../schematic-diagram/">schematic diagram</a> to the ESKD standard: a frame and title block to GOST 2.104, symbols to GOST 2.7xx, a parts list for a report, coursework or a product’s documents.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th>What</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><th>Schematic diagram, GOST symbols</th><td>Opir</td></tr>
+        <tr><th>Electrical check</th><td>Opir, over 30 rules</td></tr>
+        <tr><th>Parts list and title block</th><td>Opir</td></tr>
+        <tr><th>Footprints</th><td>You name them in Opir; the footprints come from the KiCad libraries</td></tr>
+        <tr><th>Component placement and traces</th><td>KiCad</td></tr>
+        <tr><th>Board manufacturing files (Gerber)</th><td>KiCad</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="paper" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Step by step</div>
+      <h2>How to take a schematic from Opir to KiCad</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Draw and check the schematic.</b> Space opens the check: an unconnected pin or a duplicate designator is better found before the board than after it.</li>
+      <li><b>Assign footprints.</b> Select a component and type its Footprint in the properties the way KiCad names it: library and footprint with a colon between, <code>Resistor_SMD:R_0805_2012Metric</code>. Select several components and it goes to all of them at once.</li>
+      <li><b>Save the netlist.</b> Schematic → Export Netlist for KiCad… writes a .net file: the components with their footprints, and every net.</li>
+      <li><b>Open it in KiCad.</b> In the PCB Editor: File → Import → Netlist…, then Update PCB. The components land on the board, joined by ratsnest lines along the schematic’s nets.</li>
+      <li><b>Lay out the board.</b> Place the components, route the traces and get your Gerbers: that part is KiCad’s job.</li>
+      <li><b>Changed the schematic? Export again.</b> KiCad recognizes the components already on the board: it changes a value or a designator in place and adds only the new ones. What you placed stays put.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="paper" id="notes" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Good to know</div>
+      <h2>Three things before you import</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Footprints from your libraries</h3>
+        <p>KiCad looks the footprint up in its libraries by name. If it can’t find it, it skips the component and says so in the import report; with no footprint at all you get “no footprint assigned.” KiCad’s built-in libraries work: we tested with them.</p>
+      </div>
+      <div class="plate">
+        <h3>Pin number is pad number</h3>
+        <p>KiCad joins a symbol’s pin to a package pad by number. On a resistor or capacitor, 1 and 2 match any package. On a transistor or an IC, check the pin numbers against the package pinout in the datasheet; you change them with Edit Component….</p>
+      </div>
+      <div class="plate">
+        <h3>A board without a KiCad schematic</h3>
+        <p>KiCad itself recommends updating the board from its own schematic editor and calls netlist import the older way. It is there in KiCad 10 and it works: we tested on version 10.0.8. The schematic lives in Opir, and changes come from there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="assistant" id="mcp">
+  <div class="wrap">
+    <div class="caps">MCP</div>
+    <h2>Looking for a KiCad MCP? Opir does the schematic over MCP</h2>
+    <p class="lead">Opir has its own MCP server for Claude Desktop and Claude Code. The client reads and checks the schematic, assigns footprints and saves the netlist for KiCad. Opir does not drive KiCad itself: you open the board.</p>
+    <ul class="points">
+      <li><b>Prompt</b><span>Assign footprints from the KiCad libraries: 0805 for resistors and capacitors, TO-92 for the transistor. Then save the KiCad netlist to the desktop.</span></li>
+      <li><b>Before the board</b><span>The client runs the electrical check and tells you what to fix before the export.</span></li>
+    </ul>
+    <p class="more-on-dark"><a href="../mcp/">How to connect MCP →</a></p>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Get Opir</h2>
+      <p>Free, early access. Two ways — pick the one that suits you.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>A disk image from this site, for Apple silicon and Intel. Notarised by Apple; updates arrive inside the app.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>For Apple silicon and Intel, not yet in EU countries. Updates come through the App Store.</p>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">View in the App Store</a>
+        </div>
+      </div>
+      <a class="more-link" href="../download/">How they differ and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>About Opir and KiCad</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Does KiCad open an .opir file?</summary>
+        <p>No. KiCad reads the netlist, a .net file listing the components and connections. The schematic itself stays in Opir, and there is a PDF with the frame for your records.</p>
+      </details>
+      <details>
+        <summary>Where do I get a footprint name?</summary>
+        <p>In KiCad: find the package in the footprint library browser and write the library name and the footprint name with a colon between, as in <code>Package_TO_SOT_THT:TO-92_Inline</code>.</p>
+      </details>
+      <details>
+        <summary>What happens to a component with no footprint?</summary>
+        <p>KiCad leaves it out and says so in the import report. The other components go on the board; give the missing one a footprint and import the netlist again.</p>
+      </details>
+      <details>
+        <summary>Can I bring a schematic from KiCad into Opir?</summary>
+        <p>No, Opir does not import from KiCad. Put the old schematic under the sheet as a picture and redraw it, by hand or with the assistant.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

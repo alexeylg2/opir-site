@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../assets/site.css?v=1212d">
+<link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<title>Opir і KiCad: схема за ЄСКД на Mac, плата — в KiCad</title>
+<meta name="description" content="Креслите схему за ЄСКД в Opir на Mac, задаєте компонентам посадкові місця з бібліотек KiCad і передаєте netlist: плату розводите вже в KiCad.">
+<link rel="alternate" hreflang="uk" href="https://opir.dev/kicad/">
+<link rel="alternate" hreflang="ru" href="https://opir.dev/ru/kicad/">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/kicad/">
+<link rel="alternate" hreflang="x-default" href="https://opir.dev/kicad/">
+<!-- seo -->
+<link rel="canonical" href="https://opir.dev/kicad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opir">
+<meta property="og:title" content="Opir і KiCad: схема за ЄСКД на Mac, плата — в KiCad">
+<meta property="og:description" content="Креслите схему за ЄСКД в Opir на Mac, задаєте компонентам посадкові місця з бібліотек KiCad і передаєте netlist: плату розводите вже в KiCad.">
+<meta property="og:url" content="https://opir.dev/kicad/">
+<meta property="og:image" content="https://opir.dev/images/window-gen.webp">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="ru_UA">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Opir і KiCad: схема за ЄСКД на Mac, плата — в KiCad", "item": "https://opir.dev/kicad/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Чи відкриває KiCad файл .opir?", "acceptedAnswer": {"@type": "Answer", "text": "Ні. KiCad читає netlist — файл .net зі списком компонентів і з’єднань. Сама схема лишається в Opir, а для архіву є PDF з рамкою."}}, {"@type": "Question", "name": "Де взяти назву посадкового місця?", "acceptedAnswer": {"@type": "Answer", "text": "У KiCad: у переглядачі бібліотек посадкових місць знайдіть корпус і запишіть назву бібліотеки й місця через двокрапку, як Package_TO_SOT_THT:TO-92_Inline."}}, {"@type": "Question", "name": "Що буде з компонентом без посадкового місця?", "acceptedAnswer": {"@type": "Answer", "text": "KiCad його не поставить і напише про це у звіті імпорту. Решта компонентів стануть на плату, а пропущеному можна дописати місце й імпортувати netlist знову."}}, {"@type": "Question", "name": "Чи можна перенести схему з KiCad в Opir?", "acceptedAnswer": {"@type": "Answer", "text": "Ні, імпорту з KiCad в Opir немає. Стару схему можна покласти під аркуш як картинку й перемалювати — самому або з асистентом."}}]}]}</script>
+<!-- /seo -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Можливості</a>
+      <a href="../assistant/">Асистент</a>
+      <a href="../boards/">Щити</a>
+      <a href="../library/">Бібліотека</a>
+      <a href="../cases/">Сценарії</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Журнал</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Мова"><span class="on">UA</span><a href="/ru/kicad/" hreflang="ru">RU</a><a href="/en/kicad/" hreflang="en">EN</a></div>
+      <a class="btn phosphor small" href="../download/">Завантажити</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Opir і KiCad</div>
+    <h1>Схема — в Opir.<br><b>Плата</b> — <em>в KiCad.</em></h1>
+    <p class="lead">Opir і KiCad працюють у парі. Принципову схему за ЄСКД креслите в Opir на Mac і кожному компоненту даєте посадкове місце з бібліотек KiCad. Netlist відкриваєте в редакторі плат KiCad — і розставляєте компоненти, які вже знають свої мережі.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Завантажити DMG</a>
+      <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
+    </div>
+    <p class="note">Безкоштовно, ранній доступ · macOS 15 і новіше · українська, російська, англійська</p>
+  </div>
+</section>
+
+<section class="paper" id="split">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Хто що робить</div>
+      <h2>Схема окремо, плата окремо</h2>
+      <p>KiCad — вільний пакет для електроніки з відкритим кодом: редактор схем і редактор плат з виходом у Gerber, для Windows, Linux і macOS, ліцензія GNU GPL v3 (так про нього пише <a href="https://www.kicad.org/about/kicad/">kicad.org</a>). Opir плат не розводить. Його справа — <a href="../schematic-diagram/">принципова схема</a> за ЄСКД: рамка й основний напис за ГОСТ 2.104, позначення за ГОСТ 2.7xx, перелік елементів для пояснювальної записки, курсової чи паспорта виробу.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th>Що</th><th>Де</th></tr></thead>
+      <tbody>
+        <tr><th>Принципова схема, позначення за ГОСТ</th><td>Opir</td></tr>
+        <tr><th>Перевірка схеми</th><td>Opir, понад 30 правил</td></tr>
+        <tr><th>Перелік елементів і основний напис</th><td>Opir</td></tr>
+        <tr><th>Посадкові місця</th><td>Назву задаєте в Opir, самі місця — з бібліотек KiCad</td></tr>
+        <tr><th>Розміщення компонентів і доріжки</th><td>KiCad</td></tr>
+        <tr><th>Файли для виготовлення плати (Gerber)</th><td>KiCad</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="paper" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Крок за кроком</div>
+      <h2>Як передати схему з Opir у KiCad</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Накресліть і перевірте схему.</b> Пробіл відкриває перевірку: непідключений вивід чи два однакові позначення краще знайти до плати, а не після.</li>
+      <li><b>Задайте посадкові місця.</b> Виділіть компонент і у властивостях впишіть «Посадкове місце» так, як його називає KiCad: бібліотека й місце через двокрапку, <code>Resistor_SMD:R_0805_2012Metric</code>. Виділено кілька компонентів — місце запишеться всім одразу.</li>
+      <li><b>Збережіть netlist.</b> «Схема» → «Експортувати netlist для KiCad…» дає файл .net: компоненти з їхніми посадковими місцями й усі мережі.</li>
+      <li><b>Відкрийте його в KiCad.</b> У редакторі плат (PCB Editor): File → Import → Netlist…, потім Update PCB. Компоненти стануть на плату, з’єднані лініями зв’язків за мережами схеми.</li>
+      <li><b>Розведіть плату.</b> Розставте компоненти, прокладіть доріжки й отримайте Gerber — це вже робота KiCad.</li>
+      <li><b>Змінили схему — експортуйте знову.</b> KiCad упізнає компоненти, що вже стоять на платі: змінить номінал чи позначення на місці й додасть лише нові. Розставлене не з’їде.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="paper" id="notes" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Що варто знати</div>
+      <h2>Три речі перед імпортом</h2>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Місце — з ваших бібліотек</h3>
+        <p>KiCad шукає посадкове місце у своїх бібліотеках за назвою. Не знайде — пропустить компонент і скаже про це у звіті імпорту; без місця зовсім — «no footprint assigned». Вбудовані бібліотеки KiCad підходять: ми перевіряли на них.</p>
+      </div>
+      <div class="plate">
+        <h3>Номер виводу — номер площадки</h3>
+        <p>KiCad з’єднує вивід символу з площадкою корпусу за номером. У резистора чи конденсатора 1 і 2 збігаються з будь-яким корпусом. У транзистора й мікросхеми звірте номери виводів з цоколівкою корпусу за даташитом; змінюються вони через «Змінити компонент…».</p>
+      </div>
+      <div class="plate">
+        <h3>Плата без схеми KiCad</h3>
+        <p>Сам KiCad радить оновлювати плату з власного редактора схем, а імпорт netlist називає старішим шляхом. У KiCad 10 він є і працює: ми перевіряли на версії 10.0.8. Схема при цьому живе в Opir, і зміни йдуть звідти.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="assistant" id="mcp">
+  <div class="wrap">
+    <div class="caps">MCP</div>
+    <h2>Шукали KiCad MCP? Схему через MCP веде Opir</h2>
+    <p class="lead">В Opir є власний MCP-сервер для Claude Desktop і Claude Code. Клієнт читає й перевіряє схему, проставляє посадкові місця і зберігає netlist для KiCad. Самим KiCad Opir не керує: плату відкриваєте ви.</p>
+    <ul class="points">
+      <li><b>Запит</b><span>Познач посадкові місця з бібліотек KiCad: резистори й конденсатори — 0805, транзистор — TO-92. Потім збережи netlist для KiCad на робочий стіл.</span></li>
+      <li><b>Перед платою</b><span>Клієнт запускає перевірку схеми й каже, що варто виправити до експорту.</span></li>
+    </ul>
+    <p class="more-on-dark"><a href="../mcp/">Як підключити MCP →</a></p>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Завантажте Opir</h2>
+      <p>Безкоштовно, ранній доступ. Два способи — оберіть зручний.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>Образ диска з сайту, для процесорів Apple та Intel. Нотаризований Apple, оновлення приходять усередині програми.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Завантажити DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>Для процесорів Apple та Intel, поки що не в країнах ЄС. Оновлення — через App Store.</p>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Відкрити в App Store</a>
+        </div>
+      </div>
+      <a class="more-link" href="../download/">Чим відрізняються і як встановити →</a>
+      <div class="reqs"><span>macOS 15 і новіше</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Питання</div>
+      <h2>Про Opir і KiCad</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Чи відкриває KiCad файл .opir?</summary>
+        <p>Ні. KiCad читає netlist — файл .net зі списком компонентів і з’єднань. Сама схема лишається в Opir, а для архіву є PDF з рамкою.</p>
+      </details>
+      <details>
+        <summary>Де взяти назву посадкового місця?</summary>
+        <p>У KiCad: у переглядачі бібліотек посадкових місць знайдіть корпус і запишіть назву бібліотеки й місця через двокрапку, як <code>Package_TO_SOT_THT:TO-92_Inline</code>.</p>
+      </details>
+      <details>
+        <summary>Що буде з компонентом без посадкового місця?</summary>
+        <p>KiCad його не поставить і напише про це у звіті імпорту. Решта компонентів стануть на плату, а пропущеному можна дописати місце й імпортувати netlist знову.</p>
+      </details>
+      <details>
+        <summary>Чи можна перенести схему з KiCad в Opir?</summary>
+        <p>Ні, імпорту з KiCad в Opir немає. Стару схему можна покласти під аркуш як картинку й перемалювати — самому або з асистентом.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span><a href="/schematic-diagram/">Принципові схеми за ЄСКД</a></span>
+    <a href="../changelog/">Журнал</a>
+    <a href="../mcp/">Налаштування MCP</a>
+    <a href="../privacy/">Приватність</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=uk" target="_blank" rel="noopener">Відгук</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

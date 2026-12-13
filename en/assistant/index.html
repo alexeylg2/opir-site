@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Assistant — Opir</title>
 <meta name="description" content="The Opir assistant: a schematic from a description, an old schematic digitised from a scan, a check against the datasheet with page numbers, answers with the figures worked out. Anthropic or OpenAI with your own key; drawing works without it.">
-<link rel="stylesheet" href="../../assets/site.css?v=1212c">
+<link rel="stylesheet" href="../../assets/site.css?v=1212d">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Assistant", "item": "https://opir.dev/en/assistant/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Opir is free for now. You pay the service whose key you pasted for the requests to the model, at its rates. What a conversation costs shows in the service's console."}}, {"@type": "Question", "name": "Which model should I pick?", "acceptedAnswer": {"@type": "Answer", "text": "The one that handles tools and pictures best. We tested the assistant on Claude Opus 5.5, the model behind the shots on this page. Weaker models get connections wrong more often."}}, {"@type": "Question", "name": "Can I use a local model?", "acceptedAnswer": {"@type": "Answer", "text": "Not in 1.0.1. In our measurements local models more often built the circuit wrong and still said “done”. They come back once they cope."}}, {"@type": "Question", "name": "Does the service train on my schematics?", "acceptedAnswer": {"@type": "Answer", "text": "That is up to the service's rules. Under their terms, requests through the Anthropic and OpenAI APIs are not used to train models by default; check your service's current terms all the same."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Assistant", "item": "https://opir.dev/en/assistant/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Opir is free for now. You pay the service whose key you pasted for the requests to the model, at its rates. What a conversation costs shows in the service's console."}}, {"@type": "Question", "name": "Which model should I pick?", "acceptedAnswer": {"@type": "Answer", "text": "The one that handles tools and pictures best. We tested the assistant on Claude Opus 5.5, the model behind the shots on this page. Weaker models get connections wrong more often."}}, {"@type": "Question", "name": "Can I use a local model?", "acceptedAnswer": {"@type": "Answer", "text": "Not for now. In our measurements local models more often built the circuit wrong and still said “done”. They come back once they cope."}}, {"@type": "Question", "name": "Does the service train on my schematics?", "acceptedAnswer": {"@type": "Answer", "text": "That is up to the service's rules. Under their terms, requests through the Anthropic and OpenAI APIs are not used to train models by default; check your service's current terms all the same."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -152,7 +152,7 @@
       </div>
       <div class="plate">
         <h3>It does not work offline</h3>
-        <p>The model lives in an online service. There are no local models in 1.0.1: in our measurements they more often built the circuit wrong and said “done”.</p>
+        <p>The model lives in an online service. There are no local models for now: in our measurements they more often built the circuit wrong and said “done”.</p>
       </div>
     </div>
   </div>
@@ -262,7 +262,7 @@
       </details>
       <details>
         <summary>Can I use a local model?</summary>
-        <p>Not in 1.0.1. In our measurements local models more often built the circuit wrong and still said “done”. They come back once they cope.</p>
+        <p>Not for now. In our measurements local models more often built the circuit wrong and still said “done”. They come back once they cope.</p>
       </details>
       <details>
         <summary>Does the service train on my schematics?</summary>

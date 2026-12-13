@@ -43,6 +43,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/splan-alternative/"/>
   </url>
   <url>
+    <loc>https://opir.dev/kicad/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/kicad/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/ru/kicad/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/kicad/"/>
+  </url>
+  <url>
+    <loc>https://opir.dev/en/kicad/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/kicad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opir.dev/kicad/"/>
+  </url>
+  <url>
     <loc>https://opir.dev/schematic-diagram/</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/"/>
