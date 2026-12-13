@@ -424,4 +424,8 @@
     <loc>https://opir.dev/en/electrical-schematic-software/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/electrical-schematic-software/"/>
   </url>
+  <url>
+    <loc>https://opir.dev/en/circuit-diagram-maker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opir.dev/en/circuit-diagram-maker/"/>
+  </url>
 </urlset>

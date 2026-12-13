@@ -7,8 +7,8 @@
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<title>Schematic Diagram: What It Is and How to Draw One — Opir</title>
-<meta name="description" content="What a schematic diagram is, how it differs from block and wiring diagrams, what it is made of, and how to draw one to the ESKD standard on a Mac.">
+<title>Schematic Drawing: What It Is and How to Make One — Opir</title>
+<meta name="description" content="What a schematic drawing is, how it differs from block and wiring diagrams, what it is made of, and how to make one to the ESKD standard on a Mac.">
 <link rel="alternate" hreflang="uk" href="https://opir.dev/schematic-diagram/">
 <link rel="alternate" hreflang="ru" href="https://opir.dev/ru/schematic-diagram/">
 <link rel="alternate" hreflang="en" href="https://opir.dev/en/schematic-diagram/">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/en/schematic-diagram/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Schematic Diagram: What It Is and How to Draw One — Opir">
-<meta property="og:description" content="What a schematic diagram is, how it differs from block and wiring diagrams, what it is made of, and how to draw one to the ESKD standard on a Mac.">
+<meta property="og:title" content="Schematic Drawing: What It Is and How to Make One — Opir">
+<meta property="og:description" content="What a schematic drawing is, how it differs from block and wiring diagrams, what it is made of, and how to make one to the ESKD standard on a Mac.">
 <meta property="og:url" content="https://opir.dev/en/schematic-diagram/">
 <meta property="og:image" content="https://opir.dev/images/feat-sheet-en.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Schematic Diagram: What It Is and How to Draw One", "item": "https://opir.dev/en/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a schematic different from a wiring diagram?", "acceptedAnswer": {"@type": "Answer", "text": "A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach."}}, {"@type": "Question", "name": "What does E3 in a document code mean?", "acceptedAnswer": {"@type": "Answer", "text": "E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3."}}, {"@type": "Question", "name": "Do I need a parts list?", "acceptedAnswer": {"@type": "Answer", "text": "For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic."}}, {"@type": "Question", "name": "Can I draw a schematic for free?", "acceptedAnswer": {"@type": "Answer", "text": "In Opir, yes, during early access. You need a Mac with macOS 15 or later."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Schematic Drawing: What It Is and How to Make One", "item": "https://opir.dev/en/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a schematic different from a wiring diagram?", "acceptedAnswer": {"@type": "Answer", "text": "A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach."}}, {"@type": "Question", "name": "What does E3 in a document code mean?", "acceptedAnswer": {"@type": "Answer", "text": "E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3."}}, {"@type": "Question", "name": "Do I need a parts list?", "acceptedAnswer": {"@type": "Answer", "text": "For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic."}}, {"@type": "Question", "name": "Is there free schematic drawing software for Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Opir is free during early access; it needs a Mac with macOS 15 or later. More on it as electrical schematic drawing software, or as a quick circuit diagram maker."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -58,8 +58,8 @@
 <section class="hero short">
   <div class="wrap">
     <div class="caps">Reference</div>
-    <h1>A schematic diagram:<br><b>what it is, what it is made of</b> <em>and how to draw one.</em></h1>
-    <p class="lead">A schematic diagram is the document that sets out every component of a device and the connections between them, and as a rule gives a full picture of how it works. That is how GOST 2.701-2008 puts it; in ESKD it carries the code E3.</p>
+    <h1>A schematic drawing:<br><b>what it is, what it is made of</b> <em>and how to make one.</em></h1>
+    <p class="lead">A schematic drawing, or schematic diagram, is the document that sets out every component of a device and the connections between them, and as a rule gives a full picture of how it works. That is how GOST 2.701-2008 puts it; in ESKD it carries the code E3.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
       <a class="btn ghost" href="../features/">What the editor does</a>
@@ -71,8 +71,8 @@
   <div class="wrap">
     <div class="head">
       <div class="caps">Kinds and types</div>
-      <h2>Where the schematic sits among other diagrams</h2>
-      <p>GOST 2.701-2008 sorts diagrams into kinds by what works in them: electrical, hydraulic, pneumatic and so on, each with its letter. A digit gives the type, so an electrical schematic is E3.</p>
+      <h2>Electrical diagrams: kinds and types</h2>
+      <p>An electrical diagram, as GOST 2.701-2008 defines it, shows in symbols the parts of a device that work by electricity and the links between them. The same standard sorts diagrams into kinds by what works in them: electrical, hydraulic, pneumatic and so on, each with its letter. A digit gives the type, so an electrical schematic is E3.</p>
     </div>
     <table class="compare">
       <thead><tr><th>Code</th><th>Type</th><th>What it shows</th></tr></thead>
@@ -119,7 +119,7 @@
         <p>The device’s name, the document’s designation and the signatures, in a frame to GOST 2.104.</p>
       </div>
     </div>
-    <div class="shot plain"><img src="../../images/feat-sheet-en.webp?v=1129a" width="820" height="550" alt="The bottom right corner of an A3 sheet: the generator's output stage and the ESKD title block reading «Square and triangle wave generator on TL072»"></div>
+    <div class="shot plain"><img src="../../images/feat-sheet-en.webp?v=1129a" width="820" height="550" alt="A schematic drawing to ESKD, the bottom right corner of an A3 sheet: the generator's output stage and the ESKD title block reading «Square and triangle wave generator on TL072»"></div>
   </div>
 </section>
 
@@ -127,7 +127,7 @@
   <div class="wrap">
     <div class="head">
       <div class="caps">How to draw one</div>
-      <h2>How to draw a schematic diagram in Opir</h2>
+      <h2>How to make a schematic drawing in Opir</h2>
     </div>
     <ol class="steps">
       <li><b>Make a document.</b> A sheet from A4 to A0, a frame and title block to GOST 2.104, the lettering in English, Ukrainian or Russian.</li>
@@ -137,7 +137,7 @@
       <li><b>Check it.</b> Space opens the check: duplicate designators, unconnected pins, parts with no value. Click a finding to see its place on the sheet.</li>
       <li><b>Get the document.</b> «Renumber Components…» puts the numbers in order, the parts list builds itself, and the PDF prints with its frame.</li>
     </ol>
-    <div class="shot"><img src="../../images/feat-check-en.webp?v=1129a" width="1209" height="830" alt="The schematic check panel: designator C11 is used more than once, C9 has no value, pins R6.2 and X2.1 are not connected; R6 is selected on the sheet"></div>
+    <div class="shot"><img src="../../images/feat-check-en.webp?v=1213a" width="1209" height="830" alt="The schematic check panel: designator C11 is used more than once, C9 has no value, pins R6.2 and X2.1 are not connected; R6 is selected on the sheet"></div>
   </div>
 </section>
 
@@ -240,8 +240,8 @@
         <p>For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic.</p>
       </details>
       <details>
-        <summary>Can I draw a schematic for free?</summary>
-        <p>In Opir, yes, during early access. You need a Mac with macOS 15 or later.</p>
+        <summary>Is there free schematic drawing software for Mac?</summary>
+        <p>Opir is free during early access; it needs a Mac with macOS 15 or later. More on it as <a href="../electrical-schematic-software/">electrical schematic drawing software</a>, or as a quick <a href="../circuit-diagram-maker/">circuit diagram maker</a>.</p>
       </details>
     </div>
   </div>
@@ -255,7 +255,9 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
+    <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>
     <a href="../mcp/">MCP setup</a>
     <a href="../privacy/">Privacy</a>

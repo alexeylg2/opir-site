@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1212d">
+<link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<title>Circuit Diagram Maker for Mac, Free and Offline — Opir</title>
+<meta name="description" content="A circuit diagram maker for Mac: draw by hand, describe it to the assistant or digitize a photo. 735 symbols, a check, a parts list, PDF and KiCad export.">
+<link rel="alternate" hreflang="en" href="https://opir.dev/en/circuit-diagram-maker/">
+<!-- seo -->
+<link rel="canonical" href="https://opir.dev/en/circuit-diagram-maker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Opir">
+<meta property="og:title" content="Circuit Diagram Maker for Mac, Free and Offline — Opir">
+<meta property="og:description" content="A circuit diagram maker for Mac: draw by hand, describe it to the assistant or digitize a photo. 735 symbols, a check, a parts list, PDF and KiCad export.">
+<meta property="og:url" content="https://opir.dev/en/circuit-diagram-maker/">
+<meta property="og:image" content="https://opir.dev/images/window-gen-en.webp">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Opir", "url": "https://opir.dev/en/", "description": "A circuit diagram maker for Mac: draw by hand, describe it to the assistant or digitize a photo. 735 symbols, a check, a parts list, PDF and KiCad export.", "applicationCategory": "DesignApplication", "operatingSystem": "macOS 15 or later", "downloadUrl": "https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg", "image": "https://opir.dev/images/window-gen-en.webp", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Circuit Diagram Maker for Mac, Free and Offline", "item": "https://opir.dev/en/circuit-diagram-maker/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an online version of Opir?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is a Mac app; you install it once from this site or the Mac App Store and it works without the internet. A diagram travels as an .opir file or as a PDF, SVG or PNG."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing while Opir is in early access; in return we ask for your feedback. If that ever changes, this site will say so first."}}, {"@type": "Question", "name": "Can I make a circuit diagram from a photo of a drawing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with the assistant: drop the photo onto the sheet and ask it to digitize the drawing. It places the components and says what it was unsure of; you draw the wires over the picture. The assistant needs your own key for an AI service."}}, {"@type": "Question", "name": "Can I draw logic circuits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The library has 74-series and CD4000 gates, counters and other logic chips. Each gate of a chip is placed as its own unit, and the power pins stay hidden and join the net of the same name."}}, {"@type": "Question", "name": "Will the symbols look like the ones in my textbook?", "acceptedAnswer": {"@type": "Answer", "text": "If your textbook follows GOST, as Ukrainian and many Eastern European ones do, yes: that is the default. If it uses US symbols, 73 of them have a US form, set for the whole document or for one component; the rest look the same either way."}}]}]}</script>
+<!-- /seo -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="../" aria-label="Opir">
+      <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+        <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+        <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+      </svg>
+    </a>
+    <nav>
+      <a href="../features/">Features</a>
+      <a href="../assistant/">Assistant</a>
+      <a href="../boards/">Boards</a>
+      <a href="../library/">Library</a>
+      <a href="../cases/">Scenarios</a>
+      <a href="../mcp/">MCP</a>
+      <a href="../changelog/">Journal</a>
+    </nav>
+    <div class="right">
+      <div class="langs" aria-label="Language"><a href="/" hreflang="uk">UA</a><a href="/ru/" hreflang="ru">RU</a><span class="on">EN</span></div>
+      <a class="btn phosphor small" href="../download/">Download</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero short">
+  <div class="wrap">
+    <div class="caps">Circuit diagrams on macOS</div>
+    <h1>A circuit diagram maker<br><b>that lives on your Mac,</b> <em>not in a browser.</em></h1>
+    <p class="lead">Opir is a circuit diagram maker for macOS. Draw the circuit by hand, describe it in words, or give it a photo of an old drawing. You get a sheet with a frame, a parts list and a check, saved as a file on your own disk. Free during early access.</p>
+    <div class="actions">
+      <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+      <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
+    </div>
+    <p class="note">macOS 15 or later · works offline · no account</p>
+  </div>
+</section>
+
+<div class="stage">
+  <div class="wrap">
+    <div class="window"><img src="../../images/window-gen-en.webp?v=1213a" width="1438" height="898" alt="Opir, a circuit diagram maker for Mac: a square and triangle wave generator on a TL072 on the sheet, the symbol library on the left and the list of nets on the right"></div>
+  </div>
+</div>
+
+<section class="desk" id="ways">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Three ways in</div>
+      <h2>Three ways to make a circuit diagram in Opir</h2>
+      <p>Start from a blank sheet, from a sentence or from a picture. All three end the same way: components with designators, pins joined into nets, and a drawing you can check and print.</p>
+    </div>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">01 · BY HAND</div>
+        <h3>Drag the symbols, join the pins</h3>
+        <p>Find a part by name in English, Ukrainian or Russian and drop it on the sheet; Opir gives it a designator. Join the pins and each connection becomes a net, so the program knows what is wired to what. Select a net and the list on the right shows every pin on it.</p>
+      </div>
+      <div class="shot"><img src="../../images/feat-net-en.webp?v=1213a" width="1209" height="830" loading="lazy" alt="A circuit diagram being drawn in Opir: the net NET11 SQ is selected on the sheet and the list on the right shows its four pins"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">02 · FROM A DESCRIPTION</div>
+        <h3>Say what the circuit should do</h3>
+        <p>The assistant picks the components from the library, sets their values and joins the pins. Opir lays them out along the signal, and you draw the wires. The assistant is optional: it runs on your own key and stays off until you turn it on. <a href="../assistant/">More about the assistant</a></p>
+        <div class="ask"><b>Request</b>Build an LED flasher on an NE555: two LEDs blinking in turn about once a second, powered from a 9 V battery through a switch.</div>
+      </div>
+      <div class="shot"><img src="../../images/asst-describe-en.webp?v=1213a" width="1203" height="780" loading="lazy" alt="An NE555 flasher made from a one-sentence description: the components on the sheet, the nets as lines from pin to pin, the assistant's notes on the right"></div>
+    </article>
+
+    <article class="sheet">
+      <div class="words">
+        <div class="no">03 · FROM A PHOTO</div>
+        <h3>Redraw an old diagram from a scan</h3>
+        <p>Drop a photo or a scan onto the sheet and it becomes the underlay. The assistant reads the components and their values, places them where they are on the original and marks what it was unsure of. You lay the wires over the picture, so a misreading shows at once.</p>
+      </div>
+      <div class="shot"><img src="../../images/asst-digitise-en.webp?v=1213a" width="1203" height="780" loading="lazy" alt="A scanned multivibrator under the sheet with the components the assistant placed over it, and its report on what to check"></div>
+    </article>
+  </div>
+</section>
+
+<section class="paper" id="what">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">What you can draw</div>
+      <h2>Electronic, logic and electrical circuits</h2>
+      <p>The library holds 735 symbols drawn to GOST, from resistors to microcontrollers. 73 of them also come in US form: a zigzag resistor, a filled diode, a triangle op amp.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Electronics</h3>
+        <p>Transistors, op amps, the 555, regulators and PWM controllers. A worked example for a first circuit is on the <a href="../beginners/">page for beginners</a>.</p>
+      </div>
+      <div class="plate">
+        <h3>Logic</h3>
+        <p>74-series and CD4000 gates and counters. A chip with four gates is one part with four units, and its hidden power pins join their net by name.</p>
+      </div>
+      <div class="plate">
+        <h3>Arduino and ESP32</h3>
+        <p>Boards and modules with pins as printed on them, and a parts list to order from. <a href="../makers/">Arduino circuits</a></p>
+      </div>
+      <div class="plate">
+        <h3>Home wiring panels</h3>
+        <p>Breakers, RCDs and meters, with a table of groups that counts each circuit's current. <a href="../boards/">Panel schematics</a></p>
+      </div>
+      <div class="plate">
+        <h3>Motor control</h3>
+        <p>Contactors, overload relays, push-buttons and interlocks, the power and control circuits on one sheet. <a href="../automation/">Control circuits</a></p>
+      </div>
+      <div class="plate">
+        <h3>Valve gear</h3>
+        <p>Triodes, pentodes, rectifier valves and output transformers, with the heaters drawn as sections of their own. <a href="../radio/">Tube amplifiers</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="fit" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Desktop, not online</div>
+      <h2>An app on your Mac instead of an online circuit diagram maker</h2>
+      <p>Most circuit diagram makers you will find first run in a browser. Opir does not, and that changes a few things. Here they are, both ways.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th>Question</th><th>In Opir</th></tr></thead>
+      <tbody>
+        <tr><th>Do I need the internet?</th><td>No. Drawing, the check, the parts list and export work offline; only the assistant goes online</td></tr>
+        <tr><th>Do I need an account?</th><td>No sign-up at all</td></tr>
+        <tr><th>Where is my circuit kept?</th><td>In one .opir file on your disk, with its symbols and datasheets inside</td></tr>
+        <tr><th>Can I check it for mistakes?</th><td>Yes, over 30 rules: unconnected pins, duplicate designators, parts with no value</td></tr>
+        <tr><th>Does it make a parts list?</th><td>Yes, on its own sheet, and a CSV bill of materials</td></tr>
+        <tr><th>Can I open it on Windows, Linux or a phone?</th><td>No, Opir is for macOS only</td></tr>
+        <tr><th>Can I share a link to edit together?</th><td>No. Send the .opir file or a PDF</td></tr>
+        <tr><th>Can it simulate the circuit?</th><td>No. Export a SPICE netlist and simulate elsewhere</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="paper" id="pcb" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Circuit to board</div>
+      <h2>From the circuit diagram to a PCB</h2>
+      <p>Opir does not lay out boards. It hands the circuit to KiCad, which does, so you draw the diagram on the Mac and route the board in KiCad.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Check the diagram.</b> Space opens the check; an unconnected pin is cheaper to find now than on a finished board.</li>
+      <li><b>Give components their footprints.</b> Type a KiCad footprint in each component's properties, or in several at once.</li>
+      <li><b>Export the netlist.</b> Schematic → Export Netlist for KiCad… writes a .net file with the components, footprints and nets.</li>
+      <li><b>Import it into KiCad.</b> The components land on the board, joined by ratsnest lines. Change the diagram later and export again: KiCad updates what is already placed.</li>
+    </ol>
+    <a class="more-link" href="../kicad/">Opir and KiCad, step by step →</a>
+  </div>
+</section>
+
+<section class="paper" id="get" style="padding-top:0">
+  <div class="wrap">
+    <div class="get">
+      <h2>Get Opir</h2>
+      <p>Free during early access. Two ways to install: pick the one that suits you.</p>
+      <div class="channels">
+        <div class="channel">
+          <h3>DMG</h3>
+          <p>A disk image from this site, for Apple silicon and Intel. Notarized by Apple; updates arrive inside the app.</p>
+          <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+        </div>
+        <div class="channel">
+          <h3>Mac App Store</h3>
+          <p>For Apple silicon and Intel, not yet in EU countries. Updates come through the App Store.</p>
+          <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">View in the App Store</a>
+        </div>
+      </div>
+      <a class="more-link" href="../download/">How they differ and how to install →</a>
+      <div class="reqs"><span>macOS 15 or later</span><span>UA · RU · EN</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Questions</div>
+      <h2>About making circuit diagrams in Opir</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Is there an online version of Opir?</summary>
+        <p>No. Opir is a Mac app; you install it once from this site or the Mac App Store and it works without the internet. A diagram travels as an .opir file or as a PDF, SVG or PNG.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>Nothing while Opir is in early access; in return we ask for your feedback. If that ever changes, this site will say so first.</p>
+      </details>
+      <details>
+        <summary>Can I make a circuit diagram from a photo of a drawing?</summary>
+        <p>Yes, with the assistant: drop the photo onto the sheet and ask it to digitize the drawing. It places the components and says what it was unsure of; you draw the wires over the picture. The assistant needs your own key for an AI service.</p>
+      </details>
+      <details>
+        <summary>Can I draw logic circuits?</summary>
+        <p>Yes. The library has 74-series and CD4000 gates, counters and other logic chips. Each gate of a chip is placed as its own unit, and the power pins stay hidden and join the net of the same name.</p>
+      </details>
+      <details>
+        <summary>Will the symbols look like the ones in my textbook?</summary>
+        <p>If your textbook follows GOST, as Ukrainian and many Eastern European ones do, yes: that is the default. If it uses US symbols, 73 of them have a US form, set for the whole document or for one component; the rest look the same either way.</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
+      <circle cx="-7" cy="5" r="5" fill="#B8F23A"/>
+      <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
+    </svg>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
+    <span><a href="/en/kicad/">Opir and KiCad</a></span>
+    <a href="../changelog/">Journal</a>
+    <a href="../mcp/">MCP setup</a>
+    <a href="../privacy/">Privacy</a>
+    <a href="https://tally.so/r/GeR0MZ?lang=en" target="_blank" rel="noopener">Feedback</a>
+    <a href="mailto:support@opir.dev">support@opir.dev</a>
+    <span class="social">
+      <a href="https://www.facebook.com/1461626897032445" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8h3V4h-3c-2.76 0-5 2.24-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.55.45-1 1-1z"/></svg></a>
+      <a href="https://www.instagram.com/opir.app/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.threads.com/@opir.app" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 12a4 4 0 1 1-4-4 4 4 0 0 1 4 4v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg></a>
+    </span>
+    <span class="right">opir.dev</span>
+  </div>
+</footer>
+
+<script src="../../assets/site.js?v=1126a" defer></script>
+</body>
+</html>

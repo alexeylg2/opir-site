@@ -62,6 +62,7 @@
     <p class="lead">Redraw the unit from its board and it starts to make sense: nets, the hot and the cold ground, pinouts from the datasheet. The assistant suggests what to measure and in what order, and the parts list keeps what you have already replaced.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
+      <a class="btn ghost" href="https://apps.apple.com/app/id6837996472">Mac App Store</a>
       <a class="btn ghost" href="../../files/repair-en.pdf">Sample: a 12 V adapter, PDF</a>
     </div>
     <p class="note">macOS 15 or later</p>
@@ -88,7 +89,7 @@
         <h3>“There’s no schematic for this unit”</h3>
         <p>Photograph the board and put the photo under the sheet as an underlay. The assistant reads the markings, “101” on R1, and puts the symbols where the components are. It renames BD1, D1, ZD1, ZD2 to VD1–VD4 as GOST wants, keeps the factory labels in the notes, marks what it can’t make out as doubtful, and says which photo it is missing: here, the other side of the board. Then you join them up against the board.</p>
       </div>
-      <div class="shot"><img src="../../images/repair-board-en.webp?v=1129a" width="1438" height="898" alt="Photo of the bottom of a 12 V adapter board under the sheet, component symbols in their places; on the right the assistant’s table of board labels and new designators, and what it still needs"></div>
+      <div class="shot"><img src="../../images/repair-board-en.webp?v=1213a" width="1438" height="898" alt="Photo of the bottom of a 12 V adapter board under the sheet, component symbols in their places; on the right the assistant’s table of board labels and new designators, and what it still needs"></div>
     </article>
 
     <article class="sheet">
@@ -98,7 +99,7 @@
         <p>Describe what you have measured. The assistant sees the schematic and the parts list, so it talks about your unit, not switch-mode supplies in general: VCC on pin 7 of DA1 against the UC3843 thresholds, then the start-up resistor R1, C5, VD3. And it starts with safety: measure against the minus of C1, through an isolation transformer.</p>
         <div class="ask"><b>Request</b>The adapter won’t start: 0 V at the output, the fuse is fine, C1 has 310 V. What do I check, and in what order?</div>
       </div>
-      <div class="shot"><img src="../../images/repair-ask-en.webp?v=1129a" width="1438" height="898" alt="The assistant lays out how to diagnose an adapter that won’t start: safety, VCC on pin 7 of DA1 against the UC3843 thresholds, the start-up circuit"></div>
+      <div class="shot"><img src="../../images/repair-ask-en.webp?v=1213a" width="1438" height="898" alt="The assistant lays out how to diagnose an adapter that won’t start: safety, VCC on pin 7 of DA1 against the UC3843 thresholds, the start-up circuit"></div>
     </article>
 
     <article class="sheet">
@@ -212,7 +213,9 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span>
+    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
+    <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>
     <a href="../mcp/">MCP setup</a>
     <a href="../privacy/">Privacy</a>
