@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Repair without a schematic: redraw the unit from its board — Opir</title>
-<meta name="description" content="Redraw a power supply from its board, take the pinout from the datasheet, ask the assistant what to measure and in what order, and keep the repair history in the parts list. Opir for macOS.">
+<title>Repair without a schematic: redraw it from the board — Opir</title>
+<meta name="description" content="Redraw a power supply from its board, take the pinout from the datasheet and ask the assistant what to measure and in what order. Opir for macOS.">
 <link rel="stylesheet" href="../../assets/site.css?v=1212d">
 <link rel="icon" href="../../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -17,14 +17,14 @@
 <link rel="canonical" href="https://opir.dev/en/repair/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Opir">
-<meta property="og:title" content="Repair without a schematic: redraw the unit from its board — Opir">
-<meta property="og:description" content="Redraw a power supply from its board, take the pinout from the datasheet, ask the assistant what to measure and in what order, and keep the repair history in the parts list. Opir for macOS.">
+<meta property="og:title" content="Repair without a schematic: redraw it from the board — Opir">
+<meta property="og:description" content="Redraw a power supply from its board, take the pinout from the datasheet and ask the assistant what to measure and in what order. Opir for macOS.">
 <meta property="og:url" content="https://opir.dev/en/repair/">
 <meta property="og:image" content="https://opir.dev/images/repair-en.webp">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Repair without a schematic: redraw the unit from its board", "item": "https://opir.dev/en/repair/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Opir know SMD marking codes?", "acceptedAnswer": {"@type": "Answer", "text": "No, there is no code book. The assistant may suggest one from memory, but that is its estimate; check it against the datasheet."}}, {"@type": "Question", "name": "Can I take a schematic from a service manual?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: put the scanned page under the sheet and the assistant places the components from the picture. You lay the wires against the original, which makes a misreading easy to spot."}}, {"@type": "Question", "name": "And PCB layout?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is about schematics; boards stay with professional PCB tools."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Repair without a schematic: redraw it from the board", "item": "https://opir.dev/en/repair/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Opir know SMD marking codes?", "acceptedAnswer": {"@type": "Answer", "text": "No, there is no code book. The assistant may suggest one from memory, but that is its estimate; check it against the datasheet."}}, {"@type": "Question", "name": "Can I take a schematic from a service manual?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: put the scanned page under the sheet and the assistant places the components from the picture. You lay the wires against the original, which makes a misreading easy to spot."}}, {"@type": "Question", "name": "And PCB layout?", "acceptedAnswer": {"@type": "Answer", "text": "No. Opir is about schematics; boards stay with professional PCB tools."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -53,6 +53,7 @@
     </div>
   </div>
 </header>
+<main>
 
 <section class="hero">
   <div class="wrap">
@@ -203,6 +204,7 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <svg class="mark" viewBox="-13 -1 28 15" role="img" aria-label="Opir">
