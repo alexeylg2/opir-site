@@ -24,7 +24,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Мейкерам: схема для ESP32 і Arduino", "item": "https://opir.dev/makers/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А малюнок макетки, як у Fritzing?", "acceptedAnswer": {"@type": "Answer", "text": "Ні: Opir креслить принципові схеми. Зате таку схему прочитає будь-хто, хто знає позначення, а перелік і перевірка беруться з неї самі."}}, {"@type": "Question", "name": "Чи є Arduino Mega, ESP32-C3, Wemos D1 mini?", "acceptedAnswer": {"@type": "Answer", "text": "Поки ні. Створіть символ за зразком схожої плати — ESP32-DevKitC чи Arduino Uno — і задайте свої виводи. Напишіть нам, якої плати бракує: додамо."}}, {"@type": "Question", "name": "Асистент сам складе схему проєкту?", "acceptedAnswer": {"@type": "Answer", "text": "Так: опишіть, що до чого підключити, — він візьме модулі з бібліотеки й з’єднає виводи мережами. Проводи кладете ви, вручну або «Розвести мережу»."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Мейкерам: схема для ESP32 і Arduino", "item": "https://opir.dev/makers/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А малюнок макетки, як у Fritzing?", "acceptedAnswer": {"@type": "Answer", "text": "Ні: Opir креслить принципові схеми. Зате таку схему прочитає будь-хто, хто знає позначення, а перелік і перевірка беруться з неї самі."}}, {"@type": "Question", "name": "Чи є Arduino Mega, ESP32-C3, Wemos D1 mini?", "acceptedAnswer": {"@type": "Answer", "text": "Поки ні. Створіть символ за зразком схожої плати — ESP32-DevKitC чи Arduino Uno — і задайте свої виводи. Напишіть нам, якої плати бракує: додамо."}}, {"@type": "Question", "name": "Асистент сам складе схему проєкту?", "acceptedAnswer": {"@type": "Answer", "text": "Так: опишіть, що до чого підключити, — він візьме модулі з бібліотеки й з’єднає виводи мережами. Проводи кладете ви, вручну або «Розвести мережу»."}}, {"@type": "Question", "name": "Чи можна взяти схему в KiCad, щоб зробити плату?", "acceptedAnswer": {"@type": "Answer", "text": "Так: Opir віддає список з’єднань із посадковими місцями, а плату розводять у KiCad. Як це зробити →"}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -261,6 +261,10 @@ void loop() {
       <details>
         <summary>Асистент сам складе схему проєкту?</summary>
         <p>Так: опишіть, що до чого підключити, — він візьме модулі з бібліотеки й з’єднає виводи мережами. Проводи кладете ви, вручну або «Розвести мережу».</p>
+      </details>
+      <details>
+        <summary>Чи можна взяти схему в KiCad, щоб зробити плату?</summary>
+        <p>Так: Opir віддає список з’єднань із посадковими місцями, а плату розводять у KiCad. <a href="../kicad/">Як це зробити →</a></p>
       </details>
     </div>
   </div>

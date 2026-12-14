@@ -24,7 +24,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
 <meta property="og:locale:alternate" content="en_US">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Схема підключення інвертора і ДБЖ до щитка", "item": "https://opir.dev/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А якщо в мене зарядна станція, а не гібридний інвертор?", "acceptedAnswer": {"@type": "Answer", "text": "Станція — той самий випрямляч-інвертор з акумулятором усередині, у бібліотеці є такий символ. Підключайте її до щита через перемикач, як генератор, а не кабелем «вилка-вилка»."}}, {"@type": "Question", "name": "А трифазний будинок?", "acceptedAnswer": {"@type": "Answer", "text": "Трифазні автомати, ПЗВ, лічильник, реле напруги, АВР і ручний перемикач вводу в бібліотеці є."}}, {"@type": "Question", "name": "Асистент сам накреслить схему?", "acceptedAnswer": {"@type": "Answer", "text": "Він розставить апарати за описом і з’єднає виводи мережами. Проводи прокладаєте ви — вручну або командою «Розвести мережу»."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/"}, {"@type": "ListItem", "position": 2, "name": "Схема підключення інвертора і ДБЖ до щитка", "item": "https://opir.dev/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А якщо в мене зарядна станція, а не гібридний інвертор?", "acceptedAnswer": {"@type": "Answer", "text": "Станція — той самий випрямляч-інвертор з акумулятором усередині, у бібліотеці є такий символ. Підключайте її до щита через перемикач, як генератор, а не кабелем «вилка-вилка»."}}, {"@type": "Question", "name": "А трифазний будинок?", "acceptedAnswer": {"@type": "Answer", "text": "Трифазні автомати, ПЗВ, лічильник, реле напруги, АВР і ручний перемикач вводу в бібліотеці є."}}, {"@type": "Question", "name": "Асистент сам накреслить схему?", "acceptedAnswer": {"@type": "Answer", "text": "Він розставить апарати за описом і з’єднає виводи мережами. Проводи прокладаєте ви — вручну або командою «Розвести мережу»."}}, {"@type": "Question", "name": "Скільки протримається акумулятор?", "acceptedAnswer": {"@type": "Answer", "text": "Асистент оцінить: він складає навантаження резервних груп і порівнює його з ємністю акумулятора. Це оцінка, а не розрахунок програми, і асистент так її і позначає."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -222,6 +222,10 @@
       <details>
         <summary>Асистент сам накреслить схему?</summary>
         <p>Він розставить апарати за описом і з’єднає виводи мережами. Проводи прокладаєте ви — вручну або командою «Розвести мережу».</p>
+      </details>
+      <details>
+        <summary>Скільки протримається акумулятор?</summary>
+        <p>Асистент оцінить: він складає навантаження резервних груп і порівнює його з ємністю акумулятора. Це оцінка, а не розрахунок програми, і асистент так її і позначає.</p>
       </details>
     </div>
   </div>

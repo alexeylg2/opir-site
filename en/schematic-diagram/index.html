@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Schematic Drawing: What It Is and How to Make One", "item": "https://opir.dev/en/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a schematic different from a wiring diagram?", "acceptedAnswer": {"@type": "Answer", "text": "A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach."}}, {"@type": "Question", "name": "What does E3 in a document code mean?", "acceptedAnswer": {"@type": "Answer", "text": "E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3."}}, {"@type": "Question", "name": "Do I need a parts list?", "acceptedAnswer": {"@type": "Answer", "text": "For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic."}}, {"@type": "Question", "name": "Is there free schematic drawing software for Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Opir is free during early access; it needs a Mac with macOS 15 or later. More on it as electrical schematic drawing software, or as a quick circuit diagram maker."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Schematic Drawing: What It Is and How to Make One", "item": "https://opir.dev/en/schematic-diagram/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a schematic different from a wiring diagram?", "acceptedAnswer": {"@type": "Answer", "text": "A schematic (E3) shows which components a device is made of and how they connect electrically. A wiring diagram (E4) shows which wires and cables do it and exactly where they attach."}}, {"@type": "Question", "name": "What does E3 in a document code mean?", "acceptedAnswer": {"@type": "Answer", "text": "E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3."}}, {"@type": "Question", "name": "Is a schematic the same as an electrical diagram?", "acceptedAnswer": {"@type": "Answer", "text": "An electrical diagram is the kind (E); a schematic is one type within it (3). Every electrical schematic is an electrical diagram, but not every electrical diagram is a schematic: there are block diagrams, wiring diagrams and connection diagrams too."}}, {"@type": "Question", "name": "Do I need a parts list?", "acceptedAnswer": {"@type": "Answer", "text": "For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic."}}, {"@type": "Question", "name": "What scale is a schematic drawn to?", "acceptedAnswer": {"@type": "Answer", "text": "None. Where a component sits on a schematic has nothing to do with where it sits in the device: what matters is the symbols and the connections, not distances."}}, {"@type": "Question", "name": "Can I draw a schematic in Word or a drawing app?", "acceptedAnswer": {"@type": "Answer", "text": "You can draw one, but to such a program the schematic stays a picture: it does not know what is connected to what. The parts list, the numbering and the search for unconnected pins are then up to you. A schematic editor such as Opir keeps them itself, because to it connections are nets."}}, {"@type": "Question", "name": "Can I turn a photo of a circuit into a schematic?", "acceptedAnswer": {"@type": "Answer", "text": "Put the photo or scan under the sheet as an underlay and draw over it. Or ask the assistant to digitize it: it places the components and joins them with nets, and you route the wires."}}, {"@type": "Question", "name": "Is there free schematic drawing software for Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Opir is free during early access; it needs a Mac with macOS 15 or later. More on it as electrical schematic drawing software, or as a quick circuit diagram maker."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -59,7 +59,7 @@
   <div class="wrap">
     <div class="caps">Reference</div>
     <h1>A schematic drawing:<br><b>what it is, what it is made of</b> <em>and how to make one.</em></h1>
-    <p class="lead">A schematic drawing, or schematic diagram, is the document that sets out every component of a device and the connections between them, and as a rule gives a full picture of how it works. That is how GOST 2.701-2008 puts it; in ESKD it carries the code E3.</p>
+    <p class="lead">A schematic drawing, or schematic diagram, shows every component of a circuit as a standard symbol and every electrical connection between them as a line. It tells you how the circuit works, not where the parts sit on the board. In the ESKD standards it is document type E3.</p>
     <div class="actions">
       <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
       <a class="btn ghost" href="../features/">What the editor does</a>
@@ -73,6 +73,7 @@
       <div class="caps">Kinds and types</div>
       <h2>Electrical diagrams: kinds and types</h2>
       <p>An electrical diagram, as GOST 2.701-2008 defines it, shows in symbols the parts of a device that work by electricity and the links between them. The same standard sorts diagrams into kinds by what works in them: electrical, hydraulic, pneumatic and so on, each with its letter. A digit gives the type, so an electrical schematic is E3.</p>
+      <p>GOST 2.701-2008 is an interstate standard: it was never brought into force in Ukraine, and the earlier GOST 2.701-84 was withdrawn there on 1 January 2026. What of ESKD is in force in Ukraine and what is not is on the <a href="../library/#dstu">symbols page</a>.</p>
     </div>
     <table class="compare">
       <thead><tr><th>Code</th><th>Type</th><th>What it shows</th></tr></thead>
@@ -91,6 +92,24 @@
   </div>
 </section>
 
+<section class="paper" id="vs" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">The difference</div>
+      <h2>Schematic vs. wiring diagram vs. block diagram</h2>
+      <p>Three diagrams of one device answer three different questions. A block diagram shows which blocks it is made of. A schematic shows which components it has and how they are connected electrically. A wiring diagram shows which wires join what, and where each one lands.</p>
+    </div>
+    <table class="compare">
+      <thead><tr><th></th><th>Block diagram (E1)</th><th>Schematic (E3)</th><th>Wiring diagram (E4)</th></tr></thead>
+      <tbody>
+        <tr><th>What it shows</th><td>Labeled boxes with arrows between them</td><td>Every resistor, transistor and breaker as its own symbol</td><td>Wires, cables, terminals and connectors with their numbers</td></tr>
+        <tr><th>Layout</th><td>Whatever reads best</td><td>Whatever reads best, not to scale and not tied to the board</td><td>Close to how things sit in the case or panel</td></tr>
+        <tr><th>What for</th><td>The big picture</td><td>How it works, the math, finding a fault</td><td>Building and hooking it up</td></tr>
+        <tr><th>In Opir</th><td>No</td><td>Yes, with its parts list</td><td>No</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 <section class="paper" id="parts" style="padding-top:0">
   <div class="wrap">
     <div class="head">
@@ -123,6 +142,23 @@
   </div>
 </section>
 
+<section class="paper" id="read" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Reading</div>
+      <h2>How to read a schematic diagram</h2>
+      <p>You read a schematic not as a picture but as a text: from the power source, then along the signal.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Find the power.</b> A battery, a connector or the line, and the “+”, “−” and ground marks. They tell you which voltage is where.</li>
+      <li><b>Follow the signal.</b> It usually runs left to right: the input on the left, the output on the right, power at the top, ground at the bottom.</li>
+      <li><b>Read the designators.</b> The letter says what the component is: R a resistor, C a capacitor, VT a transistor, DA an analog chip. The value sits next to it or in the parts list.</li>
+      <li><b>Watch the dots.</b> A dot where lines cross is a connection. Lines that cross without a dot are not connected.</li>
+      <li><b>Look for matching names.</b> Labels with the same name are one connection, even with no line between them or on different sheets.</li>
+      <li><b>Take it block by block.</b> The supply, the oscillator, the amplifier: each block is easier on its own. Opir’s assistant explains any block of your schematic.</li>
+    </ol>
+  </div>
+</section>
 <section class="paper" id="draw" style="padding-top:0">
   <div class="wrap">
     <div class="head">
@@ -173,6 +209,7 @@
     <div class="head">
       <div class="caps">Examples</div>
       <h2>Schematic diagram examples</h2>
+      <p>Schematics are drawn wherever there is electricity: from a flasher on a breadboard to a home’s panel. Here are six schematics drawn in Opir, each with a page that explains it.</p>
     </div>
     <div class="who">
       <a class="plate" href="../beginners/">
@@ -185,6 +222,24 @@
         <div class="caps">Students</div>
         <h3>ESKD coursework</h3>
         <p>An E3 schematic, a PE3 parts list and a title block.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="../radio/">
+        <div class="caps">Radio amateurs</div>
+        <h3>A single-ended 6P3S amp</h3>
+        <p>Tubes to GOST, heaters by labels, the operating point checked by the assistant.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="../boards/">
+        <div class="caps">Switchboards</div>
+        <h3>A home panel</h3>
+        <p>Breakers, RCDs, a voltage relay and a circuit schedule with currents and wire sizes.</p>
+        <span class="more">Read more →</span>
+      </a>
+      <a class="plate" href="../automation/">
+        <div class="caps">Automation</div>
+        <h3>A reversing motor starter</h3>
+        <p>Power and control circuits, interlocks, one device across several sheets.</p>
         <span class="more">Read more →</span>
       </a>
       <a class="plate" href="../backup/">
@@ -205,7 +260,7 @@
       <div class="channels">
         <div class="channel">
           <h3>DMG</h3>
-          <p>A disk image from this site, for Apple silicon and Intel. Notarised by Apple; updates arrive inside the app.</p>
+          <p>A disk image from this site, for Apple silicon and Intel. Notarized by Apple; updates arrive inside the app.</p>
           <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
         </div>
         <div class="channel">
@@ -236,8 +291,24 @@
         <p>E is the kind, electrical; 3 is the type, a schematic. Its parts list carries the code PE3.</p>
       </details>
       <details>
+        <summary>Is a schematic the same as an electrical diagram?</summary>
+        <p>An electrical diagram is the kind (E); a schematic is one type within it (3). Every electrical schematic is an electrical diagram, but not every electrical diagram is a schematic: there are block diagrams, wiring diagrams and connection diagrams too.</p>
+      </details>
+      <details>
         <summary>Do I need a parts list?</summary>
         <p>For an ESKD schematic, yes: without it nobody knows what exactly R1 or VD3 is. In Opir it builds itself and keeps up with the schematic.</p>
+      </details>
+      <details>
+        <summary>What scale is a schematic drawn to?</summary>
+        <p>None. Where a component sits on a schematic has nothing to do with where it sits in the device: what matters is the symbols and the connections, not distances.</p>
+      </details>
+      <details>
+        <summary>Can I draw a schematic in Word or a drawing app?</summary>
+        <p>You can draw one, but to such a program the schematic stays a picture: it does not know what is connected to what. The parts list, the numbering and the search for unconnected pins are then up to you. A schematic editor such as Opir keeps them itself, because to it connections are nets.</p>
+      </details>
+      <details>
+        <summary>Can I turn a photo of a circuit into a schematic?</summary>
+        <p>Put the photo or scan under the sheet as an underlay and draw over it. Or ask the <a href="../assistant/">assistant</a> to digitize it: it places the components and joins them with nets, and you route the wires.</p>
       </details>
       <details>
         <summary>Is there free schematic drawing software for Mac?</summary>
@@ -255,7 +326,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/schematic-diagram/">What is a schematic drawing</a></span> <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
     <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
     <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>

@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Control cabinets: reversing, interlocks, overloads", "item": "https://opir.dev/en/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "And star-delta?", "acceptedAnswer": {"@type": "Answer", "text": "It is built from the same devices: three contactors, an overload relay and a time relay; the library has a dedicated star-delta one. Ask the assistant: it places the devices and joins them into nets, and you lay the wires."}}, {"@type": "Question", "name": "Can power and control go on separate sheets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A device’s sections can sit on different sheets, and it is still one line in the parts list."}}, {"@type": "Question", "name": "Is Opir control wiring diagram software?", "acceptedAnswer": {"@type": "Answer", "text": "It draws control schematics: the power circuit and the control circuit to ESKD, with contactors, overload relays, push buttons and PLCs. It does not draw panel layouts or terminal wiring lists, only the schematic."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Control cabinets: reversing, interlocks, overloads", "item": "https://opir.dev/en/automation/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "And star-delta?", "acceptedAnswer": {"@type": "Answer", "text": "It is built from the same devices: three contactors, an overload relay and a time relay; the library has a dedicated star-delta one. Ask the assistant: it places the devices and joins them into nets, and you lay the wires."}}, {"@type": "Question", "name": "Can power and control go on separate sheets?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A device’s sections can sit on different sheets, and it is still one line in the parts list."}}, {"@type": "Question", "name": "Is Opir control wiring diagram software?", "acceptedAnswer": {"@type": "Answer", "text": "It draws control schematics: the power circuit and the control circuit to ESKD, with contactors, overload relays, push buttons and PLCs. It does not draw panel layouts or terminal wiring lists, only the schematic."}}, {"@type": "Question", "name": "Will Opir check the reversing interlock?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the assistant does: it follows the nets, confirms the interlock through the break contacts of KM1 and KM2, reminds you of push-button and mechanical interlocks, and says which of that is its own estimate."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -126,7 +126,7 @@
   <div class="wrap">
     <div class="head">
       <div class="caps">In the library</div>
-      <h2>All a control drawing needs</h2>
+      <h2>Control wiring diagram software: all a control drawing needs</h2>
     </div>
     <div class="pillars small">
       <div class="plate">
@@ -135,7 +135,7 @@
       </div>
       <div class="plate">
         <h3>PLCs and modules</h3>
-        <p>A CPU with 8 inputs and 6 outputs, modules of digital and relay outputs, digital and analogue inputs and outputs. Pins L+, M, I0, Q0, as on the terminals.</p>
+        <p>A CPU with 8 inputs and 6 outputs, modules of digital and relay outputs, digital and analog inputs and outputs. Pins L+, M, I0, Q0, as on the terminals.</p>
       </div>
       <div class="plate">
         <h3>Overload relay</h3>
@@ -150,8 +150,8 @@
         <p>Emergency stop, latching and illuminated buttons, signal lamps, limit switches, level and pressure switches, thermal contacts.</p>
       </div>
       <div class="plate">
-        <h3>Wire colours</h3>
-        <p>L1 brown, L2 black, L3 grey, N blue, as in the cabinet.</p>
+        <h3>Wire colors</h3>
+        <p>L1 brown, L2 black, L3 gray, N blue, as in the cabinet.</p>
       </div>
     </div>
   </div>
@@ -201,6 +201,10 @@
         <summary>Is Opir control wiring diagram software?</summary>
         <p>It draws control schematics: the power circuit and the control circuit to ESKD, with contactors, overload relays, push buttons and PLCs. It does not draw panel layouts or terminal wiring lists, only the schematic.</p>
       </details>
+      <details>
+        <summary>Will Opir check the reversing interlock?</summary>
+        <p>Yes, the assistant does: it follows the nets, confirms the interlock through the break contacts of KM1 and KM2, reminds you of push-button and mechanical interlocks, and says which of that is its own estimate.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -213,7 +217,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/schematic-diagram/">What is a schematic drawing</a></span> <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
     <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
     <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>

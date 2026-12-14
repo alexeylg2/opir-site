@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "sPlan on a Mac? Opir, a Schematic Editor for macOS", "item": "https://opir.dev/en/splan-alternative/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Opir open sPlan files?", "acceptedAnswer": {"@type": "Answer", "text": "No. Put the old schematic under the sheet as an underlay, a picture or a PDF, and redraw it, yourself or with the assistant."}}, {"@type": "Question", "name": "Is there a Mac version of sPlan?", "acceptedAnswer": {"@type": "Answer", "text": "ABACOM’s official sPlan 8.0 page lists Windows 7, 8, 10 and 11 only (archived copy of 28 January 2025)."}}, {"@type": "Question", "name": "How much does Opir cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing for now: it is early access, and in return we ask for your feedback."}}, {"@type": "Question", "name": "Does Opir draw to ESKD?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: a frame and title block to GOST 2.104, symbols to GOST 2.7xx, a parts list to GOST 2.701 and 2.710. More on the features page."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "sPlan on a Mac? Opir, a Schematic Editor for macOS", "item": "https://opir.dev/en/splan-alternative/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Opir open sPlan files?", "acceptedAnswer": {"@type": "Answer", "text": "No. Put the old schematic under the sheet as an underlay, a picture or a PDF, and redraw it, yourself or with the assistant."}}, {"@type": "Question", "name": "Is there a Mac version of sPlan?", "acceptedAnswer": {"@type": "Answer", "text": "ABACOM’s official sPlan 8.0 page lists Windows 7, 8, 10 and 11 only (archived copy of 28 January 2025)."}}, {"@type": "Question", "name": "How much does Opir cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing for now: it is early access, and in return we ask for your feedback."}}, {"@type": "Question", "name": "Does Opir draw to ESKD?", "acceptedAnswer": {"@type": "Answer", "text": "Yes: a frame and title block to GOST 2.104, symbols to GOST 2.7xx, a parts list to GOST 2.701 and 2.710. More on the features page."}}, {"@type": "Question", "name": "What if I have lots of old sPlan schematics?", "acceptedAnswer": {"@type": "Answer", "text": "Move the ones you still work with. Put a photo or PDF under the sheet and the assistant digitizes it: it places the components and joins them with nets, and you route the wires. The assistant runs on your own key for an online service; without it, you redraw the schematic by hand, as on tracing paper."}}, {"@type": "Question", "name": "Does Opir simulate the circuit?", "acceptedAnswer": {"@type": "Answer", "text": "No. It exports a netlist for SPICE and for KiCad: simulate and lay out the board there."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -73,8 +73,9 @@
     <div class="head">
       <div class="caps">Why people look for one</div>
       <h2>sPlan on a Mac: the catch</h2>
-      <p>ABACOM’s official sPlan 8.0 page lists Windows 7, 8, 10 and 11 only. There is no macOS version. On a Mac you could run sPlan only inside Windows in a virtual machine: a separate Windows licence and one more program between you and the schematic.</p>
+      <p>ABACOM’s official sPlan 8.0 page lists Windows 7, 8, 10 and 11 only. There is no macOS version. On a Mac you could run sPlan only inside Windows in a virtual machine: a separate Windows license and one more program between you and the schematic.</p>
       <p>Opir is written for macOS from scratch: each document in its own window, the interface in English, Ukrainian or Russian, no virtual machine.</p>
+      <p>For coursework, a repair or a home panel you need not a virtual machine with two licenses but a program that opens at once, knows ESKD and prints a finished sheet. That is what we are making Opir.</p>
     </div>
   </div>
 </section>
@@ -90,7 +91,7 @@
       <thead><tr><th></th><th>sPlan 8.0</th><th>Opir</th></tr></thead>
       <tbody>
         <tr><th>Platform</th><td>Windows 7, 8, 10, 11</td><td>macOS 15 or later</td></tr>
-        <tr><th>Version and price</th><td>sPlan 8.0, €49.90 incl. VAT</td><td>Free, early access</td></tr>
+        <tr><th>Version and price</th><td>sPlan 8.0, a paid license; the price is in the ABACOM shop</td><td>Free, early access</td></tr>
         <tr><th>Interface languages</th><td>English, German, French</td><td>English, Ukrainian, Russian</td></tr>
         <tr><th>Library</th><td>Libraries for electronics, electrical engineering, hydraulics; your own symbols</td><td>735 symbols to GOST, 73 also in US form; your own symbols from an existing one</td></tr>
         <tr><th>GOST and ESKD symbols</th><td>Not mentioned on the page</td><td>Yes</td></tr>
@@ -103,6 +104,7 @@
         <tr><th>Free viewer</th><td>Yes, for Windows</td><td>No: Opir itself is free</td></tr>
       </tbody>
     </table>
+    <p class="more-on-paper">At the heart of Opir are nets: the program knows what is connected to what. That is why it keeps the parts list itself, checks the schematic and exports a netlist for KiCad and SPICE.</p>
   </div>
 </section>
 
@@ -133,6 +135,33 @@
   </div>
 </section>
 
+<section class="paper" id="tasks" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">Tasks</div>
+      <h2>What people bring over from sPlan</h2>
+      <p>People pick sPlan to draw a schematic quickly and neatly. In Opir each of those jobs has a page with a worked example.</p>
+    </div>
+    <div class="pillars small">
+      <div class="plate">
+        <h3>Coursework or a thesis</h3>
+        <p>An E3 schematic, a PE3 parts list and an ESKD title block, designators in order. <a href="../students/">For students →</a></p>
+      </div>
+      <div class="plate">
+        <h3>A circuit from a magazine</h3>
+        <p>A single-ended amp or a receiver: the scan under the sheet, tubes to GOST, heaters by labels. <a href="../radio/">For radio amateurs →</a></p>
+      </div>
+      <div class="plate">
+        <h3>A home panel</h3>
+        <p>Breakers, RCDs and a voltage relay, a circuit schedule and a check against PUE:2026. <a href="../boards/">Switchboards →</a></p>
+      </div>
+      <div class="plate">
+        <h3>Repair without a schematic</h3>
+        <p>A unit redrawn from its board, the pinout from the datasheet and a parts list that remembers what was replaced. <a href="../repair/">Repair →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
 <section class="paper" id="honest" style="padding-top:0">
   <div class="wrap">
     <div class="head">
@@ -149,6 +178,10 @@
         <p>Opir does not open sPlan files, only a picture of them under the sheet.</p>
       </div>
       <div class="plate">
+        <h3>Board layout</h3>
+        <p>Opir does not lay out boards: it exports a netlist with footprints, and the board is laid out in <a href="../kicad/">KiCad</a>.</p>
+      </div>
+      <div class="plate">
         <h3>Free-form drawing</h3>
         <p>Opir is about schematics and switchboards. It has no dimensions, hatching or case drawings like sPlan’s.</p>
       </div>
@@ -156,6 +189,21 @@
   </div>
 </section>
 
+<section class="paper" id="start" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="caps">First minutes</div>
+      <h2>Your first schematic in Opir after sPlan</h2>
+    </div>
+    <ol class="steps">
+      <li><b>Open the example.</b> The TL072 generator from the <a href="../features/">features page</a> is a finished schematic with its parts list: you see how everything fits together.</li>
+      <li><b>Create a document.</b> A sheet from A4 to A0, with the frame and the GOST 2.104 title block already on it.</li>
+      <li><b>Drag in components.</b> Find symbols by name; Opir assigns the designators itself.</li>
+      <li><b>Connect the pins.</b> Connections are nets: route a wire by hand or with Route Net.</li>
+      <li><b>Check and print.</b> Space opens the check, the parts list builds itself, and the PDF comes out as vectors.</li>
+    </ol>
+  </div>
+</section>
 <section class="paper" id="get" style="padding-top:0">
   <div class="wrap">
     <div class="get">
@@ -164,7 +212,7 @@
       <div class="channels">
         <div class="channel">
           <h3>DMG</h3>
-          <p>A disk image from this site, for Apple silicon and Intel. Notarised by Apple; updates arrive inside the app.</p>
+          <p>A disk image from this site, for Apple silicon and Intel. Notarized by Apple; updates arrive inside the app.</p>
           <a class="btn phosphor" href="https://github.com/alexeylg2/opir-site/releases/latest/download/Opir.dmg">Download DMG</a>
         </div>
         <div class="channel">
@@ -202,6 +250,14 @@
         <summary>Does Opir draw to ESKD?</summary>
         <p>Yes: a frame and title block to GOST 2.104, symbols to GOST 2.7xx, a parts list to GOST 2.701 and 2.710. More on the <a href="../features/">features page</a>.</p>
       </details>
+      <details>
+        <summary>What if I have lots of old sPlan schematics?</summary>
+        <p>Move the ones you still work with. Put a photo or PDF under the sheet and the assistant digitizes it: it places the components and joins them with nets, and you route the wires. The assistant runs on your own key for an online service; without it, you redraw the schematic by hand, as on tracing paper.</p>
+      </details>
+      <details>
+        <summary>Does Opir simulate the circuit?</summary>
+        <p>No. It exports a netlist for SPICE and for KiCad: simulate and lay out the board there.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -214,7 +270,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/schematic-diagram/">What is a schematic drawing</a></span> <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
     <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
     <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>

@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:locale:alternate" content="ru_UA">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Wiring an Inverter and Generator into a Home Panel", "item": "https://opir.dev/en/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What if I have a power station, not a hybrid inverter?", "acceptedAnswer": {"@type": "Answer", "text": "A power station is the same rectifier-inverter with the battery inside, and the library has that symbol. Connect it to the board through a changeover switch, as a generator, never with a double-plug cable."}}, {"@type": "Question", "name": "And a three-phase house?", "acceptedAnswer": {"@type": "Answer", "text": "Three-phase breakers, RCDs, a meter, a voltage relay, an ATS and a manual changeover switch are all in the library."}}, {"@type": "Question", "name": "Will the assistant draw it for me?", "acceptedAnswer": {"@type": "Answer", "text": "It places the devices from your description and joins the pins into nets. You lay the wires, by hand or with the Route Net command."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Opir", "item": "https://opir.dev/en/"}, {"@type": "ListItem", "position": 2, "name": "Wiring an Inverter and Generator into a Home Panel", "item": "https://opir.dev/en/backup/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What if I have a power station, not a hybrid inverter?", "acceptedAnswer": {"@type": "Answer", "text": "A power station is the same rectifier-inverter with the battery inside, and the library has that symbol. Connect it to the board through a changeover switch, as a generator, never with a double-plug cable."}}, {"@type": "Question", "name": "And a three-phase house?", "acceptedAnswer": {"@type": "Answer", "text": "Three-phase breakers, RCDs, a meter, a voltage relay, an ATS and a manual changeover switch are all in the library."}}, {"@type": "Question", "name": "Will the assistant draw it for me?", "acceptedAnswer": {"@type": "Answer", "text": "It places the devices from your description and joins the pins into nets. You lay the wires, by hand or with the Route Net command."}}, {"@type": "Question", "name": "How long will the battery last?", "acceptedAnswer": {"@type": "Answer", "text": "The assistant estimates it: it adds up the load of the backup groups and sets it against the battery’s capacity. That is an estimate, not the program’s calculation, and the assistant labels it as such."}}]}]}</script>
 <!-- /seo -->
 </head>
 <body>
@@ -114,7 +114,7 @@
       <div class="words">
         <div class="no">QUESTION 4</div>
         <h3>“How do I tell the electrician what I want?”</h3>
-        <p>An A3 sheet to ESKD instead of a sketch on a napkin: every device with its designation and rating, wire colours, named lines, a table of groups with cables. Before the visit, ask the assistant to check it: it tells apart what the program sees and what is its own estimate, such as earthing, the inverter’s bypass relay or the pump’s starting current.</p>
+        <p>An A3 sheet to ESKD instead of a sketch on a napkin: every device with its designation and rating, wire colors, named lines, a table of groups with cables. Before the visit, ask the assistant to check it: it tells apart what the program sees and what is its own estimate, such as grounding, the inverter’s bypass relay or the pump’s starting current.</p>
         <div class="ask"><b>Request</b>Check the backup supply: can the generator or the inverter feed back into the grid, is the 5 kW inverter enough for the backup groups, and can the 3 kW generator run the house?</div>
       </div>
       <div class="shot"><img src="../../images/backup-ask-en.webp?v=1213a" width="1438" height="898" alt="The assistant checks the house board: the grid and the generator meet only at the I–0–II switch QS1, the inverter feeds only the backup groups, so nothing feeds back into the grid"></div>
@@ -164,8 +164,8 @@
         <p>Voltage relays, surge protection, RCDs, RCBOs, arc-fault protection, a stabiliser and a UPS, so a voltage spike doesn’t burn your appliances and the inverter.</p>
       </div>
       <div class="plate">
-        <h3>Wire colours and sections</h3>
-        <p>L brown, N blue, PE green-yellow, the battery’s plus and minus red and black. A section on every wire. The check spots a neutral or a PE in the wrong colour.</p>
+        <h3>Wire colors and sections</h3>
+        <p>L brown, N blue, PE green-yellow, the battery’s plus and minus red and black. A section on every wire. The check spots a neutral or a PE in the wrong color.</p>
       </div>
       <div class="plate">
         <h3>Table of groups</h3>
@@ -184,7 +184,7 @@
     <div class="head">
       <div class="caps">Honestly</div>
       <h2>Safety is the electrician’s job</h2>
-      <p>Opir helps you understand and draw the scheme, but it does not replace a design and does not check safety. It works out sections, permissible currents and voltage drop for reference; short-circuit currents, selectivity and earthing it does not.</p>
+      <p>Opir helps you understand and draw the scheme, but it does not replace a design and does not check safety. It works out sections, permissible currents and voltage drop for reference; short-circuit currents, selectivity and grounding it does not.</p>
       <p>The assistant tells apart what the program sees and what the model itself estimates. The board, the generator and the inverter are for a qualified electrician to connect.</p>
     </div>
   </div>
@@ -223,6 +223,10 @@
         <summary>Will the assistant draw it for me?</summary>
         <p>It places the devices from your description and joins the pins into nets. You lay the wires, by hand or with the Route Net command.</p>
       </details>
+      <details>
+        <summary>How long will the battery last?</summary>
+        <p>The assistant estimates it: it adds up the load of the backup groups and sets it against the battery’s capacity. That is an estimate, not the program’s calculation, and the assistant labels it as such.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -235,7 +239,7 @@
       <path d="M0.5,3.5 V12.5 M0.5,3.5 H2.5 A2,2 0 0 1 4.5,5.5 V7.5 A2,2 0 0 1 2.5,9.5 H0.5 M7.5,3.5 V9.5 M10.5,3.5 V9.5 M10.5,5.5 A2,2 0 0 1 12.5,3.5 H13.5" fill="none" stroke="#F3F3F8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="7.5" cy="0.6" r="0.6" fill="#F3F3F8"/>
     </svg>
-    <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
+    <span><a href="/en/schematic-diagram/">What is a schematic drawing</a></span> <span><a href="/en/electrical-schematic-software/">Electrical schematic software for Mac</a></span> <span><a href="/en/circuit-diagram-maker/">Circuit diagram maker</a></span>
     <span><a href="/en/splan-alternative/">sPlan alternative for Mac</a></span>
     <span><a href="/en/kicad/">Opir and KiCad</a></span>
     <a href="../changelog/">Journal</a>
